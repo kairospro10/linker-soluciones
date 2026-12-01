@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: __DOMAIN__/sitemap.xml
+Sitemap: https://botellosolucionesinformaticas.com/sitemap.xml
