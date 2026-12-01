@@ -177,6 +177,7 @@ nav a{white-space:nowrap}nav{gap:20px}.brand{max-width:none}
 @media(max-width:1180px){nav a.l[href='#problemas'],nav a.l[href='#servicios']{display:none}}
 @media(max-width:520px){.brand{max-width:190px}}
 .soon{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding:48px;border-radius:24px;background:linear-gradient(135deg,#0F2547,var(--panel) 70%);border:1px solid #27457A;overflow:hidden}
+.shot{margin:0;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--panel)}.shot img{display:block;width:100%;height:auto}.shot figcaption{padding:10px 16px;color:var(--muted);font-size:13px}
 .tag2{display:inline-block;font:700 12px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;padding:8px 13px;border-radius:99px;background:rgba(226,176,74,.14);color:var(--brass);border:1px solid rgba(226,176,74,.4)}
 .phone{justify-self:center;text-align:center}
 .phone svg{width:min(260px,100%);height:auto;filter:drop-shadow(0 30px 40px rgba(0,0,0,.55))}
@@ -194,6 +195,7 @@ nav a{white-space:nowrap}nav{gap:20px}.brand{max-width:none}
     <nav aria-label="Principal">
       <a class="l" href="#problemas">Problemas que resolvemos</a>
       <a class="l" href="#nexo">Nexo Gestión</a>
+      <a class="l" href="#nexo-personal">Nexo Personal</a>
       <a class="l" href="#quienes-somos">Quiénes somos</a>
       <a class="l" href="#a-medida">A tu medida</a>
       <a class="l" href="#servicios">Servicios</a>
@@ -302,33 +304,49 @@ nav a{white-space:nowrap}nav{gap:20px}.brand{max-width:none}
   </div>
 </section>
 
-<section id="proximamente">
+<section id="nexo-personal">
   <div class="wrap">
-    <div class="soon">
-      <div>
-        <span class="tag2">Próximamente</span>
-        <h2 style="margin-top:18px">Una aplicación para tus finanzas personales.</h2>
-        <p class="lead">Después de Nexo, estamos preparando una nueva aplicación para que ordenes tu plata: saber en qué gastas, cuánto te queda y cómo avanzas hacia tus metas.</p>
-        <p class="lead" style="margin-top:12px">Está en desarrollo. Escríbenos y te avisamos apenas esté lista.</p>
-        <div style="margin-top:26px"><a class="btn pri" href="https://wa.me/573192839826?text=Hola%2C%20av%C3%ADsenme%20cuando%20salga%20la%20app%20de%20finanzas%20personales">Avísame cuando salga</a></div>
+    <div class="head">
+      <span class="tag2">Nuevo</span>
+      <h2 style="margin-top:18px">Nexo Personal: tus finanzas personales, en orden.</h2>
+      <p>Un programa de escritorio para Windows, hecho para que sepas en qué gastas, cuánto te queda y cómo avanzas hacia tus metas. <b>Tus datos se guardan solo en tu computador</b>: nada se sube a internet.</p>
+    </div>
+    <figure class="shot"><img src="nexo-personal.webp" width="1280" height="800" loading="lazy" alt="Pantalla de inicio de Nexo Personal con saldo, ingresos, gastos, cuentas y gráfica de seis meses"><figcaption>Pantalla de inicio de Nexo Personal, con datos de ejemplo.</figcaption></figure>
+    <div class="pairs" style="margin-top:34px">
+      <div class="pair"><div class="p"><small>El problema</small><h3>No sé en qué se me va la plata</h3></div><div class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></div><div class="s"><small>Con Nexo Personal</small><p>Anotas cada ingreso y gasto con su categoría. Al final del mes ves una gráfica clara de a dónde se fue cada peso.</p></div></div>
+      <div class="pair"><div class="p"><small>El problema</small><h3>Gasto de más sin darme cuenta</h3></div><div class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></div><div class="s"><small>Con Nexo Personal</small><p>Pones un tope mensual por categoría (comida, ocio, transporte…). La barra se pone naranja al 80% y roja cuando te pasas.</p></div></div>
+      <div class="pair"><div class="p"><small>El problema</small><h3>Se me olvidan los pagos y las deudas</h3></div><div class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></div><div class="s"><small>Con Nexo Personal</small><p>Registras arriendo, internet y suscripciones una vez y la app te recuerda. También llevas lo que debes y lo que te deben, con cada abono.</p></div></div>
+      <div class="pair"><div class="p"><small>El problema</small><h3>Quiero ahorrar y nunca lo logro</h3></div><div class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></div><div class="s"><small>Con Nexo Personal</small><p>Creas una meta con nombre y fecha (una moto, un viaje, un fondo de emergencia) y la app te dice cuánto aportar por mes para lograrla.</p></div></div>
       </div>
-      <div class="phone" aria-hidden="true">
-        <svg viewBox="0 0 280 440" role="img" aria-label="Vista previa ilustrativa de la aplicación de finanzas personales">
-          <rect x="6" y="6" width="268" height="428" rx="40" fill="#0C1829" stroke="#27457A" stroke-width="3"/>
-          <rect x="100" y="18" width="80" height="14" rx="7" fill="#060E1A"/>
-          <text x="28" y="72" fill="#93A5BF" font-size="13" font-family="DM Sans,sans-serif">Tus finanzas</text>
-          <circle cx="140" cy="168" r="62" fill="none" stroke="#1F3252" stroke-width="16"/>
-          <circle cx="140" cy="168" r="62" fill="none" stroke="#E2B04A" stroke-width="16" stroke-linecap="round" stroke-dasharray="250 390" transform="rotate(-90 140 168)"/>
-          <circle cx="140" cy="168" r="62" fill="none" stroke="#3B82F6" stroke-width="16" stroke-linecap="round" stroke-dasharray="70 390" stroke-dashoffset="-270" transform="rotate(-90 140 168)"/>
-          <text x="140" y="164" fill="#93A5BF" font-size="11" text-anchor="middle" font-family="DM Sans,sans-serif">Disponible</text>
-          <rect x="112" y="174" width="56" height="10" rx="5" fill="#EAF0F8"/>
-          <rect x="28" y="262" width="224" height="46" rx="14" fill="#112038" stroke="#1F3252"/>
-          <rect x="42" y="278" width="34" height="14" rx="7" fill="#34D399"/><rect x="178" y="278" width="60" height="14" rx="7" fill="#EAF0F8"/>
-          <rect x="28" y="318" width="224" height="46" rx="14" fill="#112038" stroke="#1F3252"/>
-          <rect x="42" y="334" width="34" height="14" rx="7" fill="#F87171"/><rect x="178" y="334" width="60" height="14" rx="7" fill="#EAF0F8"/>
-          <rect x="28" y="374" width="224" height="40" rx="14" fill="#E2B04A"/><rect x="92" y="388" width="96" height="12" rx="6" fill="#1A1204"/>
-        </svg>
-        <small>Imagen ilustrativa. El diseño final puede cambiar.</small>
+    <div class="prod" style="margin-top:34px">
+      <div class="card">
+        <span class="tag">Qué incluye</span>
+        <h3>Todo para ordenar tu plata</h3>
+        <ul class="feat">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>Cuentas de efectivo, banco, ahorros y tarjeta</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>Ingresos, gastos y transferencias por categoría</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>Presupuestos con alertas al 80% y al 100%</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>Metas de ahorro con cuánto aportar por mes</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>Deudas: lo que debes y lo que te deben</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>Pagos fijos con recordatorio</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>Reportes con gráficas y exportación a CSV</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>PIN opcional y respaldo de tus datos</li>
+          </ul>
+        <p class="fine">Elige tu moneda al empezar: pesos colombianos, dólares, bolívares, euros y más.</p>
+      </div>
+      <div class="card dl" id="descarga-personal">
+        <span class="tag">Prueba gratis 7 días</span>
+        <h3>Descarga Nexo Personal</h3>
+        <div class="ver"><span>Versión <b id="vn2">más reciente</b></span><span>Para <b>Windows 10 / 11 (64 bits)</b></span></div>
+        <a class="btn blue" id="dlbtn2" href="https://github.com/kairospro10/nexo-personal-updates/releases/latest" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 5-5m-5 5-5-5M5 21h14"/></svg>Descargar para Windows
+        </a>
+        <ol class="steps">
+          <li>Descarga el instalador y ábrelo.</li>
+          <li>Sigue el asistente. Se crea el acceso directo en tu escritorio.</li>
+          <li>Abre Nexo Personal, crea tu primera cuenta y empieza a anotar. Tienes 7 días para probarlo todo.</li>
+        </ol>
+        <p class="fine">Si Windows muestra «Windows protegió su PC», pulsa <b>Más información</b> y luego <b>Ejecutar de todas formas</b>. Es un aviso normal en programas nuevos.</p>
       </div>
     </div>
   </div>
@@ -454,6 +472,15 @@ nav a{white-space:nowrap}nav{gap:20px}.brand{max-width:none}
       if(!j||!j.assets)return;
       var a=j.assets.filter(function(x){return /\.exe$/i.test(x.name)})[0]; if(!a)return;
       btn.href=a.browser_download_url; vn.textContent=(j.tag_name||"").replace(/^v/,"")+" · "+Math.round(a.size/1048576)+" MB";
+    }).catch(function(){});
+  }catch(e){}
+  var btn2=document.getElementById("dlbtn2"),vn2=document.getElementById("vn2");
+  try{
+    fetch("https://api.github.com/repos/kairospro10/nexo-personal-updates/releases/latest",{headers:{Accept:"application/vnd.github+json"}})
+    .then(function(r){return r.ok?r.json():null}).then(function(j){
+      if(!j||!j.assets)return;
+      var a=j.assets.filter(function(x){return /\.exe$/i.test(x.name)})[0]; if(!a)return;
+      btn2.href=a.browser_download_url; vn2.textContent=(j.tag_name||"").replace(/^v/,"")+" · "+Math.round(a.size/1048576)+" MB";
     }).catch(function(){});
   }catch(e){}
 })();
