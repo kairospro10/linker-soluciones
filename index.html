@@ -53,7 +53,7 @@ p{margin:0;text-wrap:pretty}
 header{position:sticky;top:0;z-index:20;background:rgba(6,14,26,.82);backdrop-filter:blur(14px);border-bottom:1px solid rgba(31,50,82,.7)}
 .bar{display:flex;align-items:center;gap:20px;min-height:68px}
 .brand{display:flex;align-items:center;gap:11px;text-decoration:none;font:800 20px var(--display);letter-spacing:-.02em}
-.brand small{display:block;font:500 11px/1 var(--body);letter-spacing:.14em;color:var(--muted);text-transform:uppercase;margin-top:3px}
+.brand svg{flex:none}.bw{display:block;line-height:1.02;white-space:nowrap}.brand .bw small{display:none}.bw em{display:block;font:700 13px var(--display);font-style:normal;letter-spacing:.01em;color:#E2B04A;margin-top:3px}.brand small{display:block;font:500 11px/1 var(--body);letter-spacing:.14em;color:var(--muted);text-transform:uppercase;margin-top:3px}
 nav{margin-left:auto;display:flex;align-items:center;gap:26px}
 nav a.l{text-decoration:none;color:var(--muted);font-weight:500;font-size:15px}
 nav a.l:hover{color:var(--text)}
@@ -170,8 +170,8 @@ footer .row{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify
 .svc .n{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;border:1px solid var(--brass);color:var(--brass);font:700 15px var(--display);margin-bottom:16px}
 @media(max-width:900px){.about{grid-template-columns:1fr}}
 @media(max-width:520px){.brand small{display:none}nav .btn{white-space:nowrap}.brand{font-size:18px}}
-@media(max-width:520px){.brand{font-size:15px;line-height:1.1;max-width:190px}}
-nav a{white-space:nowrap}nav{gap:20px}.brand{max-width:none}
+@media(max-width:520px){.brand{font-size:15px;line-height:1.1}.bw em{font-size:11.5px}.brand svg{width:36px;height:36px}}
+nav a{white-space:nowrap}nav{gap:16px}@media(max-width:1340px){nav{gap:13px}nav .l{font-size:14px}}.brand{max-width:none}
 @media(max-width:1180px){nav a.l[href='#problemas'],nav a.l[href='#servicios']{display:none}}
 @media(max-width:520px){.brand{max-width:190px}}
 .soon{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding:48px;border-radius:24px;background:linear-gradient(135deg,#0F2547,var(--panel) 70%);border:1px solid #27457A;overflow:hidden}
@@ -188,8 +188,8 @@ nav a{white-space:nowrap}nav{gap:20px}.brand{max-width:none}
 <header>
   <div class="wrap bar">
     <a class="brand" href="#inicio" aria-label="Botello Soluciones Informáticas, inicio">
-      <svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#E2B04A"/><path d="M11 29V11h4v14h5v4H11Z" fill="#1A1204"/><circle cx="27.5" cy="13.5" r="3.2" fill="#1A1204"/><circle cx="27.5" cy="27.5" r="3.2" fill="#1A1204"/><path d="M27.5 16.7v7.6" stroke="#1A1204" stroke-width="2.4"/></svg>
-      <span>Botello Soluciones Informáticas<small>Pasión por la excelencia</small></span>
+      <svg width="42" height="42" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="bg" gradientUnits="userSpaceOnUse" x1="6" y1="2" x2="58" y2="62"><stop offset="0" stop-color="#F6D77E"/><stop offset="1" stop-color="#D49A2B"/></linearGradient></defs><rect width="64" height="64" rx="17" fill="url(#bg)"/><path d="M18 15V49M18 15H31a8.5 8.5 0 0 1 0 17H18M18 32H33.5a8.5 8.5 0 0 1 0 17H18" fill="none" stroke="#1A1204" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="51" cy="23.5" r="2.8" fill="#1A1204"/><circle cx="53.5" cy="40.5" r="2.8" fill="#1A1204"/></svg>
+      <span class="bw">Botello<em>Soluciones Informáticas</em><small>Pasión por la excelencia</small></span>
     </a>
     <nav aria-label="Principal">
       <a class="l" href="#problemas">Problemas que resolvemos</a>
