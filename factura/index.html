@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Factura digital · Nexo Gestión</title>
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#EEF1FA;color:#0B1230;font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:780px;margin:0 auto;padding:18px 14px 40px}
+.bar{display:flex;gap:10px;align-items:center;justify-content:space-between;margin-bottom:12px;flex-wrap:wrap}
+.bar b{font-size:13px;letter-spacing:.04em;color:#43507A}
+.btn{border:0;border-radius:10px;background:linear-gradient(135deg,#10B981,#2563EB);color:#fff;font:600 14px system-ui;padding:11px 16px;cursor:pointer}
+.doc{background:#fff;border-radius:16px;box-shadow:0 6px 28px rgba(11,18,48,.10);padding:26px 24px;position:relative;overflow:hidden}
+.top{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;border-bottom:2px solid #0B1230;padding-bottom:14px}
+.em{font-size:13px;line-height:1.45}.em .nm{font-size:18px;font-weight:800}
+.id{text-align:right;font-size:13px}.ti{font-size:22px;font-weight:800;letter-spacing:.02em}
+.box{border:1px solid #D9DEEE;border-radius:10px;padding:10px 12px;margin:14px 0;font-size:14px}
+table{width:100%;border-collapse:collapse;font-size:13.5px}th{text-align:left;background:#EEF1FA;padding:7px 8px;font-size:12px;letter-spacing:.03em}td{padding:7px 8px;border-bottom:1px solid #EDF0F8;vertical-align:top}
+.r{text-align:right;white-space:nowrap}
+.tot{margin:12px 0 0 auto;max-width:360px}.tot td{border:0;padding:4px 8px}.tot .t td{font-size:17px;font-weight:800;border-top:2px solid #0B1230;padding-top:8px}
+.pay{font-size:13px;margin-top:12px}.pay span{display:inline-block;margin-right:14px}
+.foot{margin-top:18px;font-size:11.5px;color:#4A5480;line-height:1.5;border-top:1px solid #E4E8F4;padding-top:12px;word-break:break-word}
+.st{position:absolute;right:-40px;top:34px;transform:rotate(35deg);background:#B91C1C;color:#fff;font-weight:800;letter-spacing:.12em;padding:6px 60px;font-size:13px}
+.err{background:#fff;border-radius:16px;padding:28px 22px;text-align:center;box-shadow:0 6px 28px rgba(11,18,48,.10)}
+.tip{font-size:12px;color:#5B6590;margin-top:14px;text-align:center}
+@media print{body{background:#fff}.bar,.tip{display:none}.doc{box-shadow:none;border-radius:0;padding:0}}
+@media(max-width:520px){.id{text-align:left}table.it th:nth-child(1),table.it td:nth-child(1){display:none}}
+</style>
+</head>
+<body>
+<div class="wrap" id="app"><div class="err">Cargando factura…</div></div>
+<script>
+(function () {
+  var app = document.getElementById('app');
+  var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+  var TIT = { FAC: 'FACTURA', NC: 'NOTA DE CRÉDITO', ND: 'NOTA DE DÉBITO', OE: 'ORDEN DE ENTREGA' };
+  function fail(m) { app.innerHTML = '<div class="err"><h2 style="margin:0 0 8px">No se pudo abrir la factura</h2><p style="margin:0;color:#5B6590">' + esc(m) + '</p></div>'; }
+  function unb64(s) { s = s.replace(/-/g, '+').replace(/_/g, '/'); while (s.length % 4) s += '='; var b = atob(s), u = new Uint8Array(b.length); for (var i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); return u; }
+  async function parse(h) {
+    var kind = h.slice(0, 2), bytes = unb64(h.slice(2));
+    if (kind === 'z.') { if (typeof DecompressionStream === 'undefined') throw new Error('Tu navegador es muy antiguo para abrir esta factura. Prueba con Chrome, Safari o Edge actualizados.'); var ds = new DecompressionStream('deflate-raw'), w = ds.writable.getWriter(); w.write(bytes); w.close(); bytes = new Uint8Array(await new Response(ds.readable).arrayBuffer()); }
+    else if (kind !== 'j.') throw new Error('El enlace está incompleto o dañado.');
+    return JSON.parse(new TextDecoder().decode(bytes));
+  }
+  function render(a) {
+    if (a[0] !== 1) throw new Error('Esta factura se generó con una versión que este visor no reconoce.');
+    var cur = a[5], dec = (cur === 'COP' ? 0 : 2);
+    var m = function (v) { v = Number(v) || 0; return v.toLocaleString('de-DE', { minimumFractionDigits: dec, maximumFractionDigits: dec }); };
+    var q = function (v) { return (Number(v) || 0).toLocaleString('de-DE', { maximumFractionDigits: 3 }); };
+    var I = a[6], B = a[7], d = new Date(a[4]), p2 = function (n) { return ('0' + n).slice(-2); };
+    var fecha = p2(d.getDate()) + '/' + p2(d.getMonth() + 1) + '/' + d.getFullYear() + ' · ' + p2(d.getHours()) + ':' + p2(d.getMinutes());
+    var short = a[13] === 1, tipo = TIT[a[1]] || 'DOCUMENTO';
+    var h = '<div class="bar"><b>FACTURA DIGITAL</b><button class="btn" onclick="window.print()">Imprimir / Guardar PDF</button></div><div class="doc">' + (a[9] ? '<div class="st">ANULADO</div>' : '') +
+      '<div class="top"><div class="em"><div class="nm">' + esc(I[0]) + '</div>RIF: <b>' + esc(I[1]) + '</b><br>' + esc(I[2]) + '<br>' + esc([I[5], I[3] ? 'Tel. ' + I[3] : '', I[4]].filter(Boolean).join(' · ')) + '</div>' +
+      '<div class="id"><div class="ti">' + tipo + '</div>N.º <b>' + esc(a[2]) + '</b>' + (a[1] === 'OE' ? '' : '<br>N.º de Control: <b>' + esc(a[3] || '—') + '</b>') + '<br>Fecha: <b>' + fecha + '</b></div></div>' +
+      '<div class="box"><b>' + (a[1] === 'OE' ? 'Receptor' : 'Adquirente') + ':</b> ' + esc(B[0] || 'Consumidor final') + ' · <b>RIF / C.I.:</b> ' + esc(B[1] || '—') + (B[2] ? '<br><b>Domicilio:</b> ' + esc(B[2]) : '') + '</div>';
+    if (short) {
+      h += '<div class="box"><b>Total ' + esc(cur) + ':</b> <span style="font-size:20px;font-weight:800">' + m(a[8]) + '</span><br><span style="color:#5B6590;font-size:12.5px">Este QR trae un resumen del documento. El detalle de los productos está en la copia impresa o en el enlace que te envió el negocio.</span></div>';
+    } else {
+      var items = a[14] || [], T = a[15] || [0, 0, 0, 0], F = a[16] || [], X = a[17] || [], G = a[18], P = a[19] || [], note = a[20], ref = a[21], imp = a[22], noPrice = a[1] === 'OE';
+      h += (ref ? '<div class="box"><b>Documento afectado:</b> ' + esc(TIT[ref[0]] || ref[0]) + ' N.º ' + esc(ref[1]) + ' · Control ' + esc(ref[2]) + '</div>' : '') +
+        '<table class="it"><thead><tr><th>Código</th><th>Descripción</th><th class="r">Cant.</th>' + (noPrice ? '' : '<th class="r">Precio</th><th class="r">Total</th>') + '</tr></thead><tbody>' +
+        items.map(function (i) { return '<tr><td>' + esc(i[0]) + '</td><td>' + esc(i[1]) + (i[4] === 'E' ? ' (E)' : '') + '</td><td class="r">' + q(i[2]) + '</td>' + (noPrice ? '' : '<td class="r">' + m(i[3]) + '</td><td class="r">' + m(Math.round(i[2] * i[3] * 100) / 100) + '</td>') + '</tr>'; }).join('') + '</tbody></table>';
+      if (!noPrice) {
+        var r = function (x, y, c) { return '<tr' + (c ? ' class="t"' : '') + '><td>' + x + '</td><td class="r">' + y + '</td></tr>'; };
+        var tt = r('Subtotal', m(T[0])); if (T[1]) tt += r('Descuento', '-' + m(T[1])); if (T[2]) tt += r('Cargo adicional', m(T[2])); if (T[3] > 0) tt += r('Monto exento (E)', m(T[3]));
+        F.forEach(function (b) { tt += r('Base imponible ' + esc(b[0]) + '%', m(b[1])) + r('IVA ' + esc(b[0]) + '%', m(b[2])); });
+        tt += r((a[1] === 'NC' ? 'TOTAL ACREDITADO' : 'TOTAL A PAGAR') + ' (' + esc(cur) + ')', m(a[8]), 1);
+        X.forEach(function (x) { tt += r('Equivalente en ' + esc(x[0]) + ' (1 ' + esc(x[0]) + ' = ' + m(x[1]) + ')', (Number(x[2]) || 0).toLocaleString('de-DE', { maximumFractionDigits: 2 })); });
+        if (G) tt += r('IGTF ' + esc(G[0]) + '% sobre ' + m(G[1]) + ' (informativo)', m(G[2]));
+        h += '<table class="tot"><tbody>' + tt + '</tbody></table>';
+        if (P.length) h += '<div class="pay"><b>Forma de pago:</b> ' + P.map(function (x) { return '<span>' + esc(x[0]) + (x[1] && x[0] !== 'Efectivo' ? ' · ' + esc(x[1]) : '') + ': <b>' + m(x[2]) + '</b></span>'; }).join('') + '</div>';
+      }
+      if (note) h += '<div class="box">' + esc(note) + '</div>';
+      if (imp) h += '<div class="foot">Imprenta digital autorizada: <b>' + esc(imp[0]) + '</b> · RIF ' + esc(imp[1]) + ' · Providencia ' + esc(imp[2]) + ' de fecha ' + esc(imp[3]) + '</div>';
+    }
+    h += '<div class="foot">Código de operación: <b>' + esc(a[11] || '—') + '</b>' + (a[12] ? ' · Control asignado: ' + esc(a[12]) : '') + (a[10] ? '<br>Integridad: ' + esc(a[10]) : '') + '<br>Copia digital de la factura emitida por el negocio. Los datos viajan dentro del enlace y no se guardan en ningún servidor. Si tienes dudas, consúltalas con el emisor.</div></div>' +
+      '<div class="tip">Hecho con Nexo Gestión · Botello Soluciones Informáticas</div>';
+    app.innerHTML = h; document.title = tipo.charAt(0) + tipo.slice(1).toLowerCase() + ' ' + a[2] + ' · ' + I[0];
+  }
+  var hash = location.hash.slice(1);
+  if (!hash) { fail('Escanea el código QR de una factura o abre el enlace que te enviaron.'); return; }
+  parse(hash).then(render).catch(function (e) { fail(e && e.message ? e.message : 'El enlace está incompleto o dañado.'); });
+})();
+</script>
+</body>
+</html>
