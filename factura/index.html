@@ -45,6 +45,22 @@ table{width:100%;border-collapse:collapse;font-size:13.5px}th{text-align:left;ba
     else if (kind !== 'j.') throw new Error('El enlace está incompleto o dañado.');
     return JSON.parse(new TextDecoder().decode(bytes));
   }
+  function renderServ(a) {
+    var I = a[3], C = a[4], cur = a[6], d = new Date(a[2]), p2 = function (n) { return ('0' + n).slice(-2); }, fecha = p2(d.getDate()) + '/' + p2(d.getMonth() + 1) + '/' + d.getFullYear();
+    var m = function (v) { return (cur + ' ' + (Number(v) || 0).toLocaleString('de-DE', { minimumFractionDigits: 2, maximumFractionDigits: 2 })); }, q = function (v) { return (Number(v) || 0).toLocaleString('de-DE', { maximumFractionDigits: 3 }); };
+    var rows = function (o) { return o.filter(function (r) { return r[1]; }).map(function (r) { return '<div><span style="color:#5B6590">' + esc(r[0]) + ':</span> <b>' + esc(r[1]) + '</b></div>'; }).join(''); };
+    var T = a[8], tt = function (x, y, c) { return '<tr' + (c ? ' class="t"' : '') + '><td>' + x + '</td><td class="r">' + y + '</td></tr>'; };
+    var tot = tt('Subtotal', m(T[0])) + (T[1] ? tt('Descuento', '-' + m(T[1])) : '') + (T[2] > 0 ? tt('Monto exento (E)', m(T[2])) : '');
+    (a[9] || []).forEach(function (b) { tot += tt('Base imponible ' + esc(b[0]) + '%', m(b[1])) + tt(esc(a[10]) + ' ' + esc(b[0]) + '%', m(b[2])); });
+    tot += tt('TOTAL', m(T[3]), 1);
+    app.innerHTML = '<div class="bar"><b>GUÍA DE SERVICIO DIGITAL</b><button class="btn" onclick="window.print()">Imprimir / Guardar PDF</button></div><div class="doc">' + (a[12] ? '<div class="st">ANULADA</div>' : '') +
+      '<div class="top"><div class="em"><div class="nm">' + esc(I[0]) + '</div>' + (I[1] ? 'RIF: <b>' + esc(I[1]) + '</b><br>' : '') + esc(I[2]) + (I[3] ? '<br>Tel. ' + esc(I[3]) : '') + '</div><div class="id"><div class="ti">GUÍA DE SERVICIO</div>N.º de guía <b>' + esc(a[1]) + '</b><br>Fecha: <b>' + fecha + '</b></div></div>' +
+      '<div class="box"><b>Cliente</b>' + rows([['Nombre', C[0]], ['RIF / C.I.', C[1]], ['Teléfono', C[2]], ['Dirección', C[3]], ['Condición de pago', a[5]]]) + '</div>' +
+      '<table class="it"><thead><tr><th>Código</th><th>Descripción</th><th class="r">Cant.</th><th class="r">Precio</th><th class="r">Total</th></tr></thead><tbody>' + (a[7] || []).map(function (i) { return '<tr><td>' + esc(i[0]) + '</td><td>' + esc(i[1]) + (i[4] === 'E' ? ' (E)' : '') + '</td><td class="r">' + q(i[2]) + '</td><td class="r">' + m(i[3]) + '</td><td class="r">' + m(Math.round(i[2] * i[3] * 100) / 100) + '</td></tr>'; }).join('') + '</tbody></table>' +
+      '<table class="tot"><tbody>' + tot + '</tbody></table>' + (a[11] ? '<div class="box">' + esc(a[11]) + '</div>' : '') +
+      '<div class="foot"><b>Documento sin valor fiscal.</b> No es una factura ni lleva número de control. Los datos viajan dentro del enlace y no se guardan en ningún servidor.</div></div><div class="tip">Hecho con Nexo Gestión · Botello Soluciones Informáticas</div>';
+    document.title = 'Guía de servicio ' + a[1] + ' · ' + I[0];
+  }
   function renderGuia(a) {
     var I = a[3], D = a[4], T = a[7], d = new Date(a[2]), p2 = function (n) { return ('0' + n).slice(-2); }, fecha = p2(d.getDate()) + '/' + p2(d.getMonth() + 1) + '/' + d.getFullYear();
     var rows = function (o) { return o.filter(function (r) { return r[1]; }).map(function (r) { return '<div><span style="color:#5B6590">' + esc(r[0]) + ':</span> <b>' + esc(r[1]) + '</b></div>'; }).join(''); };
@@ -60,6 +76,7 @@ table{width:100%;border-collapse:collapse;font-size:13.5px}th{text-align:left;ba
   }
   function render(a) {
     if (a[0] === 2) return renderGuia(a);
+    if (a[0] === 3) return renderServ(a);
     if (a[0] !== 1) throw new Error('Esta factura se generó con una versión que este visor no reconoce.');
     var cur = a[5], dec = (cur === 'COP' ? 0 : 2);
     var m = function (v) { v = Number(v) || 0; return v.toLocaleString('de-DE', { minimumFractionDigits: dec, maximumFractionDigits: dec }); };
