@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <meta name="referrer" content="no-referrer">
-<title>Factura digital · Nexo Gestión</title>
+<title>Documento digital · Nexo Gestión</title>
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <style>
 *{box-sizing:border-box}body{margin:0;background:#EEF1FA;color:#0B1230;font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
@@ -45,7 +45,21 @@ table{width:100%;border-collapse:collapse;font-size:13.5px}th{text-align:left;ba
     else if (kind !== 'j.') throw new Error('El enlace está incompleto o dañado.');
     return JSON.parse(new TextDecoder().decode(bytes));
   }
+  function renderGuia(a) {
+    var I = a[3], D = a[4], T = a[7], d = new Date(a[2]), p2 = function (n) { return ('0' + n).slice(-2); }, fecha = p2(d.getDate()) + '/' + p2(d.getMonth() + 1) + '/' + d.getFullYear();
+    var rows = function (o) { return o.filter(function (r) { return r[1]; }).map(function (r) { return '<div><span style="color:#5B6590">' + esc(r[0]) + ':</span> <b>' + esc(r[1]) + '</b></div>'; }).join(''); };
+    var tot = 0; (a[8] || []).forEach(function (i) { tot += Number(i[2]) || 0; });
+    app.innerHTML = '<div class="bar"><b>GUÍA DE DESPACHO DIGITAL</b><button class="btn" onclick="window.print()">Imprimir / Guardar PDF</button></div><div class="doc">' + (a[10] ? '<div class="st">ANULADA</div>' : '') +
+      '<div class="top"><div class="em"><div class="nm">' + esc(I[0]) + '</div>' + (I[1] ? 'RIF: <b>' + esc(I[1]) + '</b><br>' : '') + esc(I[2]) + (I[3] ? '<br>Tel. ' + esc(I[3]) : '') + '</div><div class="id"><div class="ti">GUÍA DE DESPACHO</div>N.º <b>' + esc(a[1]) + '</b><br>Fecha: <b>' + fecha + '</b>' + (a[11] ? '<br>Venta: <b>' + esc(a[11]) + '</b>' : '') + '</div></div>' +
+      '<div class="box"><b>Destinatario</b>' + rows([['Nombre', D[0]], ['RIF / C.I.', D[1]], ['Teléfono', D[2]], ['Entrega en', D[3]]]) + '</div>' +
+      '<div class="box"><b>Traslado</b>' + rows([['Motivo', a[5]], ['Origen', a[6]], ['Conductor', T[0]], ['C.I. / RIF', T[1]], ['Placa', T[2]], ['Vehículo', T[3]]]) + '</div>' +
+      '<table class="it"><thead><tr><th>Código</th><th>Mercancía</th><th class="r">Cantidad</th></tr></thead><tbody>' + (a[8] || []).map(function (i) { return '<tr><td>' + esc(i[0]) + '</td><td>' + esc(i[1]) + '</td><td class="r">' + (Number(i[2]) || 0).toLocaleString('de-DE', { maximumFractionDigits: 3 }) + '</td></tr>'; }).join('') + '</tbody></table>' +
+      '<div class="pay">Total de líneas: <b>' + (a[8] || []).length + '</b> · Total de unidades: <b>' + tot.toLocaleString('de-DE', { maximumFractionDigits: 3 }) + '</b></div>' + (a[9] ? '<div class="box">' + esc(a[9]) + '</div>' : '') +
+      '<div class="foot">Copia digital de la guía de despacho emitida por el negocio. Es un documento de control interno y acompaña la mercancía durante su traslado. Los datos viajan dentro del enlace y no se guardan en ningún servidor.</div></div><div class="tip">Hecho con Nexo Gestión · Botello Soluciones Informáticas</div>';
+    document.title = 'Guía ' + a[1] + ' · ' + I[0];
+  }
   function render(a) {
+    if (a[0] === 2) return renderGuia(a);
     if (a[0] !== 1) throw new Error('Esta factura se generó con una versión que este visor no reconoce.');
     var cur = a[5], dec = (cur === 'COP' ? 0 : 2);
     var m = function (v) { v = Number(v) || 0; return v.toLocaleString('de-DE', { minimumFractionDigits: dec, maximumFractionDigits: dec }); };
