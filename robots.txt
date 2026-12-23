@@ -1,7 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /factura/
 
 Sitemap: https://botellosolucionesinformaticas.com/sitemap.xml
-
-User-agent: *
-Disallow: /factura/

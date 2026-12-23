@@ -22,3 +22,5 @@ details{background:var(--panel);border:1px solid var(--line);border-radius:12px;
 .more{display:flex;gap:10px;flex-wrap:wrap}.more a{padding:8px 14px;border:1px solid var(--line);border-radius:99px;text-decoration:none;color:var(--text);font-size:15px}
 footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:15px}footer b{color:var(--text)}
 .note{border-left:4px solid var(--brass);background:var(--panel2);padding:14px 18px;border-radius:0 12px 12px 0;color:#E4DAC2}
+
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.15);transition:transform .15s}.wa-float:hover{transform:scale(1.07)}.wa-float svg{width:30px;height:30px;fill:#fff}
