@@ -8,24 +8,24 @@
 <title>Documento digital · Nexo Gestión</title>
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <style>
-*{box-sizing:border-box}body{margin:0;background:#EEF1FA;color:#0B1230;font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:#F6F1E3;color:#0A0A08;font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 .wrap{max-width:780px;margin:0 auto;padding:18px 14px 40px}
 .bar{display:flex;gap:10px;align-items:center;justify-content:space-between;margin-bottom:12px;flex-wrap:wrap}
-.bar b{font-size:13px;letter-spacing:.04em;color:#43507A}
-.btn{border:0;border-radius:10px;background:linear-gradient(135deg,#10B981,#2563EB);color:#fff;font:600 14px system-ui;padding:11px 16px;cursor:pointer}
-.doc{background:#fff;border-radius:16px;box-shadow:0 6px 28px rgba(11,18,48,.10);padding:26px 24px;position:relative;overflow:hidden}
-.top{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;border-bottom:2px solid #0B1230;padding-bottom:14px}
+.bar b{font-size:13px;letter-spacing:.04em;color:#4A3F22}
+.btn{border:0;border-radius:10px;background:linear-gradient(135deg,#10B981,#E0B94E);color:#fff;font:600 14px system-ui;padding:11px 16px;cursor:pointer}
+.doc{background:#fff;border-radius:16px;box-shadow:0 6px 28px rgba(14,11,5,.10);padding:26px 24px;position:relative;overflow:hidden}
+.top{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;border-bottom:2px solid #0A0A08;padding-bottom:14px}
 .em{font-size:13px;line-height:1.45}.em .nm{font-size:18px;font-weight:800}
 .id{text-align:right;font-size:13px}.ti{font-size:22px;font-weight:800;letter-spacing:.02em}
 .box{border:1px solid #D9DEEE;border-radius:10px;padding:10px 12px;margin:14px 0;font-size:14px}
-table{width:100%;border-collapse:collapse;font-size:13.5px}th{text-align:left;background:#EEF1FA;padding:7px 8px;font-size:12px;letter-spacing:.03em}td{padding:7px 8px;border-bottom:1px solid #EDF0F8;vertical-align:top}
+table{width:100%;border-collapse:collapse;font-size:13.5px}th{text-align:left;background:#F6F1E3;padding:7px 8px;font-size:12px;letter-spacing:.03em}td{padding:7px 8px;border-bottom:1px solid #F4EFE2;vertical-align:top}
 .r{text-align:right;white-space:nowrap}
-.tot{margin:12px 0 0 auto;max-width:360px}.tot td{border:0;padding:4px 8px}.tot .t td{font-size:17px;font-weight:800;border-top:2px solid #0B1230;padding-top:8px}
+.tot{margin:12px 0 0 auto;max-width:360px}.tot td{border:0;padding:4px 8px}.tot .t td{font-size:17px;font-weight:800;border-top:2px solid #0A0A08;padding-top:8px}
 .pay{font-size:13px;margin-top:12px}.pay span{display:inline-block;margin-right:14px}
-.foot{margin-top:18px;font-size:11.5px;color:#4A5480;line-height:1.5;border-top:1px solid #E4E8F4;padding-top:12px;word-break:break-word}
+.foot{margin-top:18px;font-size:11.5px;color:#5A4C28;line-height:1.5;border-top:1px solid #E8E0CB;padding-top:12px;word-break:break-word}
 .st{position:absolute;right:-40px;top:34px;transform:rotate(35deg);background:#B91C1C;color:#fff;font-weight:800;letter-spacing:.12em;padding:6px 60px;font-size:13px}
-.err{background:#fff;border-radius:16px;padding:28px 22px;text-align:center;box-shadow:0 6px 28px rgba(11,18,48,.10)}
-.tip{font-size:12px;color:#5B6590;margin-top:14px;text-align:center}
+.err{background:#fff;border-radius:16px;padding:28px 22px;text-align:center;box-shadow:0 6px 28px rgba(14,11,5,.10)}
+.tip{font-size:12px;color:#6E6040;margin-top:14px;text-align:center}
 @media print{body{background:#fff}.bar,.tip{display:none}.doc{box-shadow:none;border-radius:0;padding:0}}
 @media(max-width:520px){.id{text-align:left}table.it th:nth-child(1),table.it td:nth-child(1){display:none}}
 </style>
@@ -37,7 +37,7 @@ table{width:100%;border-collapse:collapse;font-size:13.5px}th{text-align:left;ba
   var app = document.getElementById('app');
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
   var TIT = { FAC: 'FACTURA', NC: 'NOTA DE CRÉDITO', ND: 'NOTA DE DÉBITO', OE: 'ORDEN DE ENTREGA' };
-  function fail(m) { app.innerHTML = '<div class="err"><h2 style="margin:0 0 8px">No se pudo abrir la factura</h2><p style="margin:0;color:#5B6590">' + esc(m) + '</p></div>'; }
+  function fail(m) { app.innerHTML = '<div class="err"><h2 style="margin:0 0 8px">No se pudo abrir la factura</h2><p style="margin:0;color:#6E6040">' + esc(m) + '</p></div>'; }
   function unb64(s) { s = s.replace(/-/g, '+').replace(/_/g, '/'); while (s.length % 4) s += '='; var b = atob(s), u = new Uint8Array(b.length); for (var i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); return u; }
   async function parse(h) {
     var kind = h.slice(0, 2), bytes = unb64(h.slice(2));
@@ -48,7 +48,7 @@ table{width:100%;border-collapse:collapse;font-size:13.5px}th{text-align:left;ba
   function renderServ(a) {
     var I = a[3], C = a[4], cur = a[6], d = new Date(a[2]), p2 = function (n) { return ('0' + n).slice(-2); }, fecha = p2(d.getDate()) + '/' + p2(d.getMonth() + 1) + '/' + d.getFullYear();
     var m = function (v) { return (cur + ' ' + (Number(v) || 0).toLocaleString('de-DE', { minimumFractionDigits: 2, maximumFractionDigits: 2 })); }, q = function (v) { return (Number(v) || 0).toLocaleString('de-DE', { maximumFractionDigits: 3 }); };
-    var rows = function (o) { return o.filter(function (r) { return r[1]; }).map(function (r) { return '<div><span style="color:#5B6590">' + esc(r[0]) + ':</span> <b>' + esc(r[1]) + '</b></div>'; }).join(''); };
+    var rows = function (o) { return o.filter(function (r) { return r[1]; }).map(function (r) { return '<div><span style="color:#6E6040">' + esc(r[0]) + ':</span> <b>' + esc(r[1]) + '</b></div>'; }).join(''); };
     var T = a[8], tt = function (x, y, c) { return '<tr' + (c ? ' class="t"' : '') + '><td>' + x + '</td><td class="r">' + y + '</td></tr>'; };
     var tot = tt('Subtotal', m(T[0])) + (T[1] ? tt('Descuento', '-' + m(T[1])) : '') + (T[2] > 0 ? tt('Monto exento (E)', m(T[2])) : '');
     (a[9] || []).forEach(function (b) { tot += tt('Base imponible ' + esc(b[0]) + '%', m(b[1])) + tt(esc(a[10]) + ' ' + esc(b[0]) + '%', m(b[2])); });
@@ -58,12 +58,12 @@ table{width:100%;border-collapse:collapse;font-size:13.5px}th{text-align:left;ba
       '<div class="box"><b>Cliente</b>' + rows([['Nombre', C[0]], ['RIF / C.I.', C[1]], ['Teléfono', C[2]], ['Dirección', C[3]], ['Condición de pago', a[5]]]) + '</div>' +
       '<table class="it"><thead><tr><th>Código</th><th>Descripción</th><th class="r">Cant.</th><th class="r">Precio</th><th class="r">Total</th></tr></thead><tbody>' + (a[7] || []).map(function (i) { return '<tr><td>' + esc(i[0]) + '</td><td>' + esc(i[1]) + (i[4] === 'E' ? ' (E)' : '') + '</td><td class="r">' + q(i[2]) + '</td><td class="r">' + m(i[3]) + '</td><td class="r">' + m(Math.round(i[2] * i[3] * 100) / 100) + '</td></tr>'; }).join('') + '</tbody></table>' +
       '<table class="tot"><tbody>' + tot + '</tbody></table>' + (a[11] ? '<div class="box">' + esc(a[11]) + '</div>' : '') +
-      '<div class="foot"><b>Documento sin valor fiscal.</b> No es una factura ni lleva número de control. Los datos viajan dentro del enlace y no se guardan en ningún servidor.</div></div><div class="tip">Hecho con Nexo Gestión · Botello Soluciones Informáticas</div>';
+      '<div class="foot"><b>Documento sin valor fiscal.</b> No es una factura ni lleva número de control. Los datos viajan dentro del enlace y no se guardan en ningún servidor.</div></div><div class="tip">Hecho con Nexo Gestión · Botello Company</div>';
     document.title = 'Guía de servicio ' + a[1] + ' · ' + I[0];
   }
   function renderGuia(a) {
     var I = a[3], D = a[4], T = a[7], d = new Date(a[2]), p2 = function (n) { return ('0' + n).slice(-2); }, fecha = p2(d.getDate()) + '/' + p2(d.getMonth() + 1) + '/' + d.getFullYear();
-    var rows = function (o) { return o.filter(function (r) { return r[1]; }).map(function (r) { return '<div><span style="color:#5B6590">' + esc(r[0]) + ':</span> <b>' + esc(r[1]) + '</b></div>'; }).join(''); };
+    var rows = function (o) { return o.filter(function (r) { return r[1]; }).map(function (r) { return '<div><span style="color:#6E6040">' + esc(r[0]) + ':</span> <b>' + esc(r[1]) + '</b></div>'; }).join(''); };
     var tot = 0; (a[8] || []).forEach(function (i) { tot += Number(i[2]) || 0; });
     app.innerHTML = '<div class="bar"><b>GUÍA DE DESPACHO DIGITAL</b><button class="btn" onclick="window.print()">Imprimir / Guardar PDF</button></div><div class="doc">' + (a[10] ? '<div class="st">ANULADA</div>' : '') +
       '<div class="top"><div class="em"><div class="nm">' + esc(I[0]) + '</div>' + (I[1] ? 'RIF: <b>' + esc(I[1]) + '</b><br>' : '') + esc(I[2]) + (I[3] ? '<br>Tel. ' + esc(I[3]) : '') + '</div><div class="id"><div class="ti">GUÍA DE DESPACHO</div>N.º <b>' + esc(a[1]) + '</b><br>Fecha: <b>' + fecha + '</b>' + (a[11] ? '<br>Venta: <b>' + esc(a[11]) + '</b>' : '') + '</div></div>' +
@@ -71,7 +71,7 @@ table{width:100%;border-collapse:collapse;font-size:13.5px}th{text-align:left;ba
       '<div class="box"><b>Traslado</b>' + rows([['Motivo', a[5]], ['Origen', a[6]], ['Conductor', T[0]], ['C.I. / RIF', T[1]], ['Placa', T[2]], ['Vehículo', T[3]]]) + '</div>' +
       '<table class="it"><thead><tr><th>Código</th><th>Mercancía</th><th class="r">Cantidad</th></tr></thead><tbody>' + (a[8] || []).map(function (i) { return '<tr><td>' + esc(i[0]) + '</td><td>' + esc(i[1]) + '</td><td class="r">' + (Number(i[2]) || 0).toLocaleString('de-DE', { maximumFractionDigits: 3 }) + '</td></tr>'; }).join('') + '</tbody></table>' +
       '<div class="pay">Total de líneas: <b>' + (a[8] || []).length + '</b> · Total de unidades: <b>' + tot.toLocaleString('de-DE', { maximumFractionDigits: 3 }) + '</b></div>' + (a[9] ? '<div class="box">' + esc(a[9]) + '</div>' : '') +
-      '<div class="foot">Copia digital de la guía de despacho emitida por el negocio. Es un documento de control interno y acompaña la mercancía durante su traslado. Los datos viajan dentro del enlace y no se guardan en ningún servidor.</div></div><div class="tip">Hecho con Nexo Gestión · Botello Soluciones Informáticas</div>';
+      '<div class="foot">Copia digital de la guía de despacho emitida por el negocio. Es un documento de control interno y acompaña la mercancía durante su traslado. Los datos viajan dentro del enlace y no se guardan en ningún servidor.</div></div><div class="tip">Hecho con Nexo Gestión · Botello Company</div>';
     document.title = 'Guía ' + a[1] + ' · ' + I[0];
   }
   function render(a) {
@@ -89,7 +89,7 @@ table{width:100%;border-collapse:collapse;font-size:13.5px}th{text-align:left;ba
       '<div class="id"><div class="ti">' + tipo + '</div>N.º <b>' + esc(a[2]) + '</b>' + (a[1] === 'OE' ? '' : '<br>N.º de Control: <b>' + esc(a[3] || '—') + '</b>') + '<br>Fecha: <b>' + fecha + '</b></div></div>' +
       '<div class="box"><b>' + (a[1] === 'OE' ? 'Receptor' : 'Adquirente') + ':</b> ' + esc(B[0] || 'Consumidor final') + ' · <b>RIF / C.I.:</b> ' + esc(B[1] || '—') + (B[2] ? '<br><b>Domicilio:</b> ' + esc(B[2]) : '') + '</div>';
     if (short) {
-      h += '<div class="box"><b>Total ' + esc(cur) + ':</b> <span style="font-size:20px;font-weight:800">' + m(a[8]) + '</span><br><span style="color:#5B6590;font-size:12.5px">Este QR trae un resumen del documento. El detalle de los productos está en la copia impresa o en el enlace que te envió el negocio.</span></div>';
+      h += '<div class="box"><b>Total ' + esc(cur) + ':</b> <span style="font-size:20px;font-weight:800">' + m(a[8]) + '</span><br><span style="color:#6E6040;font-size:12.5px">Este QR trae un resumen del documento. El detalle de los productos está en la copia impresa o en el enlace que te envió el negocio.</span></div>';
     } else {
       var items = a[14] || [], T = a[15] || [0, 0, 0, 0], F = a[16] || [], X = a[17] || [], G = a[18], P = a[19] || [], note = a[20], ref = a[21], imp = a[22], noPrice = a[1] === 'OE';
       h += (ref ? '<div class="box"><b>Documento afectado:</b> ' + esc(TIT[ref[0]] || ref[0]) + ' N.º ' + esc(ref[1]) + ' · Control ' + esc(ref[2]) + '</div>' : '') +
@@ -109,7 +109,7 @@ table{width:100%;border-collapse:collapse;font-size:13.5px}th{text-align:left;ba
       if (imp) h += '<div class="foot">Imprenta digital autorizada: <b>' + esc(imp[0]) + '</b> · RIF ' + esc(imp[1]) + ' · Providencia ' + esc(imp[2]) + ' de fecha ' + esc(imp[3]) + '</div>';
     }
     h += '<div class="foot">Código de operación: <b>' + esc(a[11] || '—') + '</b>' + (a[12] ? ' · Control asignado: ' + esc(a[12]) : '') + (a[10] ? '<br>Integridad: ' + esc(a[10]) : '') + '<br>Copia digital de la factura emitida por el negocio. Los datos viajan dentro del enlace y no se guardan en ningún servidor. Si tienes dudas, consúltalas con el emisor.</div></div>' +
-      '<div class="tip">Hecho con Nexo Gestión · Botello Soluciones Informáticas</div>';
+      '<div class="tip">Hecho con Nexo Gestión · Botello Company</div>';
     app.innerHTML = h; document.title = tipo.charAt(0) + tipo.slice(1).toLowerCase() + ' ' + a[2] + ' · ' + I[0];
   }
   var hash = location.hash.slice(1);
