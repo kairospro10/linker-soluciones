@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Botello Company · Software para negocios, finanzas personales y soporte informático</title>
-<meta name="description" content="Botello Company: Nexo Gestión (ventas, inventario y caja para negocios), Nexo Personal (finanzas personales) y soporte informático. Programas para Windows, prueba gratis 7 días.">
+<title>Botello Company · Sistemas a la medida y software para negocios</title>
+<meta name="description" content="Botello Company crea sistemas a la medida para ferreterías, restaurantes, panaderías, tiendas y talleres: ventas, inventario, facturación y finanzas. Prueba Nexo gratis 7 días.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#050505">
 <link rel="canonical" href="https://botellosolucionesinformaticas.com/">
@@ -17,262 +17,185 @@
 <meta property="og:url" content="https://botellosolucionesinformaticas.com/">
 <meta property="og:image" content="https://botellosolucionesinformaticas.com/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Cardo:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="preload" href="/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://botellosolucionesinformaticas.com/#website", "url": "https://botellosolucionesinformaticas.com/", "name": "Botello Company", "alternateName": ["Botello Company, C.A.", "Botello Soluciones Informáticas"], "inLanguage": "es", "publisher": {"@id": "https://botellosolucionesinformaticas.com/#org"}}, {"@type": ["Organization", "ProfessionalService"], "@id": "https://botellosolucionesinformaticas.com/#org", "name": "Botello Company", "legalName": "Botello Company, C.A.", "founder": {"@type": "Person", "name": "Linkerth Bladimir Botello Bonilla", "jobTitle": "CEO y creador de Nexo Gestión"}, "slogan": "Pasión por la excelencia", "url": "https://botellosolucionesinformaticas.com/", "telephone": "+573192839826", "areaServed": ["CO", "VE"], "alternateName": ["Botello Company", "Botello Soluciones Informáticas", "Linker Soluciones"], "description": "Sistemas personalizados y sistemas en la nube para todo tipo de clientes, con especialidad en finanzas en Venezuela y facturación electrónica integrada. Nexo Gestión, Nexo Personal y soporte informático.", "knowsAbout": ["Software para negocios", "Finanzas personales", "Mantenimiento de computadores", "Soporte informático", "Inventario y facturación", "Facturación electrónica", "Sistemas financieros para empresas en Venezuela", "Desarrollo de software a la medida", "Sistemas en la nube para empresas", "Sistemas para panaderías con varias sedes"], "contactPoint": [{"@type": "ContactPoint", "telephone": "+573236279618", "contactType": "sales", "areaServed": ["CO", "VE"], "availableLanguage": "es"}, {"@type": "ContactPoint", "telephone": "+573192839826", "contactType": "customer support", "areaServed": ["CO", "VE"], "availableLanguage": "es"}]}, {"@type": "SoftwareApplication", "name": "Nexo Gestión", "applicationCategory": "BusinessApplication", "operatingSystem": "Windows 10, Windows 11", "description": "Programa de ventas, inventario, compras, caja y cuentas para negocios de comercio, servicios y restaurantes. Multimoneda, código de barras y usuarios con roles.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "COP", "description": "Prueba gratuita de 7 días"}, "publisher": {"@id": "https://botellosolucionesinformaticas.com/#org"}}, {"@type": "SoftwareApplication", "name": "Nexo Personal", "applicationCategory": "FinanceApplication", "operatingSystem": "Windows 10, Windows 11", "description": "Programa de finanzas personales para Windows: ingresos, gastos, presupuestos, metas de ahorro y deudas en varias monedas. Datos guardados solo en tu computador.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "COP", "description": "Prueba gratuita de 7 días"}, "publisher": {"@id": "https://botellosolucionesinformaticas.com/#org"}}]}</script>
 <style>
-/* Plan: negro profundo + dorado Botello Company. Idea: líneas que enlazan problema → solución (Linker = enlace). */
+@font-face{font-family:'Bricolage';src:url(/fonts/bricolage.woff2) format('woff2');font-weight:200 800;font-display:swap}
+@font-face{font-family:'Figtree';src:url(/fonts/figtree.woff2) format('woff2');font-weight:300 900;font-display:swap}
+@font-face{font-family:'Cardo';src:url(/fonts/cardo-italic.woff2) format('woff2');font-style:italic;font-weight:400;font-display:swap}
 :root{
-  --ink:#050505; --panel:#0D0C0A; --panel2:#16130E; --line:#2C2515; --text:#F6F0E0; --muted:#A9A08C;
-  --brass:#E0B94E; --blue:#F0D27A; --ok:#34D399; --bad:#F87171;
-  --display:'Bricolage Grotesque','Segoe UI',system-ui,sans-serif; --body:'DM Sans','Segoe UI',system-ui,sans-serif;
-  --r:16px; color-scheme:dark;
+  --ink:#050505;--panel:#0E0D0A;--panel2:#17140D;--line:#2C2616;--line2:#4A3C19;--text:#F7F2E4;--soft:#D6CDB8;--muted:#A9A08C;
+  --brass:#E0B94E;--brass2:#F0D27A;--onb:#1A1204;--ok:#4ADE9C;--bad:#F58A84;--wa:#25D366;
+  --display:'Bricolage','Segoe UI',system-ui,sans-serif;--body:'Figtree','Segoe UI',system-ui,sans-serif;--r:18px;color-scheme:dark;
 }
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--ink);color:var(--text);font:400 17px/1.6 var(--body);-webkit-font-smoothing:antialiased}
-img,svg{max-width:100%}
-a{color:inherit}
-.wrap{width:min(1160px,100% - 32px);margin-inline:auto}
-h1,h2,h3{font-family:var(--display);line-height:1.08;margin:0;text-wrap:balance;letter-spacing:-.02em}
-h1{font-size:clamp(2.3rem,6.2vw,4.4rem);font-weight:800}
-h2{font-size:clamp(1.8rem,4vw,2.9rem);font-weight:700}
-h3{font-size:1.2rem;font-weight:700;letter-spacing:-.01em}
-p{margin:0;text-wrap:pretty}
-.eyebrow{font:700 12px/1 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--brass)}
-.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 22px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:var(--text);font:700 16px var(--body);text-decoration:none;cursor:pointer;transition:transform .15s,border-color .15s,background .15s}
-.btn:hover{border-color:var(--brass);transform:translateY(-1px)}
-.btn.pri{background:var(--brass);border-color:var(--brass);color:#1A1204}
-.btn.pri:hover{background:#F0C165}
-.btn.blue{background:var(--blue);border-color:var(--blue);color:#fff}
-.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
-.btn svg{width:20px;height:20px;flex:none}
-header{position:sticky;top:0;z-index:20;background:rgba(5,5,5,.82);backdrop-filter:blur(14px);border-bottom:1px solid rgba(44,37,21,.7)}
-.bar{display:flex;align-items:center;gap:20px;min-height:68px}
-.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font:800 20px var(--display);letter-spacing:-.02em}
-.brand svg{flex:none}.bw{display:block;line-height:1.02;white-space:nowrap}.brand .bw small{display:none}.bw em{display:block;font:700 13px var(--display);font-style:normal;letter-spacing:.01em;color:#E0B94E;margin-top:3px}.brand small{display:block;font:500 11px/1 var(--body);letter-spacing:.14em;color:var(--muted);text-transform:uppercase;margin-top:3px}
+*{box-sizing:border-box}[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--ink);color:var(--text);font:400 17px/1.6 var(--body);-webkit-font-smoothing:antialiased;overflow-x:clip}
+img,svg,video{max-width:100%}a{color:inherit}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance;line-height:1.06}
+h1{font-size:clamp(2.6rem,4.75vw,4.3rem);font-weight:800;letter-spacing:-.035em;line-height:1}
+h2{font-size:clamp(2rem,4.2vw,3.35rem);font-weight:750;letter-spacing:-.03em}
+h3{font-size:1.25rem;font-weight:700;letter-spacing:-.01em;line-height:1.2}
+p{margin:0;text-wrap:pretty}ul,ol{list-style:none;margin:0;padding:0}
+section{padding:112px 0}
+.head{max-width:720px;margin-bottom:48px}.head p{margin-top:18px;color:var(--soft);font-size:1.14rem;max-width:60ch}
+.lb{color:var(--brass);font-weight:650;font-size:15px}
+:focus-visible{outline:3px solid var(--brass);outline-offset:3px;border-radius:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:12px;border:1px solid var(--line2);color:var(--text);font:700 16px/1.2 var(--body);text-decoration:none;cursor:pointer;background:transparent;transition:background .18s,border-color .18s,transform .12s;text-align:center}
+.btn:hover{border-color:var(--brass);background:rgba(224,185,78,.08)}.btn:active{transform:scale(.98)}
+.btn.pri{background:var(--brass);border-color:var(--brass);color:var(--onb)}.btn.pri:hover{background:var(--brass2);border-color:var(--brass2)}
+.btn.wa{background:var(--wa);border-color:var(--wa);color:#06210F}.btn.wa:hover{background:#4BE384}
+.btn svg{width:20px;height:20px;flex:none}.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+/* encabezado */
+header{position:sticky;top:0;z-index:40;background:rgba(5,5,5,.86);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:24px;min-height:70px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font:800 20px/1.02 var(--display);letter-spacing:-.02em;white-space:nowrap}
+.brand em{display:block;font:700 13px var(--display);font-style:normal;color:var(--brass);margin-top:3px;letter-spacing:0}.brand svg{flex:none}
 nav{margin-left:auto;display:flex;align-items:center;gap:26px}
-nav a.l{text-decoration:none;color:var(--muted);font-weight:500;font-size:15px}
-nav a.l:hover{color:var(--text)}
-@media(max-width:860px){nav a.l{display:none}}
-.hero{position:relative;padding:72px 0 88px;overflow:hidden}
-.hero::before{content:"";position:absolute;inset:-20% -10% auto 35%;height:90%;background:radial-gradient(closest-side,rgba(224,185,78,.22),transparent 70%);pointer-events:none}
-.hero .grid{display:grid;grid-template-columns:1.02fr .98fr;gap:56px;align-items:center;position:relative}
-.hero h1 em{font-style:normal;color:var(--brass)}
-.hero .sub{margin-top:22px;font-size:1.2rem;color:var(--muted);max-width:34em}
-.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
-.ticks{display:flex;flex-wrap:wrap;gap:10px 22px;margin:30px 0 0;padding:0;list-style:none;color:var(--muted);font-size:14.5px}
-.ticks li{display:flex;align-items:center;gap:8px}
-.ticks svg{width:16px;height:16px;color:var(--ok);flex:none}
-@media(max-width:900px){.hero{padding:44px 0 56px}.hero .grid{grid-template-columns:1fr;gap:40px}}
-.mock{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:20px;box-shadow:0 40px 80px -30px rgba(0,0,0,.7);overflow:hidden}
-.mock-top{display:flex;align-items:center;gap:8px;padding:12px 16px;border-bottom:1px solid var(--line);background:var(--panel2)}
-.dot{width:10px;height:10px;border-radius:50%;background:#3A3220}
-.mock-top span.t{margin-left:8px;font-size:12px;color:var(--muted)}
-.mock-top .pill{margin-left:auto;font-size:11.5px;font-weight:700;padding:4px 10px;border-radius:99px;border:1px solid var(--line);color:var(--brass)}
-.mock-body{display:grid;grid-template-columns:104px 1fr;min-height:330px}
-.side{border-right:1px solid var(--line);padding:14px 10px;display:flex;flex-direction:column;gap:6px;font-size:11.5px;color:var(--muted)}
-.side b{padding:7px 9px;border-radius:8px;font-weight:500}.side b.on{background:rgba(224,185,78,.18);color:#E8D49A}
-.main{padding:16px}
-.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-.k{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:11px 12px}
-.k i{display:block;font-style:normal;font-size:10.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
-.k strong{display:block;margin-top:4px;font:700 18px var(--display);font-variant-numeric:tabular-nums}
-.k.hl{background:var(--blue);border-color:var(--blue)}.k.hl i{color:#F3E7C2}
-.chart{margin-top:12px;background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:12px 12px 6px}
-.chart i{font-style:normal;font-size:10.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
-.chart svg{display:block;width:100%;height:96px;margin-top:6px}
-.cobro{margin-top:12px;display:flex;align-items:center;gap:10px;font-size:12px;color:var(--muted);background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
-.cobro b{color:var(--text)}
-.cobro .usd{margin-left:auto;color:var(--ok);font-weight:700}
-.note{margin-top:10px;font-size:12px;color:var(--muted);text-align:center}
-@media(max-width:520px){.mock-body{grid-template-columns:1fr}.side{display:none}.k strong{font-size:14px}}
-section{padding:88px 0}
-section.alt{background:linear-gradient(180deg,var(--panel),var(--ink))}
-.head{max-width:760px;margin-bottom:44px}
-.head h2{margin-top:14px}
-.head p{margin-top:16px;color:var(--muted);font-size:1.1rem}
-@media(max-width:700px){section{padding:60px 0}}
-.pairs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.pair{display:grid;grid-template-columns:1fr 36px 1fr;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
-.pair>div{padding:22px}
-.pair .p{background:rgba(248,113,113,.05)}
-.pair small{display:block;font:700 11px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;margin-bottom:10px}
-.pair .p small{color:var(--bad)}.pair .s small{color:var(--ok)}
-.pair .p h3{font-size:1.05rem}
-.pair .s p{color:#E4DAC2;font-size:15.5px}
-.pair .arrow{display:grid;place-items:center;padding:0;background:var(--panel2);color:var(--brass);border-inline:1px solid var(--line)}
-.pair .arrow svg{width:18px;height:18px}
-@media(max-width:1000px){.pairs{grid-template-columns:1fr}}
-@media(max-width:560px){.pair{grid-template-columns:1fr}.pair .arrow{height:30px;border-inline:0;border-block:1px solid var(--line)}.pair .arrow svg{transform:rotate(90deg)}}
-.prod{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:start}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:34px}
-.card h3{font-size:1.9rem}
-.card .tag{display:inline-block;margin-bottom:14px;font:700 11.5px/1 var(--body);letter-spacing:.12em;text-transform:uppercase;padding:7px 11px;border-radius:99px;background:rgba(224,185,78,.12);color:var(--brass)}
-.feat{display:grid;grid-template-columns:1fr 1fr;gap:14px 24px;margin:26px 0 0;padding:0;list-style:none}
-.feat li{display:flex;gap:11px;color:#E4DAC2;font-size:15.5px}
-.feat svg{width:20px;height:20px;color:var(--brass);flex:none;margin-top:2px}
-.dl{background:linear-gradient(160deg,#18130A,var(--panel));border-color:#3A2E14}
-.dl .ver{display:flex;flex-wrap:wrap;gap:8px 18px;margin:16px 0 22px;color:var(--muted);font-size:14.5px}
-.dl .ver b{color:var(--text)}
-.dl .btn{width:100%;justify-content:center;min-height:58px;font-size:18px}
-.steps{margin:26px 0 0;padding:0;list-style:none;counter-reset:s;display:grid;gap:14px}
-.steps li{counter-increment:s;display:flex;gap:14px;font-size:15.5px;color:#E4DAC2}
-.steps li::before{content:counter(s);flex:none;width:28px;height:28px;border-radius:50%;border:1px solid var(--brass);color:var(--brass);display:grid;place-items:center;font:700 13px var(--display)}
-.fine{margin-top:18px;font-size:13.5px;color:var(--muted)}
-@media(max-width:900px){.prod{grid-template-columns:1fr}.feat{grid-template-columns:1fr}.card{padding:26px}}
-.chips{display:flex;flex-wrap:wrap;gap:9px}
-.chips span{padding:8px 14px;border:1px solid var(--line);border-radius:99px;background:var(--panel);font-size:14.5px;color:#E4DAC2}
-.eng{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:34px}
-.eng div{padding:22px;border-radius:var(--r);background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--c)}
-.eng b{display:block;font:700 1.15rem var(--display);margin-bottom:6px}
-.eng p{color:var(--muted);font-size:15px}
-@media(max-width:800px){.eng{grid-template-columns:1fr}}
-.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.svc div{padding:26px;border-radius:var(--r);background:var(--panel);border:1px solid var(--line)}
-.svc svg{width:30px;height:30px;color:var(--brass);margin-bottom:16px}
-.svc p{margin-top:8px;color:var(--muted);font-size:15.5px}
-@media(max-width:860px){.svc{grid-template-columns:1fr}}
-.faq{max-width:820px}
-details{border-bottom:1px solid var(--line);padding:4px 0}
-summary{cursor:pointer;list-style:none;padding:18px 36px 18px 0;font:700 1.1rem var(--display);position:relative}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";position:absolute;right:4px;top:14px;font:500 28px/1 var(--body);color:var(--brass);transition:transform .2s}
-details[open] summary::after{transform:rotate(45deg)}
-details p{padding:0 0 20px;color:var(--muted);max-width:60ch}
-.contact{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center;padding:44px;border-radius:24px;background:linear-gradient(135deg,#1B160B,var(--panel) 70%);border:1px solid #3A2E14}
-.contact h2{font-size:clamp(1.7rem,3.4vw,2.5rem)}
-.contact .acts{display:grid;gap:12px}
-.contact .acts .btn{justify-content:center;min-height:56px}
-.contact .small{font-size:14px;color:var(--muted);text-align:center}
-@media(max-width:860px){.contact{grid-template-columns:1fr;padding:28px}}
-footer{padding:44px 0 56px;border-top:1px solid var(--line);color:var(--muted);font-size:14.5px}
-footer .row{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between}
-.wa{background:#25D366;border-color:#25D366;color:#06210F}
-.wa:hover{background:#3BE07A;border-color:#3BE07A}
-@media(prefers-reduced-motion:no-preference){
-  .hero .grid>div:first-child>*{animation:up .7s both}
-  .hero .grid>div:first-child>*:nth-child(2){animation-delay:.08s}.hero .grid>div:first-child>*:nth-child(3){animation-delay:.16s}.hero .grid>div:first-child>*:nth-child(4){animation-delay:.24s}.hero .grid>div:first-child>*:nth-child(5){animation-delay:.32s}
-  .mock{animation:up .9s .15s both}
-  @keyframes up{from{transform:translateY(14px);opacity:.01}to{transform:none;opacity:1}}
+nav a{white-space:nowrap}nav a.l{text-decoration:none;color:var(--soft);font-weight:550;font-size:15.5px;padding:8px 0}nav a.l:hover{color:var(--brass2)}
+nav .btn,.bar>.btn{min-height:44px;padding:0 18px;font-size:15px}
+.bar>.btn{display:none}
+.mt{display:none;width:46px;height:46px;border:1px solid var(--line2);border-radius:12px;background:none;color:var(--text);cursor:pointer;padding:0;place-items:center}
+.mt svg{width:22px;height:22px}.mt .x{display:none}.mt[aria-expanded=true] .x{display:block}.mt[aria-expanded=true] .h{display:none}
+@media(max-width:980px){
+  .bar{gap:12px}.bar>.btn{display:inline-flex;margin-left:auto}.mt{display:grid}
+  nav{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:0;padding:10px 20px 26px;background:#080705;border-bottom:1px solid var(--line2);height:calc(100dvh - 70px);overflow:auto}
+  nav.on{display:flex}nav a.l{font:700 1.45rem var(--display);padding:17px 0;border-bottom:1px solid var(--line);color:var(--text)}nav .btn{margin-top:24px;min-height:54px;font-size:17px}
 }
-.lead{margin-top:18px;color:#E4DAC2;font-size:1.08rem;max-width:36em}
-.socio .role{margin-top:6px;color:var(--text);font-weight:500}.socio p:not(.role){margin-top:14px;color:var(--muted);font-size:15.5px}.socio .tags{list-style:none;padding:0;margin:18px 0 0;display:flex;flex-wrap:wrap;gap:8px}.socio .tags li{border:1px solid #3A2E14;background:rgba(224,185,78,.08);color:var(--brass);border-radius:99px;padding:4px 12px;font-size:12.5px;font-weight:600}
-.socios{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,420px));gap:20px;margin-top:28px}.socio{padding:26px;border-radius:20px;background:linear-gradient(160deg,#1B160B,var(--panel));border:1px solid #3A2E14}.socio .av{width:64px;height:64px;border-radius:18px;background:var(--brass);color:#1A1204;display:grid;place-items:center;font:800 24px var(--display);margin-bottom:16px}.socio small{display:block;font:700 11.5px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--brass)}.socio h3{margin-top:10px;font-size:1.3rem}.socio img.av{width:96px;height:96px;border-radius:24px;object-fit:cover;border:2px solid var(--brass);background:none;display:block}
-.about{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
-.ceo{padding:32px;border-radius:20px;background:linear-gradient(160deg,#1B160B,var(--panel));border:1px solid #3A2E14}
-.ceo .av{width:96px;height:96px;border-radius:24px;object-fit:cover;border:2px solid var(--brass);display:block;margin-bottom:18px}
-.ceo small{display:block;font:700 11.5px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--brass)}
-.ceo h3{margin-top:10px;font-size:1.5rem}
-.ceo .role{margin-top:6px;color:var(--text);font-weight:500}
-.ceo p:last-child{margin-top:16px;color:var(--muted);font-size:15.5px}
-.svc .n{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;border:1px solid var(--brass);color:var(--brass);font:700 15px var(--display);margin-bottom:16px}
-@media(max-width:900px){.about{grid-template-columns:1fr}}
-@media(max-width:520px){.brand small{display:none}nav .btn{white-space:nowrap}.brand{font-size:18px}}
-@media(max-width:520px){.brand{font-size:15px;line-height:1.1}.bw em{font-size:11.5px}.brand svg{width:36px;height:36px}}
-nav a{white-space:nowrap}nav{gap:16px}@media(max-width:1340px){nav{gap:13px}nav .l{font-size:14px}}.brand{max-width:none}
-@media(max-width:1180px){nav a.l[href='#problemas'],nav a.l[href='#servicios']{display:none}}
-@media(max-width:520px){.brand{max-width:190px}}
-.soon{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding:48px;border-radius:24px;background:linear-gradient(135deg,#18130A,var(--panel) 70%);border:1px solid #3A2E14;overflow:hidden}
-.shot{margin:0;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--panel)}.shot img{display:block;width:100%;height:auto}.shot figcaption{padding:10px 16px;color:var(--muted);font-size:13px}
-.tag2{display:inline-block;font:700 12px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;padding:8px 13px;border-radius:99px;background:rgba(224,185,78,.14);color:var(--brass);border:1px solid rgba(224,185,78,.4)}
-.phone{justify-self:center;text-align:center}
-.phone svg{width:min(260px,100%);height:auto;filter:drop-shadow(0 30px 40px rgba(0,0,0,.55))}
-.phone small{display:block;margin-top:14px;font-size:12.5px;color:var(--muted)}
-@media(max-width:860px){.soon{grid-template-columns:1fr;padding:28px;gap:32px}}
-.trust{padding:0!important;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#080706}
-.trust .wrap{max-width:1240px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px 30px;padding-top:22px;padding-bottom:22px}
-.trust span{display:inline-flex;align-items:center;gap:9px;color:var(--text);font-weight:600;font-size:14.5px}
-.trust svg{width:17px;height:17px;color:var(--brass);flex:none}
-.fv .note2{margin-top:26px;font-size:14px;color:var(--muted);max-width:780px}
-.fv .acts2{margin-top:30px;display:flex;flex-wrap:wrap;gap:12px}
-.fv .acts2 .btn{width:auto}
-@media(max-width:700px){.fv .acts2 .btn{width:100%}}
-.ceo .tags{list-style:none;padding:0;margin:18px 0 0;display:flex;flex-wrap:wrap;gap:8px}.ceo .tags li{border:1px solid #3A2E14;background:rgba(224,185,78,.08);color:var(--brass);border-radius:99px;padding:4px 12px;font-size:12.5px;font-weight:600}.ceo p:not(.role){margin-top:16px;color:var(--muted);font-size:15.5px}
-.quote{padding:44px 0 48px!important;text-align:center;background:radial-gradient(ellipse at 50% 0%,rgba(224,185,78,.10),transparent 60%),#070605;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.quote blockquote{margin:22px auto 0;max-width:820px;font:italic 400 clamp(1.5rem,3.4vw,2.3rem)/1.35 'Cardo',Georgia,serif;color:#F6E6B4;padding:0 8px}
-.quote blockquote:before{content:"\201C";display:block;font:700 64px/.6 'Cardo',Georgia,serif;color:var(--brass);margin-bottom:6px}
-.quote .small{margin-top:20px;color:var(--muted);font-size:13.5px}
-
-.at{padding:92px 0!important;background:radial-gradient(ellipse at 50% 0%,rgba(224,185,78,.09),transparent 65%),#080706}
-.at-head{max-width:760px}.at-head h2{font-size:clamp(2rem,4vw,2.9rem)}
-.at-grid{display:grid;grid-template-columns:1.12fr 1fr;gap:24px;margin-top:38px;align-items:stretch}
-.at-card{position:relative;padding:34px 32px 30px;border-radius:26px;background:linear-gradient(160deg,#1C170B 0%,#0E0C08 70%);border:1px solid #3A2E14;box-shadow:0 24px 60px -30px rgba(0,0,0,.9),inset 0 1px 0 rgba(240,210,122,.08);display:flex;flex-direction:column}
-.at-card.feat{border-color:#8A6E26;box-shadow:0 30px 80px -30px rgba(224,185,78,.28),0 24px 60px -30px #000,inset 0 1px 0 rgba(240,210,122,.18)}
-.at-badge{align-self:flex-start;font:700 11px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;padding:8px 14px;border-radius:99px;background:linear-gradient(135deg,#F0D27A,#C79A2E);color:#1A1204;margin-bottom:22px}
-.at-badge.alt{background:transparent;color:var(--brass);border:1px solid #5A4719}
-.at-top{display:flex;align-items:center;gap:20px}
-.at-av{width:92px;height:92px;border-radius:50%;object-fit:cover;border:2px solid var(--brass);box-shadow:0 0 0 5px rgba(224,185,78,.12);flex:none}
-.at-card.feat .at-av{width:112px;height:112px}
-.at-top small{display:block;font:700 11.5px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--brass)}
-.at-top h3{margin-top:10px;font-size:1.45rem;line-height:1.15}
-.at-card>p{margin-top:20px;color:var(--muted);font-size:15.5px;line-height:1.6}
-.at-list{list-style:none;padding:0;margin:20px 0 26px;display:grid;gap:10px}
-.at-list li{position:relative;padding-left:28px;color:var(--text);font-size:15px}
-.at-list li:before{content:"";position:absolute;left:0;top:3px;width:16px;height:16px;border-radius:50%;background:rgba(224,185,78,.15);border:1px solid var(--brass)}
-.at-list li:after{content:"";position:absolute;left:5px;top:7px;width:5px;height:8px;border:solid var(--brass);border-width:0 2px 2px 0;transform:rotate(45deg) scale(.8);transform-origin:center}
-.at-btn{margin-top:auto;display:flex;align-items:center;justify-content:center;gap:10px;padding:16px 22px;border-radius:14px;background:#25D366;color:#06210F;font:700 16px var(--body);text-decoration:none;box-shadow:0 12px 30px -12px rgba(37,211,102,.6);transition:transform .15s,box-shadow .15s}
-.at-btn:hover{transform:translateY(-2px);box-shadow:0 16px 36px -12px rgba(37,211,102,.8)}
-.at-num{margin-top:14px;text-align:center;color:var(--muted);font-size:13.5px;letter-spacing:.04em;font-variant-numeric:tabular-nums}
-.at-steps{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:44px;flex-wrap:wrap}
-.at-steps div{display:flex;align-items:center;gap:10px;color:var(--text);font-weight:600;font-size:14.5px}
-.at-steps b{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#F0D27A,#C79A2E);color:#1A1204;font:800 14px var(--display)}
-.at-steps i{width:38px;height:1px;background:linear-gradient(90deg,#5A4719,#C79A2E)}
-@media(max-width:860px){.at{padding:64px 0!important}.at-grid{grid-template-columns:1fr}.at-card{padding:28px 22px 24px}.at-steps i{display:none}.at-steps{gap:12px 22px}}
-.svc.s4{grid-template-columns:repeat(4,1fr)}
-@media(max-width:1000px){.svc.s4{grid-template-columns:1fr 1fr}}
-@media(max-width:600px){.svc.s4{grid-template-columns:1fr}}
-.svc .n{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--brass);color:#1A1204;font:800 16px var(--display);margin-bottom:14px}
-.wa-float{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.15);transition:transform .15s}
-.wa-float:hover{transform:scale(1.07)}.wa-float svg{width:30px;height:30px;fill:#fff}
-
-/* Lo nuevo de diciembre 2026: comercial y sistemas en la nube */
-[hidden]{display:none!important}
-.cm{padding:76px 0!important;background:radial-gradient(ellipse at 50% 0%,rgba(224,185,78,.12),transparent 62%),#070605;border-bottom:1px solid var(--line)}
-.cm .head{max-width:820px;margin:0 auto;text-align:center}
-.cm .head p{margin-left:auto;margin-right:auto}
-.yt{position:relative;max-width:980px;margin:34px auto 0;aspect-ratio:16/9;border-radius:20px;overflow:hidden;border:1px solid #5A4719;box-shadow:0 30px 80px -30px rgba(224,185,78,.30),0 24px 60px -30px #000;background:#000}
-.yt iframe,.yt video{position:absolute;inset:0;width:100%;height:100%;border:0}
-.yt-p{all:unset;box-sizing:border-box;position:absolute;inset:0;cursor:pointer;display:grid;place-items:center;text-align:center;background:radial-gradient(ellipse at 50% 38%,#2A2110 0%,#0D0B07 58%,#050505 100%)}
-.yt-p:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(224,185,78,.05) 0 2px,transparent 2px 46px)}
-.yt-p .in{position:relative;display:grid;justify-items:center;gap:14px;padding:20px}
-.yt-p .in svg{filter:drop-shadow(0 12px 30px rgba(224,185,78,.35))}
-.yt-p b{font:800 clamp(1.5rem,4.2vw,2.8rem)/1.05 var(--display);letter-spacing:-.02em;color:#FFF3CF}
-.yt-p b em{font-style:normal;color:var(--brass)}
-.yt-p small{color:#D9C99D;font-size:clamp(.85rem,1.8vw,1.05rem)}
-.yt-p .pl{display:inline-flex;align-items:center;gap:12px;margin-top:6px;padding:14px 24px;border-radius:99px;background:linear-gradient(135deg,#F0D27A,#C79A2E);color:#1A1204;font:800 16px var(--body);box-shadow:0 14px 34px -10px rgba(224,185,78,.7);transition:transform .2s}
-.yt-p:hover .pl,.yt-p:focus-visible .pl{transform:scale(1.05)}
-.yt-p:focus-visible{outline:3px solid var(--brass);outline-offset:-3px}
-.yt-p .pl i{width:0;height:0;border-left:14px solid #1A1204;border-top:9px solid transparent;border-bottom:9px solid transparent}
-.yt-p .dur{position:absolute;right:16px;bottom:14px;font:700 13px var(--body);color:#F6E6B4;background:rgba(0,0,0,.6);border:1px solid #5A4719;padding:4px 10px;border-radius:8px}
-.cm .tag3{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 22px;margin-top:26px;color:var(--muted);font-size:14.5px}
-.cm .tag3 span{display:inline-flex;align-items:center;gap:8px}.cm .tag3 svg{width:16px;height:16px;color:var(--brass)}
-.sis{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:38px}
-.sis article{display:flex;flex-direction:column;padding:30px 28px;border-radius:22px;background:linear-gradient(160deg,#1B160B,var(--panel) 70%);border:1px solid #3A2E14}
-.sis article.pr{background:var(--panel);border-style:dashed;border-color:#5A4719}
-.sis .st{align-self:flex-start;font:700 11px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;padding:7px 12px;border-radius:99px;margin-bottom:18px}
-.sis .st.ok{background:rgba(52,211,153,.12);color:var(--ok);border:1px solid rgba(52,211,153,.35)}
-.sis .st.px{background:rgba(224,185,78,.12);color:var(--brass);border:1px solid #5A4719}
-.sis .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:rgba(224,185,78,.12);border:1px solid #5A4719;color:var(--brass);margin-bottom:16px}
-.sis .ic svg{width:24px;height:24px}
-.sis h3{font-size:1.45rem}
-.sis .for{margin-top:8px;color:var(--brass);font-weight:600;font-size:15px}
-.sis ul{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px}
-.sis li{display:flex;gap:10px;color:#E4DAC2;font-size:15px;line-height:1.45}
-.sis li svg{width:17px;height:17px;color:var(--brass);flex:none;margin-top:3px}
-.sis .chips2{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
-.sis .chips2 span{border:1px solid #3A2E14;background:rgba(224,185,78,.08);color:#E4DAC2;border-radius:99px;padding:5px 12px;font-size:13.5px}
-.sis .pr p{margin-top:14px;color:var(--muted);font-size:15px}
-.por{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:22px}
-.por div{padding:22px;border-radius:var(--r);background:var(--panel);border:1px solid var(--line)}
-.por b{display:block;font:700 1.08rem var(--display);margin-bottom:6px}
-.por p{color:var(--muted);font-size:14.5px}
-.sis-cta{margin-top:34px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px}
-.sis-cta .lema{margin-left:auto;font:italic 400 1.25rem 'Cardo',Georgia,serif;color:#F6E6B4}
-@media(max-width:1000px){.sis{grid-template-columns:1fr 1fr}.por{grid-template-columns:1fr 1fr}}
-@media(max-width:700px){.yt-p .in{gap:8px}.yt-p .in svg{width:58px;height:58px}.yt-p small{display:none}.yt-p .pl{padding:10px 18px;font-size:14px;margin-top:2px}.yt-p .dur{right:10px;bottom:8px;font-size:12px}.sis,.por{grid-template-columns:1fr}.sis-cta .btn{width:100%;justify-content:center}.sis-cta .lema{margin:6px auto 0;text-align:center}.yt{border-radius:14px}}
-@media(max-width:1340px){nav a.l[href='#nexo-personal']{display:none}}
+/* portada */
+.hero{position:relative;padding:76px 0 92px;overflow:clip}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);gap:56px;align-items:center}
+.hero h1 em{font-style:normal;color:var(--brass)}
+.hero .sub{margin-top:24px;font-size:1.2rem;color:var(--soft);max-width:34em}
+.hero .lib{margin-top:22px;color:var(--muted);font-size:15px}
+.hero .lib a{color:var(--brass2);text-underline-offset:4px}
+.dev{position:relative;width:118%}
+.dev::before{content:"";position:absolute;inset:-14% -6%;background:radial-gradient(closest-side,rgba(224,185,78,.26),transparent);pointer-events:none}
+.lap{position:relative}
+.lap .sc{border:10px solid #161412;border-bottom-width:14px;border-radius:20px 20px 6px 6px;overflow:hidden;background:#161412;box-shadow:0 0 0 1px #4b4436,0 50px 90px -30px #000}
+.lap .sc>*{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+.lap::after{content:"";display:block;height:15px;margin:0 -5%;border-radius:2px 2px 16px 16px;background:linear-gradient(#8d8371,#3a342a 40%,#1b1813)}
+.tel{border:7px solid #161412;border-radius:30px;overflow:hidden;background:#161412;box-shadow:0 0 0 1px #5d543f,0 34px 60px -18px rgba(0,0,0,.85)}
+.tel img{display:block;width:100%;height:auto;border-radius:22px}
+.dev .tel{position:absolute;left:-4%;bottom:-9%;width:22%}
+.ej{color:var(--muted);font-size:13.5px}.dev+.ej{margin-top:58px;text-align:right}
+@media(max-width:980px){.hero{padding:48px 0 64px}.hero .wrap{grid-template-columns:minmax(0,1fr);gap:52px}.dev{width:100%;padding:0 3% 0 7%}.dev .tel{left:0;width:24%;border-width:5px;border-radius:20px}.dev .tel img{border-radius:15px}.lap .sc{border-width:7px;border-bottom-width:9px;border-radius:14px 14px 4px 4px}.lap::after{height:10px}.dev+.ej{margin-top:34px;text-align:right}}
+.trust{padding:0;border-block:1px solid var(--line);background:#090806}
+.trust ul{display:flex;justify-content:space-between;gap:14px 28px;flex-wrap:wrap;padding:24px 0;color:var(--soft);font-weight:600;font-size:15.5px}
+@media(max-width:980px){.trust ul{display:grid;grid-template-columns:1fr 1fr;font-size:14.5px;line-height:1.35}.trust li:last-child{grid-column:1/-1}}
+/* comercial */
+.cm{text-align:center}.cm .head{margin-inline:auto}.cm .head p{margin-inline:auto}
+.yt{position:relative;max-width:1080px;margin:0 auto;aspect-ratio:16/9;border-radius:22px;overflow:hidden;border:1px solid var(--line2);background:#000;box-shadow:0 40px 110px -50px rgba(224,185,78,.55)}
+.yt video{position:absolute;inset:0;width:100%;height:100%}
+.yt button{all:unset;box-sizing:border-box;position:absolute;inset:0;cursor:pointer;display:grid;place-items:center}
+.yt button img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.yt button::after{content:"";position:absolute;inset:0;background:rgba(5,5,5,.2)}
+.yt button:hover img{transform:scale(1.02)}.yt button:focus-visible{outline:4px solid var(--brass2);outline-offset:-4px}
+.yt .pl{position:relative;z-index:1;display:inline-flex;align-items:center;gap:14px;padding:18px 28px;border-radius:99px;background:var(--brass);color:var(--onb);font:800 18px/1 var(--body);box-shadow:0 18px 50px rgba(0,0,0,.6)}
+.yt .pl i{border-left:15px solid var(--onb);border-block:9px solid transparent}
+.yt .pl span{font-weight:600;opacity:.8}
+@media(max-width:700px){.yt{border-radius:14px}.yt .pl{padding:13px 20px;font-size:15.5px;gap:10px}}
+/* vitrina por rubro */
+.vit{padding-top:40px}
+.tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -20px 18px;padding:4px 20px}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:none;min-height:48px;padding:0 20px;border-radius:12px;border:1px solid var(--line);background:none;color:var(--soft);font:650 16px var(--body);cursor:pointer;transition:background .18s,color .18s}
+.tabs button:hover{border-color:var(--line2);color:var(--text)}
+.tabs button[aria-selected=true]{background:var(--text);border-color:var(--text);color:#141109}
+.pan{display:grid;grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr);gap:52px;align-items:center;border-radius:28px;padding:56px 0 56px 52px;overflow:hidden;background:var(--bg);color:var(--fg);min-height:600px}
+.pan h3{font-size:clamp(1.7rem,2.7vw,2.35rem);font-weight:750;letter-spacing:-.025em;line-height:1.08}
+.pan .d{margin-top:16px;font-size:1.06rem;line-height:1.55}
+.pan li{padding:12px 0;border-top:1px solid color-mix(in srgb,var(--fg) 22%,transparent);font-weight:550;font-size:16px;line-height:1.4}
+.pan ul{margin-top:24px}
+.pan .btn{margin-top:24px;background:var(--fg);border-color:var(--fg);color:var(--bs)}.pan .btn:hover{opacity:.9}.pan :focus-visible{outline-color:var(--fg)}
+.pan .vis{position:relative;padding:0 0 26px 40px;margin-right:-60px}
+.win{border-radius:14px;overflow:hidden;box-shadow:0 0 0 1px rgba(0,0,0,.18),0 40px 70px -24px rgba(0,0,0,.55)}
+.win img{display:block;width:100%;height:auto}
+.pan .tel{position:absolute;left:0;bottom:0;width:24%;min-width:110px}
+.pan .ej{position:absolute;right:76px;bottom:-14px;color:var(--fg);opacity:.85}
+.p1{--bg:#FFC90E;--fg:#1B1503;--bs:#FFD64A}.p2{--bg:#5B1220;--fg:#FFF1DC;--bs:#4A0E1A}.p3{--bg:#A9EBD8;--fg:#06332A;--bs:#D9FBF1}.p4{--bg:#C9DBFF;--fg:#0C2352;--bs:#E6EEFF}.p5{--bg:#EFE4CC;--fg:#2A2008;--bs:#F8F1E0}
+@media(prefers-reduced-motion:no-preference){.pan:not([hidden]) .vis{animation:en .5s cubic-bezier(.2,.75,.2,1)}@keyframes en{from{transform:translateX(26px)}to{transform:none}}}
+@media(max-width:980px){.pan{grid-template-columns:minmax(0,1fr);padding:30px 24px 34px;gap:34px;min-height:0;border-radius:22px}.pan .vis{margin-right:-90px;padding:0 0 18px 26px}.pan .tel{border-width:5px;border-radius:20px;min-width:96px}.pan .tel img{border-radius:15px}.pan .ej{right:104px;bottom:-16px}.pan .btn{width:100%}}
+.por{display:grid;grid-template-columns:repeat(3,1fr);gap:0 44px;margin-top:56px}
+.por b{display:block;font:700 1.2rem/1.2 var(--display);margin-bottom:8px}.por p{color:var(--muted)}
+.prox{margin-top:48px;padding-top:26px;border-top:1px solid var(--line);color:var(--soft);display:flex;gap:10px 28px;flex-wrap:wrap;justify-content:space-between;align-items:center}
+.prox b{color:var(--brass2)}.prox p{max-width:66ch}
+@media(max-width:800px){.por{grid-template-columns:1fr;gap:26px}}
+/* finanzas */
+.alt{background:var(--panel)}
+.fin{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.fin .foto{position:sticky;top:110px}
+.fin .foto .win{box-shadow:0 0 0 1px var(--line2),0 40px 80px -30px #000}.fin .foto .ej{margin-top:14px}
+.dl0>div{padding:22px 0;border-top:1px solid var(--line)}.dl0>div:first-child{border-top:0;padding-top:0}.dl0 p{margin-top:7px;color:var(--muted)}
+.nota{margin-top:26px;font-size:14.5px;color:var(--muted);max-width:70ch}
+@media(max-width:980px){.fin{grid-template-columns:minmax(0,1fr);gap:40px}.fin .foto{position:static}}
+/* nexo */
+.prob{border-top:1px solid var(--line2)}
+.prob li{display:grid;grid-template-columns:.8fr 1.2fr;gap:12px 48px;padding:24px 0;border-bottom:1px solid var(--line)}
+.prob h3{font-size:1.4rem}.prob p{color:var(--soft)}
+@media(max-width:760px){.prob li{grid-template-columns:1fr}}
+.nx{display:grid;grid-template-columns:1.35fr .65fr;gap:28px;margin-top:64px;align-items:stretch}
+.nx video,.nx .im{width:100%;height:auto;display:block;border-radius:var(--r);border:1px solid var(--line2);background:#000}
+.nx .cap{margin-top:12px;color:var(--muted);font-size:14.5px}
+.des{padding:32px;border-radius:var(--r);background:var(--panel2);border:1px solid var(--line2);display:flex;flex-direction:column}
+.des h3{font-size:1.75rem;letter-spacing:-.02em}.des .ver{margin:12px 0 24px;color:var(--soft);font-size:15px}.des .ver b{color:var(--text)}
+.des .btn{width:100%;min-height:58px;font-size:17.5px}
+.des ol{counter-reset:s;margin:24px 0 0;display:grid;gap:12px;font-size:15.5px;color:var(--soft)}
+.des ol li{counter-increment:s;padding-left:28px;position:relative}.des ol li::before{content:counter(s);position:absolute;left:0;font-weight:800;color:var(--brass)}
+.des .fine{margin-top:auto;padding-top:22px;font-size:14px;color:var(--muted)}
+@media(max-width:980px){.nx{grid-template-columns:minmax(0,1fr)}.des{padding:26px 22px}}
+.mas{margin-top:32px;border-top:1px solid var(--line)}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:21px 44px 21px 0;font:700 1.14rem/1.3 var(--display);position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:8px;top:50%;width:11px;height:11px;margin-top:-9px;border:solid var(--brass);border-width:0 2.5px 2.5px 0;transform:rotate(45deg);transition:transform .2s}
+details[open] summary::after{transform:translateY(5px) rotate(225deg)}summary:hover{color:var(--brass2)}
+details>p{padding:0 40px 24px 0;color:var(--soft);max-width:66ch}
+.feat{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:12px 36px;padding:2px 0 28px}
+.feat li{display:flex;gap:11px;color:var(--soft);line-height:1.45}.feat svg{width:19px;height:19px;color:var(--brass);flex:none;margin-top:2px}
+@media(max-width:400px){.feat{grid-template-columns:1fr}}
+.rub{padding:2px 0 28px;color:var(--soft);columns:4 200px;column-gap:28px}.rub li{padding:4px 0;break-inside:avoid}
+@media(max-width:560px){.rub{columns:2;font-size:15px;column-gap:18px}}
+/* frase */
+.quote{padding:104px 0;text-align:center;background:#0B0906;border-block:1px solid var(--line)}
+.quote blockquote{margin:0 auto;max-width:20em;font:italic 400 clamp(1.8rem,4.4vw,3.2rem)/1.25 'Cardo',Georgia,serif;color:#F6E6B4;text-wrap:balance}
+.quote p{margin-top:26px;color:var(--muted);font-size:15px}
+/* pasos */
+.pas{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;counter-reset:p}
+.pas li{counter-increment:p;border-top:2px solid var(--brass);padding-top:20px}
+.pas li::before{content:counter(p);font:800 2.6rem/1 var(--display);color:var(--brass);display:block;margin-bottom:16px}
+.pas p{margin-top:8px;color:var(--muted);font-size:16px}
+@media(max-width:980px){.pas{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.pas{grid-template-columns:1fr;gap:26px}.pas li{display:grid;grid-template-columns:44px 1fr;column-gap:8px}.pas li::before{grid-row:1/3;margin:0;font-size:2.1rem}}
+/* equipo */
+.eq{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:20px}
+.per{padding:30px;border-radius:var(--r);border:1px solid var(--line);background:var(--panel)}
+.per:first-child{background:var(--panel2);border-color:var(--line2)}
+.per .av{width:92px;height:92px;border-radius:50%;object-fit:cover;display:grid;place-items:center;background:#2B2210;color:var(--brass2);font:800 28px var(--display);margin-bottom:20px}
+.per h3{font-size:1.4rem}.per .rol{color:var(--brass2);font-weight:600;margin-top:6px}.per p:last-child{margin-top:14px;color:var(--soft);font-size:16px}
+@media(max-width:980px){.eq{grid-template-columns:1fr}}
+.sop{display:grid;grid-template-columns:repeat(3,1fr);gap:20px 44px}.sop p{margin-top:8px;color:var(--muted)}.sop svg{width:30px;height:30px;color:var(--brass);margin-bottom:14px}
+@media(max-width:800px){.sop{grid-template-columns:1fr;gap:32px}}
+.preg{display:grid;grid-template-columns:.7fr 1.3fr;gap:64px}.preg .head{margin:0}
+@media(max-width:900px){.preg{grid-template-columns:minmax(0,1fr);gap:32px}}
+/* contacto */
+.con{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.tar{padding:36px;border-radius:24px;border:1px solid var(--line2);background:var(--panel2);display:flex;flex-direction:column}
+.tar .top{display:flex;align-items:center;gap:20px}.tar img{width:104px;height:104px;border-radius:50%;object-fit:cover;flex:none}
+.tar h3{font-size:1.6rem}.tar .top p{color:var(--brass2);font-weight:600;margin-top:5px;font-size:16px}
+.tar>p{margin:24px 0 28px;color:var(--soft)}.tar .btn{margin-top:auto;min-height:58px;font-size:17.5px}
+.tar .num{margin:14px 0 0;text-align:center;color:var(--muted);font-size:15px;font-variant-numeric:tabular-nums}
+@media(max-width:860px){.con{grid-template-columns:1fr}.tar{padding:26px 22px}.tar img{width:80px;height:80px}.tar .top{gap:16px}.tar h3{font-size:1.35rem}}
+footer{padding:64px 0 48px;border-top:1px solid var(--line);color:var(--muted);font-size:15.5px}
+.pie{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:36px}.pie b{display:block;color:var(--text);margin-bottom:12px}.pie a{display:block;padding:5px 0;text-decoration:none;color:var(--soft)}.pie a:hover{color:var(--brass2)}.pie .brand{display:inline-flex;color:var(--text);margin-bottom:14px}
+.leg{margin-top:44px;padding-top:22px;border-top:1px solid var(--line);font-size:14.5px}
+@media(max-width:860px){section{padding:76px 0}.vit{padding-top:16px}.quote{padding:72px 0}.head{margin-bottom:34px}.pie{grid-template-columns:1fr 1fr}.pie>div:first-child{grid-column:1/-1}footer{padding-bottom:96px}}
+@media(max-width:560px){.wrap{width:calc(100% - 40px)}.acts .btn{width:100%}.bar>.btn{padding:0 15px}.brand{font-size:18px}.brand svg{width:38px;height:38px}}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.5);transition:transform .25s,visibility .25s}
+.wa-float svg{width:30px;height:30px;fill:#fff}.wa-float.off{transform:translateY(100px);visibility:hidden}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Comercial de Botello Company: sistemas a la medida de cada empresa", "description": "Sistemas para ferreterías, mayoristas, restaurantes, panaderías, talleres y tiendas, y sistemas financieros, en computadora, tablet y teléfono. Con datos de ejemplo.", "thumbnailUrl": "https://botellosolucionesinformaticas.com/comercial-botello-company.jpg", "uploadDate": "2026-12-30", "duration": "PT2M14S", "contentUrl": "https://botellosolucionesinformaticas.com/comercial-botello-company.mp4", "inLanguage": "es"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Nexo Gestión: demostración del programa para negocios", "description": "Recorrido por Nexo Gestión: punto de venta, factura con número de control de imprenta digital, notas de crédito y débito, libros fiscales, retenciones y costos de producción.", "thumbnailUrl": "https://botellosolucionesinformaticas.com/demo-nexo-gestion.jpg", "uploadDate": "2026-12-08", "duration": "PT2M46S", "contentUrl": "https://botellosolucionesinformaticas.com/demo-nexo-gestion.mp4", "inLanguage": "es"}</script>
@@ -280,487 +203,271 @@ nav a{white-space:nowrap}nav{gap:16px}@media(max-width:1340px){nav{gap:13px}nav 
 <body>
 <header>
   <div class="wrap bar">
-    <a class="brand" href="#inicio" aria-label="Botello Company, inicio">
-      <svg width="42" height="42" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="emg" gradientUnits="userSpaceOnUse" x1="8" y1="6" x2="56" y2="58"><stop offset="0" stop-color="#FFF3B8"/><stop offset=".28" stop-color="#E5BF52"/><stop offset=".52" stop-color="#B98B1E"/><stop offset=".76" stop-color="#F4DB82"/><stop offset="1" stop-color="#A67C0A"/></linearGradient><radialGradient id="emb" cx=".5" cy=".4" r=".75"><stop offset="0" stop-color="#1D1809"/><stop offset="1" stop-color="#040404"/></radialGradient></defs><circle cx="32" cy="32" r="31" fill="url(#emb)"/><circle cx="32" cy="32" r="30.2" fill="none" stroke="url(#emg)" stroke-width="1.6"/><g fill="url(#emg)"><ellipse cx="23.79" cy="56.05" rx="3.9" ry="1.6" transform="rotate(-95.0 23.79 56.05)"/><ellipse cx="17.56" cy="52.67" rx="3.9" ry="1.6" transform="rotate(-78.0 17.56 52.67)"/><ellipse cx="12.58" cy="47.61" rx="3.9" ry="1.6" transform="rotate(-61.0 12.58 47.61)"/><ellipse cx="9.31" cy="41.31" rx="3.9" ry="1.6" transform="rotate(-44.0 9.31 41.31)"/><ellipse cx="8.01" cy="34.34" rx="3.9" ry="1.6" transform="rotate(-27.0 8.01 34.34)"/><ellipse cx="8.82" cy="27.29" rx="3.9" ry="1.6" transform="rotate(-10.0 8.82 27.29)"/><ellipse cx="11.65" cy="20.78" rx="3.9" ry="1.6" transform="rotate(7.0 11.65 20.78)"/><ellipse cx="16.25" cy="15.39" rx="3.9" ry="1.6" transform="rotate(24.0 16.25 15.39)"/><ellipse cx="22.24" cy="11.57" rx="3.9" ry="1.6" transform="rotate(41.0 22.24 11.57)"/><ellipse cx="40.21" cy="56.05" rx="3.9" ry="1.6" transform="rotate(95.0 40.21 56.05)"/><ellipse cx="46.44" cy="52.67" rx="3.9" ry="1.6" transform="rotate(78.0 46.44 52.67)"/><ellipse cx="51.42" cy="47.61" rx="3.9" ry="1.6" transform="rotate(61.0 51.42 47.61)"/><ellipse cx="54.69" cy="41.31" rx="3.9" ry="1.6" transform="rotate(44.0 54.69 41.31)"/><ellipse cx="55.99" cy="34.34" rx="3.9" ry="1.6" transform="rotate(27.0 55.99 34.34)"/><ellipse cx="55.18" cy="27.29" rx="3.9" ry="1.6" transform="rotate(10.0 55.18 27.29)"/><ellipse cx="52.35" cy="20.78" rx="3.9" ry="1.6" transform="rotate(-7.0 52.35 20.78)"/><ellipse cx="47.75" cy="15.39" rx="3.9" ry="1.6" transform="rotate(-24.0 47.75 15.39)"/><ellipse cx="41.76" cy="11.57" rx="3.9" ry="1.6" transform="rotate(-41.0 41.76 11.57)"/></g><path fill="url(#emg)" d="M16.88 38.13Q16.88 38.11 16.9 38.08Q16.91 38.05 16.96 38.05Q17.15 38.05 17.44 38.03Q17.73 38.01 18.06 37.95Q18.38 37.9 18.71 37.8Q19.04 37.7 19.3 37.55Q19.56 37.4 19.73 37.19Q19.89 36.98 19.89 36.69V26.43Q19.89 25.92 19.74 25.63Q19.59 25.35 19.34 25.21Q19.08 25.07 18.74 25.03Q18.4 25 18.01 25H17.44Q17.39 25 17.38 24.97Q17.36 24.94 17.36 24.92V24.52Q17.36 24.5 17.38 24.47Q17.39 24.44 17.44 24.44Q17.45 24.44 17.55 24.43Q17.64 24.43 17.88 24.43Q18.12 24.43 18.53 24.42Q18.94 24.42 19.6 24.42Q19.74 24.42 20.09 24.41Q20.43 24.4 20.88 24.39Q21.32 24.38 21.82 24.36Q22.32 24.35 22.76 24.34Q23.21 24.33 23.56 24.32Q23.91 24.31 24.07 24.31Q24.58 24.31 25.2 24.34Q25.83 24.38 26.46 24.5Q27.1 24.62 27.7 24.84Q28.3 25.07 28.77 25.44Q29.23 25.82 29.51 26.37Q29.79 26.92 29.79 27.69Q29.79 28.15 29.65 28.53Q29.5 28.91 29.28 29.21Q29.05 29.5 28.79 29.72Q28.53 29.93 28.31 30.08Q28.08 30.22 27.92 30.29Q27.75 30.36 27.73 30.37Q28.3 30.69 28.82 31.07Q29.33 31.45 29.72 31.93Q30.11 32.4 30.34 32.97Q30.56 33.55 30.56 34.24Q30.56 35.05 30.34 35.67Q30.12 36.29 29.76 36.75Q29.4 37.21 28.94 37.52Q28.47 37.84 27.98 38.04Q27.49 38.25 27 38.36Q26.52 38.48 26.12 38.53Q25.72 38.58 25.44 38.59Q25.17 38.6 25.09 38.6H16.96Q16.91 38.6 16.9 38.57Q16.88 38.54 16.88 38.52ZM22.8 35.94Q22.8 36.33 23 36.64Q23.2 36.96 23.51 37.18Q23.82 37.41 24.2 37.53Q24.59 37.66 24.97 37.66Q25.61 37.66 26.1 37.42Q26.59 37.18 26.91 36.75Q27.23 36.32 27.4 35.72Q27.56 35.13 27.56 34.42Q27.56 33.57 27.3 32.92Q27.04 32.28 26.57 31.85Q26.1 31.42 25.45 31.21Q24.8 30.99 24.02 30.99H22.93Q22.83 30.99 22.81 31.03Q22.8 31.06 22.8 31.1ZM24.57 30.07Q25.05 30.07 25.46 29.9Q25.88 29.72 26.18 29.41Q26.49 29.1 26.66 28.68Q26.84 28.25 26.84 27.75Q26.84 26.99 26.65 26.49Q26.47 26 26.11 25.71Q25.75 25.42 25.21 25.3Q24.68 25.19 23.98 25.19Q23.83 25.19 23.62 25.21Q23.42 25.23 23.23 25.28Q23.04 25.34 22.91 25.44Q22.78 25.54 22.78 25.7V29.88Q22.78 29.91 22.81 29.99Q22.84 30.07 23.01 30.07ZM32.37 31.63Q32.37 30.51 32.65 29.52Q32.93 28.52 33.44 27.68Q33.95 26.84 34.67 26.17Q35.39 25.5 36.26 25.03Q37.14 24.57 38.14 24.32Q39.14 24.07 40.23 24.07Q41.15 24.07 42.01 24.23Q42.87 24.4 43.78 24.62Q43.93 24.66 44.09 24.72Q44.26 24.78 44.4 24.83Q44.55 24.89 44.67 24.93Q44.79 24.97 44.85 24.97Q44.87 24.97 44.98 24.93Q45.1 24.89 45.15 24.89H45.61Q45.73 24.89 45.73 25.06V28.32Q45.73 28.38 45.68 28.4Q45.64 28.42 45.49 28.42Q45.46 28.42 45.33 28.42Q45.21 28.41 45.18 28.36Q45.16 28.33 45.1 28.24Q45.05 28.15 44.98 28.05Q44.92 27.96 44.86 27.87Q44.81 27.79 44.8 27.76Q44.42 27.01 43.97 26.49Q43.52 25.98 42.97 25.66Q42.43 25.34 41.78 25.19Q41.14 25.05 40.39 25.05Q39.44 25.05 38.71 25.27Q37.97 25.49 37.42 25.89Q36.87 26.29 36.49 26.85Q36.12 27.41 35.88 28.07Q35.65 28.74 35.54 29.5Q35.44 30.25 35.44 31.05Q35.44 31.9 35.56 32.74Q35.68 33.58 35.95 34.33Q36.22 35.09 36.64 35.73Q37.07 36.38 37.67 36.85Q38.27 37.33 39.07 37.6Q39.87 37.87 40.88 37.87Q41.73 37.87 42.47 37.61Q43.21 37.36 43.82 36.92Q44.43 36.49 44.9 35.92Q45.38 35.36 45.72 34.74Q45.74 34.69 45.76 34.68Q45.79 34.68 45.84 34.68H46.35Q46.38 34.68 46.41 34.7Q46.45 34.73 46.45 34.81Q46.45 34.84 46.4 34.96Q46.36 35.09 46.31 35.18L44.93 38.22Q44.91 38.25 44.87 38.27Q44.83 38.29 44.8 38.29Q44.56 38.29 44.46 38.25Q44.37 38.21 44.27 38.21Q43.97 38.21 43.47 38.31Q42.98 38.42 42.4 38.54Q41.82 38.66 41.24 38.77Q40.65 38.87 40.19 38.87Q39.14 38.87 38.15 38.64Q37.16 38.41 36.29 37.97Q35.42 37.54 34.7 36.9Q33.98 36.27 33.46 35.47Q32.94 34.67 32.65 33.7Q32.37 32.73 32.37 31.63Z"/></svg>
-      <span class="bw">Botello<em>Company</em><small>Pasión por la excelencia</small></span>
-    </a>
-    <nav aria-label="Principal">
-      <a class="l" href="#problemas">Problemas que resolvemos</a>
+    <a class="brand" href="#inicio" aria-label="Botello Company, inicio"><svg width="42" height="42" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="emg" gradientUnits="userSpaceOnUse" x1="8" y1="6" x2="56" y2="58"><stop offset="0" stop-color="#FFF3B8"/><stop offset=".28" stop-color="#E5BF52"/><stop offset=".52" stop-color="#B98B1E"/><stop offset=".76" stop-color="#F4DB82"/><stop offset="1" stop-color="#A67C0A"/></linearGradient><radialGradient id="emb" cx=".5" cy=".4" r=".75"><stop offset="0" stop-color="#1D1809"/><stop offset="1" stop-color="#040404"/></radialGradient></defs><circle cx="32" cy="32" r="31" fill="url(#emb)"/><circle cx="32" cy="32" r="30.2" fill="none" stroke="url(#emg)" stroke-width="1.6"/><g fill="url(#emg)"><ellipse cx="23.79" cy="56.05" rx="3.9" ry="1.6" transform="rotate(-95.0 23.79 56.05)"/><ellipse cx="17.56" cy="52.67" rx="3.9" ry="1.6" transform="rotate(-78.0 17.56 52.67)"/><ellipse cx="12.58" cy="47.61" rx="3.9" ry="1.6" transform="rotate(-61.0 12.58 47.61)"/><ellipse cx="9.31" cy="41.31" rx="3.9" ry="1.6" transform="rotate(-44.0 9.31 41.31)"/><ellipse cx="8.01" cy="34.34" rx="3.9" ry="1.6" transform="rotate(-27.0 8.01 34.34)"/><ellipse cx="8.82" cy="27.29" rx="3.9" ry="1.6" transform="rotate(-10.0 8.82 27.29)"/><ellipse cx="11.65" cy="20.78" rx="3.9" ry="1.6" transform="rotate(7.0 11.65 20.78)"/><ellipse cx="16.25" cy="15.39" rx="3.9" ry="1.6" transform="rotate(24.0 16.25 15.39)"/><ellipse cx="22.24" cy="11.57" rx="3.9" ry="1.6" transform="rotate(41.0 22.24 11.57)"/><ellipse cx="40.21" cy="56.05" rx="3.9" ry="1.6" transform="rotate(95.0 40.21 56.05)"/><ellipse cx="46.44" cy="52.67" rx="3.9" ry="1.6" transform="rotate(78.0 46.44 52.67)"/><ellipse cx="51.42" cy="47.61" rx="3.9" ry="1.6" transform="rotate(61.0 51.42 47.61)"/><ellipse cx="54.69" cy="41.31" rx="3.9" ry="1.6" transform="rotate(44.0 54.69 41.31)"/><ellipse cx="55.99" cy="34.34" rx="3.9" ry="1.6" transform="rotate(27.0 55.99 34.34)"/><ellipse cx="55.18" cy="27.29" rx="3.9" ry="1.6" transform="rotate(10.0 55.18 27.29)"/><ellipse cx="52.35" cy="20.78" rx="3.9" ry="1.6" transform="rotate(-7.0 52.35 20.78)"/><ellipse cx="47.75" cy="15.39" rx="3.9" ry="1.6" transform="rotate(-24.0 47.75 15.39)"/><ellipse cx="41.76" cy="11.57" rx="3.9" ry="1.6" transform="rotate(-41.0 41.76 11.57)"/></g><path fill="url(#emg)" d="M16.88 38.13Q16.88 38.11 16.9 38.08Q16.91 38.05 16.96 38.05Q17.15 38.05 17.44 38.03Q17.73 38.01 18.06 37.95Q18.38 37.9 18.71 37.8Q19.04 37.7 19.3 37.55Q19.56 37.4 19.73 37.19Q19.89 36.98 19.89 36.69V26.43Q19.89 25.92 19.74 25.63Q19.59 25.35 19.34 25.21Q19.08 25.07 18.74 25.03Q18.4 25 18.01 25H17.44Q17.39 25 17.38 24.97Q17.36 24.94 17.36 24.92V24.52Q17.36 24.5 17.38 24.47Q17.39 24.44 17.44 24.44Q17.45 24.44 17.55 24.43Q17.64 24.43 17.88 24.43Q18.12 24.43 18.53 24.42Q18.94 24.42 19.6 24.42Q19.74 24.42 20.09 24.41Q20.43 24.4 20.88 24.39Q21.32 24.38 21.82 24.36Q22.32 24.35 22.76 24.34Q23.21 24.33 23.56 24.32Q23.91 24.31 24.07 24.31Q24.58 24.31 25.2 24.34Q25.83 24.38 26.46 24.5Q27.1 24.62 27.7 24.84Q28.3 25.07 28.77 25.44Q29.23 25.82 29.51 26.37Q29.79 26.92 29.79 27.69Q29.79 28.15 29.65 28.53Q29.5 28.91 29.28 29.21Q29.05 29.5 28.79 29.72Q28.53 29.93 28.31 30.08Q28.08 30.22 27.92 30.29Q27.75 30.36 27.73 30.37Q28.3 30.69 28.82 31.07Q29.33 31.45 29.72 31.93Q30.11 32.4 30.34 32.97Q30.56 33.55 30.56 34.24Q30.56 35.05 30.34 35.67Q30.12 36.29 29.76 36.75Q29.4 37.21 28.94 37.52Q28.47 37.84 27.98 38.04Q27.49 38.25 27 38.36Q26.52 38.48 26.12 38.53Q25.72 38.58 25.44 38.59Q25.17 38.6 25.09 38.6H16.96Q16.91 38.6 16.9 38.57Q16.88 38.54 16.88 38.52ZM22.8 35.94Q22.8 36.33 23 36.64Q23.2 36.96 23.51 37.18Q23.82 37.41 24.2 37.53Q24.59 37.66 24.97 37.66Q25.61 37.66 26.1 37.42Q26.59 37.18 26.91 36.75Q27.23 36.32 27.4 35.72Q27.56 35.13 27.56 34.42Q27.56 33.57 27.3 32.92Q27.04 32.28 26.57 31.85Q26.1 31.42 25.45 31.21Q24.8 30.99 24.02 30.99H22.93Q22.83 30.99 22.81 31.03Q22.8 31.06 22.8 31.1ZM24.57 30.07Q25.05 30.07 25.46 29.9Q25.88 29.72 26.18 29.41Q26.49 29.1 26.66 28.68Q26.84 28.25 26.84 27.75Q26.84 26.99 26.65 26.49Q26.47 26 26.11 25.71Q25.75 25.42 25.21 25.3Q24.68 25.19 23.98 25.19Q23.83 25.19 23.62 25.21Q23.42 25.23 23.23 25.28Q23.04 25.34 22.91 25.44Q22.78 25.54 22.78 25.7V29.88Q22.78 29.91 22.81 29.99Q22.84 30.07 23.01 30.07ZM32.37 31.63Q32.37 30.51 32.65 29.52Q32.93 28.52 33.44 27.68Q33.95 26.84 34.67 26.17Q35.39 25.5 36.26 25.03Q37.14 24.57 38.14 24.32Q39.14 24.07 40.23 24.07Q41.15 24.07 42.01 24.23Q42.87 24.4 43.78 24.62Q43.93 24.66 44.09 24.72Q44.26 24.78 44.4 24.83Q44.55 24.89 44.67 24.93Q44.79 24.97 44.85 24.97Q44.87 24.97 44.98 24.93Q45.1 24.89 45.15 24.89H45.61Q45.73 24.89 45.73 25.06V28.32Q45.73 28.38 45.68 28.4Q45.64 28.42 45.49 28.42Q45.46 28.42 45.33 28.42Q45.21 28.41 45.18 28.36Q45.16 28.33 45.1 28.24Q45.05 28.15 44.98 28.05Q44.92 27.96 44.86 27.87Q44.81 27.79 44.8 27.76Q44.42 27.01 43.97 26.49Q43.52 25.98 42.97 25.66Q42.43 25.34 41.78 25.19Q41.14 25.05 40.39 25.05Q39.44 25.05 38.71 25.27Q37.97 25.49 37.42 25.89Q36.87 26.29 36.49 26.85Q36.12 27.41 35.88 28.07Q35.65 28.74 35.54 29.5Q35.44 30.25 35.44 31.05Q35.44 31.9 35.56 32.74Q35.68 33.58 35.95 34.33Q36.22 35.09 36.64 35.73Q37.07 36.38 37.67 36.85Q38.27 37.33 39.07 37.6Q39.87 37.87 40.88 37.87Q41.73 37.87 42.47 37.61Q43.21 37.36 43.82 36.92Q44.43 36.49 44.9 35.92Q45.38 35.36 45.72 34.74Q45.74 34.69 45.76 34.68Q45.79 34.68 45.84 34.68H46.35Q46.38 34.68 46.41 34.7Q46.45 34.73 46.45 34.81Q46.45 34.84 46.4 34.96Q46.36 35.09 46.31 35.18L44.93 38.22Q44.91 38.25 44.87 38.27Q44.83 38.29 44.8 38.29Q44.56 38.29 44.46 38.25Q44.37 38.21 44.27 38.21Q43.97 38.21 43.47 38.31Q42.98 38.42 42.4 38.54Q41.82 38.66 41.24 38.77Q40.65 38.87 40.19 38.87Q39.14 38.87 38.15 38.64Q37.16 38.41 36.29 37.97Q35.42 37.54 34.7 36.9Q33.98 36.27 33.46 35.47Q32.94 34.67 32.65 33.7Q32.37 32.73 32.37 31.63Z"/></svg><span>Botello<em>Company</em></span></a>
+    <nav aria-label="Principal" id="menu">
       <a class="l" href="#sistemas">Sistemas</a>
       <a class="l" href="#nexo">Nexo Gestión</a>
       <a class="l" href="#nexo-personal">Nexo Personal</a>
-      <a class="l" href="#quienes-somos">Quiénes somos</a>
-      <a class="l" href="#a-medida">A tu medida</a>
-      <a class="l" href="#servicios">Servicios</a>
-      <a class="l" href="#contacto">Contacto</a>
-      <a class="btn pri" href="#nexo" style="min-height:42px;padding:0 16px;font-size:15px">Descargar Nexo</a>
+      <a class="l" href="#quienes-somos">Nosotros</a>
+      <a class="l" href="#preguntas">Preguntas</a>
+      <a class="l" href="#atencion">Contacto</a>
+      <a class="btn pri" href="https://wa.me/573236279618?text=Hola%20Jes%C3%BAs%2C%20quiero%20cotizar%20un%20sistema%20para%20mi%20empresa" target="_blank" rel="noopener">Cotizar un sistema</a>
     </nav>
+    <a class="btn pri" href="https://wa.me/573236279618?text=Hola%20Jes%C3%BAs%2C%20quiero%20cotizar%20un%20sistema%20para%20mi%20empresa" target="_blank" rel="noopener">Cotizar</a>
+    <button class="mt" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menú"><svg class="h" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg><svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
   </div>
 </header>
-<section class="quote" aria-label="Frase del día">
-  <div class="wrap">
-    <span class="eyebrow">Frase del día · <span id="qd"></span></span>
-    <blockquote id="qt">Las cuentas claras hacen empresas fuertes.</blockquote>
-    <p class="small">Una frase nueva cada día, para tu negocio.</p>
-  </div>
-</section>
-
 
 <main id="inicio">
 <div class="hero">
-  <div class="wrap grid">
+  <div class="wrap">
     <div>
-      <span class="eyebrow">Botello Company · Software para negocios</span>
-      <h1 style="margin-top:18px">Tu negocio, con las <em>cuentas claras</em>.</h1>
-      <p class="sub">Ventas, inventario, compras, caja y deudas en un solo programa. Sabes cuánto vendiste, cuánto te deben y cuánto ganaste, sin cuaderno ni hojas de cálculo.</p>
-      <div class="cta">
-        <a class="btn pri" href="#nexo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 5-5m-5 5-5-5M5 21h14"/></svg>Descargar prueba de 7 días</a>
-        <a class="btn" href="https://wa.me/573192839826?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Nexo%20Gesti%C3%B3n">Hablar por WhatsApp</a>
+      <h1>Tu negocio, con las <em>cuentas claras</em>.</h1>
+      <p class="sub">Creamos el sistema con el que controlas ventas, inventario, facturación y dinero, hecho a la medida de tu empresa. Lo abres desde la computadora, la tablet o el teléfono.</p>
+      <div class="acts">
+        <a class="btn pri" href="https://wa.me/573236279618?text=Hola%20Jes%C3%BAs%2C%20quiero%20cotizar%20un%20sistema%20para%20mi%20empresa" target="_blank" rel="noopener">Cotizar un sistema</a>
+        <a class="btn" href="#comercial" id="ver-com"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12-7.500z"/></svg>Ver el comercial</a>
       </div>
-      <ul class="ticks">
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>Funciona sin internet</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>Tus datos se quedan en tu equipo</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>Pesos, dólares, bolívares y más monedas</li>
-      </ul>
+      <p class="lib">¿Buscas algo listo para instalar? <a href="#nexo">Prueba Nexo gratis por 7 días</a></p>
     </div>
-    <div aria-hidden="true">
-      <div class="mock">
-        <div class="mock-top"><i class="dot"></i><i class="dot"></i><i class="dot"></i><span class="t">Nexo Gestión</span><span class="pill">1 USD = $ 4.000</span></div>
-        <div class="mock-body">
-          <div class="side"><b class="on">Inicio</b><b>Vender</b><b>Productos</b><b>Compras</b><b>Por cobrar</b><b>Caja</b><b>Reportes</b></div>
-          <div class="main">
-            <div class="kpis">
-              <div class="k hl"><i>Ventas hoy</i><strong>$ 1.297.500</strong></div>
-              <div class="k"><i>Utilidad mes</i><strong>$ 4.733.100</strong></div>
-              <div class="k"><i>Por cobrar</i><strong>$ 1.341.400</strong></div>
-            </div>
-            <div class="chart"><i>Ventas · últimos 14 días</i>
-              <svg viewBox="0 0 300 96" preserveAspectRatio="none"><g fill="#F0D27A"><rect x="4" y="22" width="14" height="74" rx="3"/><rect x="26" y="52" width="14" height="44" rx="3"/><rect x="48" y="26" width="14" height="70" rx="3"/><rect x="70" y="44" width="14" height="52" rx="3"/><rect x="92" y="34" width="14" height="62" rx="3"/><rect x="114" y="62" width="14" height="34" rx="3"/><rect x="136" y="18" width="14" height="78" rx="3"/><rect x="158" y="24" width="14" height="72" rx="3"/><rect x="180" y="40" width="14" height="56" rx="3"/><rect x="202" y="42" width="14" height="54" rx="3"/><rect x="224" y="30" width="14" height="66" rx="3"/><rect x="246" y="50" width="14" height="46" rx="3"/><rect x="268" y="54" width="14" height="42" rx="3"/></g><rect x="288" y="20" width="10" height="76" rx="3" fill="#E0B94E"/></svg>
-            </div>
-            <div class="cobro"><span>Cobro mixto</span><b>$ 66.000</b><span class="usd">5 USD + resto en pesos</span></div>
-          </div>
-        </div>
+    <div>
+      <div class="dev">
+        <div class="lap"><div class="sc"><video id="hv" muted loop playsinline preload="none" poster="/img/mando.webp" width="1200" height="750" aria-label="Centro de mando de un sistema de Botello Company, con cuentas por cobrar, IVA y ventas del mes"><source src="/img/mando.mp4" type="video/mp4"></video></div></div>
+        <div class="tel"><img src="/img/t-vendedor.webp" width="520" height="1125" alt="Catálogo del vendedor en el teléfono, con precios y existencias"></div>
       </div>
-      <p class="note">Pantalla de ejemplo con datos de muestra.</p>
+      <p class="ej">Sistema real, con datos de ejemplo</p>
     </div>
   </div>
 </div>
 
-<section class="trust" aria-label="Lo que nos distingue"><div class="wrap"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>Facturación electrónica integrada</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>Bolívares, dólares y pesos</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>Libros fiscales y retenciones</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>Sistemas a tu medida</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>Soporte directo por WhatsApp</span></div></section>
-
+<section class="trust" aria-label="Lo que incluyen nuestros sistemas"><div class="wrap"><ul><li>Facturación electrónica integrada</li><li>Bolívares, dólares y pesos</li><li>Libros fiscales y retenciones</li><li>Varias sedes y países</li><li>Soporte directo por WhatsApp</li></ul></div></section>
 
 <section id="comercial" class="cm" aria-labelledby="cm-t">
   <div class="wrap">
-    <div class="head">
-      <span class="eyebrow">Comercial de Botello Company</span>
-      <h2 id="cm-t" style="margin-top:14px">Sistemas avanzados para cada rubro, en 2 minutos.</h2>
-      <p>Sistemas financieros, de ventas, de producción y de sedes, en la computadora, la tablet y el teléfono. Mira cómo trabajan nuestros sistemas con datos de ejemplo.</p>
-    </div>
+    <div class="head"><h2 id="cm-t">Míralos trabajar en dos minutos.</h2><p>Ferreterías, restaurantes, tiendas y talleres: así se ven nuestros sistemas por dentro.</p></div>
     <div class="yt" id="cm-v" data-mp4="/comercial-botello-company.mp4">
-      <button class="yt-p" type="button" aria-label="Ver el comercial de Botello Company">
-        <span class="in"><svg width="120" height="120" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="emg2" gradientUnits="userSpaceOnUse" x1="8" y1="6" x2="56" y2="58"><stop offset="0" stop-color="#FFF3B8"/><stop offset=".28" stop-color="#E5BF52"/><stop offset=".52" stop-color="#B98B1E"/><stop offset=".76" stop-color="#F4DB82"/><stop offset="1" stop-color="#A67C0A"/></linearGradient><radialGradient id="emb2" cx=".5" cy=".4" r=".75"><stop offset="0" stop-color="#1D1809"/><stop offset="1" stop-color="#040404"/></radialGradient></defs><circle cx="32" cy="32" r="31" fill="url(#emb2)"/><circle cx="32" cy="32" r="30.2" fill="none" stroke="url(#emg2)" stroke-width="1.6"/><g fill="url(#emg2)"><ellipse cx="23.79" cy="56.05" rx="3.9" ry="1.6" transform="rotate(-95.0 23.79 56.05)"/><ellipse cx="17.56" cy="52.67" rx="3.9" ry="1.6" transform="rotate(-78.0 17.56 52.67)"/><ellipse cx="12.58" cy="47.61" rx="3.9" ry="1.6" transform="rotate(-61.0 12.58 47.61)"/><ellipse cx="9.31" cy="41.31" rx="3.9" ry="1.6" transform="rotate(-44.0 9.31 41.31)"/><ellipse cx="8.01" cy="34.34" rx="3.9" ry="1.6" transform="rotate(-27.0 8.01 34.34)"/><ellipse cx="8.82" cy="27.29" rx="3.9" ry="1.6" transform="rotate(-10.0 8.82 27.29)"/><ellipse cx="11.65" cy="20.78" rx="3.9" ry="1.6" transform="rotate(7.0 11.65 20.78)"/><ellipse cx="16.25" cy="15.39" rx="3.9" ry="1.6" transform="rotate(24.0 16.25 15.39)"/><ellipse cx="22.24" cy="11.57" rx="3.9" ry="1.6" transform="rotate(41.0 22.24 11.57)"/><ellipse cx="40.21" cy="56.05" rx="3.9" ry="1.6" transform="rotate(95.0 40.21 56.05)"/><ellipse cx="46.44" cy="52.67" rx="3.9" ry="1.6" transform="rotate(78.0 46.44 52.67)"/><ellipse cx="51.42" cy="47.61" rx="3.9" ry="1.6" transform="rotate(61.0 51.42 47.61)"/><ellipse cx="54.69" cy="41.31" rx="3.9" ry="1.6" transform="rotate(44.0 54.69 41.31)"/><ellipse cx="55.99" cy="34.34" rx="3.9" ry="1.6" transform="rotate(27.0 55.99 34.34)"/><ellipse cx="55.18" cy="27.29" rx="3.9" ry="1.6" transform="rotate(10.0 55.18 27.29)"/><ellipse cx="52.35" cy="20.78" rx="3.9" ry="1.6" transform="rotate(-7.0 52.35 20.78)"/><ellipse cx="47.75" cy="15.39" rx="3.9" ry="1.6" transform="rotate(-24.0 47.75 15.39)"/><ellipse cx="41.76" cy="11.57" rx="3.9" ry="1.6" transform="rotate(-41.0 41.76 11.57)"/></g><path fill="url(#emg2)" d="M16.88 38.13Q16.88 38.11 16.9 38.08Q16.91 38.05 16.96 38.05Q17.15 38.05 17.44 38.03Q17.73 38.01 18.06 37.95Q18.38 37.9 18.71 37.8Q19.04 37.7 19.3 37.55Q19.56 37.4 19.73 37.19Q19.89 36.98 19.89 36.69V26.43Q19.89 25.92 19.74 25.63Q19.59 25.35 19.34 25.21Q19.08 25.07 18.74 25.03Q18.4 25 18.01 25H17.44Q17.39 25 17.38 24.97Q17.36 24.94 17.36 24.92V24.52Q17.36 24.5 17.38 24.47Q17.39 24.44 17.44 24.44Q17.45 24.44 17.55 24.43Q17.64 24.43 17.88 24.43Q18.12 24.43 18.53 24.42Q18.94 24.42 19.6 24.42Q19.74 24.42 20.09 24.41Q20.43 24.4 20.88 24.39Q21.32 24.38 21.82 24.36Q22.32 24.35 22.76 24.34Q23.21 24.33 23.56 24.32Q23.91 24.31 24.07 24.31Q24.58 24.31 25.2 24.34Q25.83 24.38 26.46 24.5Q27.1 24.62 27.7 24.84Q28.3 25.07 28.77 25.44Q29.23 25.82 29.51 26.37Q29.79 26.92 29.79 27.69Q29.79 28.15 29.65 28.53Q29.5 28.91 29.28 29.21Q29.05 29.5 28.79 29.72Q28.53 29.93 28.31 30.08Q28.08 30.22 27.92 30.29Q27.75 30.36 27.73 30.37Q28.3 30.69 28.82 31.07Q29.33 31.45 29.72 31.93Q30.11 32.4 30.34 32.97Q30.56 33.55 30.56 34.24Q30.56 35.05 30.34 35.67Q30.12 36.29 29.76 36.75Q29.4 37.21 28.94 37.52Q28.47 37.84 27.98 38.04Q27.49 38.25 27 38.36Q26.52 38.48 26.12 38.53Q25.72 38.58 25.44 38.59Q25.17 38.6 25.09 38.6H16.96Q16.91 38.6 16.9 38.57Q16.88 38.54 16.88 38.52ZM22.8 35.94Q22.8 36.33 23 36.64Q23.2 36.96 23.51 37.18Q23.82 37.41 24.2 37.53Q24.59 37.66 24.97 37.66Q25.61 37.66 26.1 37.42Q26.59 37.18 26.91 36.75Q27.23 36.32 27.4 35.72Q27.56 35.13 27.56 34.42Q27.56 33.57 27.3 32.92Q27.04 32.28 26.57 31.85Q26.1 31.42 25.45 31.21Q24.8 30.99 24.02 30.99H22.93Q22.83 30.99 22.81 31.03Q22.8 31.06 22.8 31.1ZM24.57 30.07Q25.05 30.07 25.46 29.9Q25.88 29.72 26.18 29.41Q26.49 29.1 26.66 28.68Q26.84 28.25 26.84 27.75Q26.84 26.99 26.65 26.49Q26.47 26 26.11 25.71Q25.75 25.42 25.21 25.3Q24.68 25.19 23.98 25.19Q23.83 25.19 23.62 25.21Q23.42 25.23 23.23 25.28Q23.04 25.34 22.91 25.44Q22.78 25.54 22.78 25.7V29.88Q22.78 29.91 22.81 29.99Q22.84 30.07 23.01 30.07ZM32.37 31.63Q32.37 30.51 32.65 29.52Q32.93 28.52 33.44 27.68Q33.95 26.84 34.67 26.17Q35.39 25.5 36.26 25.03Q37.14 24.57 38.14 24.32Q39.14 24.07 40.23 24.07Q41.15 24.07 42.01 24.23Q42.87 24.4 43.78 24.62Q43.93 24.66 44.09 24.72Q44.26 24.78 44.4 24.83Q44.55 24.89 44.67 24.93Q44.79 24.97 44.85 24.97Q44.87 24.97 44.98 24.93Q45.1 24.89 45.15 24.89H45.61Q45.73 24.89 45.73 25.06V28.32Q45.73 28.38 45.68 28.4Q45.64 28.42 45.49 28.42Q45.46 28.42 45.33 28.42Q45.21 28.41 45.18 28.36Q45.16 28.33 45.1 28.24Q45.05 28.15 44.98 28.05Q44.92 27.96 44.86 27.87Q44.81 27.79 44.8 27.76Q44.42 27.01 43.97 26.49Q43.52 25.98 42.97 25.66Q42.43 25.34 41.78 25.19Q41.14 25.05 40.39 25.05Q39.44 25.05 38.71 25.27Q37.97 25.49 37.42 25.89Q36.87 26.29 36.49 26.85Q36.12 27.41 35.88 28.07Q35.65 28.74 35.54 29.5Q35.44 30.25 35.44 31.05Q35.44 31.9 35.56 32.74Q35.68 33.58 35.95 34.33Q36.22 35.09 36.64 35.73Q37.07 36.38 37.67 36.85Q38.27 37.33 39.07 37.6Q39.87 37.87 40.88 37.87Q41.73 37.87 42.47 37.61Q43.21 37.36 43.82 36.92Q44.43 36.49 44.9 35.92Q45.38 35.36 45.72 34.74Q45.74 34.69 45.76 34.68Q45.79 34.68 45.84 34.68H46.35Q46.38 34.68 46.41 34.7Q46.45 34.73 46.45 34.81Q46.45 34.84 46.4 34.96Q46.36 35.09 46.31 35.18L44.93 38.22Q44.91 38.25 44.87 38.27Q44.83 38.29 44.8 38.29Q44.56 38.29 44.46 38.25Q44.37 38.21 44.27 38.21Q43.97 38.21 43.47 38.31Q42.98 38.42 42.4 38.54Q41.82 38.66 41.24 38.77Q40.65 38.87 40.19 38.87Q39.14 38.87 38.15 38.64Q37.16 38.41 36.29 37.97Q35.42 37.54 34.7 36.9Q33.98 36.27 33.46 35.47Q32.94 34.67 32.65 33.7Q32.37 32.73 32.37 31.63Z"/></svg><b>Botello <em>Company</em></b><small>Los mejores siempre escogen a los mejores</small><span class="pl"><i></i>Ver el comercial</span></span>
-        <span class="dur">2:14</span>
-      </button>
+      <button type="button" aria-label="Ver el comercial de Botello Company, dura 2 minutos y 14 segundos"><img src="/comercial-botello-company.jpg" width="1280" height="720" alt="" loading="lazy"><span class="pl"><i></i>Ver el comercial <span>2:14</span></span></button>
     </div>
-    <div class="tag3"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Sistemas financieros</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Facturación y libros fiscales</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Varias sedes y países</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.7 3.9 5.7 3.9 9s-1.3 6.3-3.9 9c-2.6-2.7-3.9-5.7-3.9-9S9.4 5.7 12 3Z"/></svg>Tu empresa desde cualquier lugar del mundo</span></div>
   </div>
 </section>
 
-<section id="problemas" class="alt">
+<section id="sistemas" class="vit">
   <div class="wrap">
-    <div class="head">
-      <span class="eyebrow">Lo que cuesta no tener control</span>
-      <h2>Los problemas de todos los días, resueltos.</h2>
-      <p>Casi todos los negocios pierden plata por lo mismo: el inventario no cuadra, se olvidan las deudas y nadie sabe cuánto se ganó de verdad. Nexo está hecho para esto.</p>
+    <div class="head"><h2>Cada rubro trabaja distinto. Su sistema también.</h2><p>Partimos de sistemas que ya funcionan y los ajustamos a tu forma de trabajar. Elige el tuyo.</p></div>
+    <div class="tabs" role="tablist" aria-label="Rubros">
+      <button role="tab" id="t1" aria-controls="p1" aria-selected="true">Ferreterías y mayoristas</button>
+      <button role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">Restaurantes y panaderías</button>
+      <button role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1">Tiendas y abastos</button>
+      <button role="tab" id="t4" aria-controls="p4" aria-selected="false" tabindex="-1">Talleres y servicios</button>
+      <button role="tab" id="t5" aria-controls="p5" aria-selected="false" tabindex="-1">Finanzas</button>
     </div>
-    <div class="pairs" id="pairs"></div>
-  </div>
-</section>
-
-<section id="finanzas-venezuela" class="fv">
-  <div class="wrap">
-    <div class="head">
-      <span class="eyebrow">Nuestra especialidad · Finanzas en Venezuela</span>
-      <h2>Sistemas financieros hechos para Venezuela.</h2>
-      <p>Desarrollamos sistemas personalizados para todo tipo de clientes y nos especializamos en finanzas en Venezuela. Nuestros sistemas traen la facturación electrónica integrada: emites las facturas desde el mismo sistema con el que controlas tu empresa, y todo queda en un solo lugar.</p>
+    <div class="pan p1" role="tabpanel" id="p1" aria-labelledby="t1">
+      <div><h3>El vendedor pide en la calle y tú facturas al instante.</h3><p class="d">Sistema en la nube para importadoras, ferreterías y mayoristas.</p>
+        <ul><li>Catálogo con fotos, precios y existencia por almacén</li><li>Pedidos, facturas y cuentas por cobrar en un solo lugar</li><li>Importaciones con costo promedio por producto</li><li>Centro de mando con asistente de voz</li></ul>
+        <a class="btn" target="_blank" rel="noopener" href="https://wa.me/573236279618?text=Hola%20Jes%C3%BAs%2C%20quiero%20cotizar%20un%20sistema%20para%20mi%20ferreter%C3%ADa%20o%20distribuidora">Cotizar para mi empresa</a></div>
+      <div class="vis"><div class="win"><img src="/img/facturas.webp" width="1400" height="875" loading="lazy" alt="Lista de facturas emitidas, con totales en dólares y bolívares"></div><div class="tel"><img src="/img/t-pedido.webp" width="520" height="1125" loading="lazy" alt="Pedido a crédito hecho desde el teléfono del vendedor"></div><span class="ej">Datos de ejemplo</span></div>
     </div>
-    <div class="svc">
-      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h8l4 4v14H7z"/><path d="M15 3v4h4M10 12h6M10 16h6"/></svg><h3>Facturación electrónica integrada</h3><p>Emites facturas, notas de crédito y débito y órdenes de entrega desde el mismo sistema, conectado a tu imprenta digital autorizada.</p></div>
-      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3Z"/><path d="M5 17a3 3 0 0 1 3-3h11"/></svg><h3>Libros fiscales al día</h3><p>Libros de compras y ventas con columnas por alícuota, IGTF de los pagos en divisas y un borrador de la planilla de IVA para tu contador.</p></div>
-      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 5 5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/></svg><h3>Retenciones de IVA e ISLR</h3><p>Comprobantes imprimibles con numeración correlativa y archivo XML de la relación de ISLR.</p></div>
-      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M14.5 9a3 3 0 0 0-2.5-1.5c-1.7 0-3 1-3 2.3s1.2 2 3 2.4 3 1 3 2.4-1.3 2.4-3 2.4a3.2 3.2 0 0 1-2.8-1.6M12 6v1.5M12 16.5V18"/></svg><h3>Bolívares, dólares y pesos</h3><p>Cobras y pagas en varias monedas con tus tasas del día, y cada caja y cada banco queda en su propia moneda.</p></div>
-      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><h3>Documentos que no se alteran</h3><p>Cada factura queda sellada y encadenada, con bitácora de eventos. Los errores se corrigen con notas de crédito o débito.</p></div>
-      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V4M4 20h16"/><path d="m8 15 3-4 3 2 5-6"/></svg><h3>Control completo de tu empresa</h3><p>Ventas, compras, inventario, caja, bancos, cuentas por cobrar y por pagar, usuarios con roles y reportes, todo en un solo sistema.</p></div>
+    <div class="pan p2" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
+      <div><h3>De la mesa a la cocina, y de la planta a cada sede.</h3><p class="d">Nexopan, nuestro sistema para restaurantes, panaderías y cadenas.</p>
+        <ul><li>Mesas, pedidos a cocina y caja en varias monedas</li><li>Producción por receta, con el costo de cada pan</li><li>Todas las sedes en un mapa, con lo que vende cada una</li><li>Libros fiscales separados para Colombia y Venezuela</li></ul>
+        <a class="btn" target="_blank" rel="noopener" href="https://wa.me/573236279618?text=Hola%20Jes%C3%BAs%2C%20quiero%20cotizar%20un%20sistema%20para%20mi%20restaurante%20o%20panader%C3%ADa">Cotizar para mi negocio</a></div>
+      <div class="vis"><div class="win"><img src="/img/mesas.webp" width="1400" height="973" loading="lazy" alt="Pedido de una mesa, con almuerzos y bebidas"></div><div class="tel"><img src="/img/t-caja.webp" width="520" height="1125" loading="lazy" alt="Caja de panadería en el teléfono, con cobro en pesos y factura en bolívares"></div><span class="ej">Datos de ejemplo</span></div>
     </div>
-    <div class="acts2">
-      <a class="btn pri" href="/software-para-negocios/">Ver qué incluye Nexo Gestión</a>
-      <a class="btn" href="https://wa.me/573236279618?text=Hola%20Jes%C3%BAs%2C%20quiero%20cotizar%20un%20sistema%20financiero%20a%20mi%20medida%20con%20facturaci%C3%B3n%20electr%C3%B3nica">Cotizar un sistema a mi medida</a>
+    <div class="pan p3" role="tabpanel" id="p3" aria-labelledby="t3" hidden>
+      <div><h3>Vende rápido y que el inventario cuadre solo.</h3><p class="d">Punto de venta para tiendas, abastos, repuestos, boutiques y más.</p>
+        <ul><li>Lector de código de barras y ticket al momento</li><li>Cada venta descuenta existencias y avisa lo que se agota</li><li>Fiado con abonos y recordatorio por WhatsApp</li><li>Funciona sin internet</li></ul>
+        <a class="btn" href="#nexo">Probar Nexo gratis</a></div>
+      <div class="vis"><div class="win"><img src="/img/tienda.webp" width="1400" height="875" loading="lazy" alt="Punto de venta de un abasto con sus productos y precios"></div><span class="ej">Datos de ejemplo</span></div>
     </div>
-    <p class="note2">Confirma con tu contador los requisitos fiscales vigentes antes de emitir. Los libros son un auxiliar para tu contabilidad.</p>
-  </div>
-</section>
-
-
-<section id="sistemas" class="alt">
-  <div class="wrap">
-    <div class="head">
-      <span class="eyebrow">Lo nuevo · Sistemas en la nube</span>
-      <h2>Sistemas avanzados que ya funcionan en empresas reales.</h2>
-      <p>Además de Nexo, creamos sistemas en la nube que tu equipo usa desde la computadora, la tablet o el teléfono. Tú ves las ventas, las metas y el dinero de toda tu empresa, estés donde estés.</p>
+    <div class="pan p4" role="tabpanel" id="p4" aria-labelledby="t4" hidden>
+      <div><h3>Cada trabajo en su puesto, desde que llega hasta que se cobra.</h3><p class="d">Órdenes de servicio para talleres, soporte técnico, clínicas y salones.</p>
+        <ul><li>Tablero de recibido, en proceso, listo y entregado</li><li>Anticipos, repuestos y fecha de entrega en cada orden</li><li>Aviso de los trabajos vencidos</li><li>Cobras y entregas desde la misma orden</li></ul>
+        <a class="btn" href="#nexo">Probar Nexo gratis</a></div>
+      <div class="vis"><div class="win"><img src="/img/taller.webp" width="1400" height="875" loading="lazy" alt="Tablero de órdenes de servicio de un taller mecánico"></div><span class="ej">Datos de ejemplo</span></div>
     </div>
-    <div class="sis">
-      <article>
-        <span class="st ok">En funcionamiento</span>
-        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a4.5 4.5 0 0 1-.6-9A6 6 0 0 1 18 8.5a4.3 4.3 0 0 1-.5 9.5Z"/><path d="M12 11v5m-2.5-2.5L12 16l2.5-2.5"/></svg></div>
-        <h3>Sistema empresarial en la nube</h3>
-        <p class="for">Para importadoras, ferreterías y mayoristas</p>
-        <ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Los pedidos de cada vendedor llegan a facturación y gerencia al instante</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Catálogo con fotos, precios y existencia por almacén</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Facturación, libros fiscales e inventario fiscal para el contador</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Importaciones con costo promedio por producto</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Bancos en pesos, bolívares y dólares, con la tasa BCV</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Centro de mando con asistente de voz para la gerencia</li></ul>
-      </article>
-      <article>
-        <span class="st ok">En funcionamiento</span>
-        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11a7 5 0 0 1 14 0v6a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2Z"/><path d="M9 9.5c.6 1.5.6 3 0 4.5M15 9.5c.6 1.5.6 3 0 4.5M12 9v5"/></svg></div>
-        <h3>Nexopan</h3>
-        <p class="for">Para panaderías y cadenas con varias sedes</p>
-        <ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Todas las sedes en un mapa, con lo que vende cada una en este momento</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Producción por receta, con el costo de cada pan</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Lo que sale de la planta lo confirma quien lo recibe en la sede</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Caja en pesos, bolívares o dólares</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Cierre del día con merma y faltantes a la vista</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Libros fiscales separados por país, Colombia y Venezuela</li></ul>
-      </article>
-      <article class="pr">
-        <span class="st px">Próximamente</span>
-        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V8l5-3v16M10 21V3l9 4v14"/><path d="M13 9h3M13 13h3M13 17h3"/></svg></div>
-        <h3>Botello Empresas</h3>
-        <p class="for">Un sistema para muchas empresas</p>
-        <p>Cada empresa con su marca, sus colores y sus datos separados, y las pantallas que necesita su rubro.</p>
-        <div class="chips2"><span>Ferreterías y mayoristas</span><span>Tiendas y abastos</span><span>Servicios y talleres</span><span>Restaurantes</span><span>Repuestos</span></div>
-      </article>
+    <div class="pan p5" role="tabpanel" id="p5" aria-labelledby="t5" hidden>
+      <div><h3>Sabes hoy cuánto dinero tendrás en 30 días.</h3><p class="d">Sistemas financieros para el dueño, la gerencia y el contador.</p>
+        <ul><li>Flujo de caja a 7, 15 y 30 días</li><li>Estado de resultados y balance general</li><li>Bancos en bolívares, dólares y pesos</li><li>Lo que te deben y lo que debes, por vencimiento</li></ul>
+        <a class="btn" target="_blank" rel="noopener" href="https://wa.me/573236279618?text=Hola%20Jes%C3%BAs%2C%20quiero%20cotizar%20un%20sistema%20financiero%20para%20mi%20empresa">Cotizar para mi empresa</a></div>
+      <div class="vis"><div class="win"><img src="/img/flujo.webp" width="1400" height="875" loading="lazy" alt="Flujo de caja proyectado, con dinero disponible, por cobrar y por pagar"></div><div class="tel"><img src="/img/t-gerente.webp" width="520" height="1125" loading="lazy" alt="Centro de mando de la gerencia en el teléfono"></div><span class="ej">Datos de ejemplo</span></div>
     </div>
     <div class="por">
-      <div><b>Desde cualquier lugar</b><p>Controlas tu empresa desde cualquier país, con tu teléfono o tu computadora.</p></div>
-      <div><b>Hecho para Venezuela y Colombia</b><p>Bolívares, pesos y dólares, libros fiscales y facturación de cada país.</p></div>
+      <div><b>Tu empresa, desde cualquier país</b><p>Con los sistemas en la nube ves las ventas, las metas y el dinero de tu empresa estés donde estés.</p></div>
       <div><b>Cada quien ve lo suyo</b><p>Cada persona entra con su clave y ve solo lo que le toca. El dueño lo ve todo.</p></div>
-      <div><b>A la medida de tu rubro</b><p>Partimos de sistemas probados y los ajustamos a tu forma de trabajar.</p></div>
+      <div><b>Hecho para Venezuela y Colombia</b><p>Varias monedas, libros fiscales y facturación de cada país.</p></div>
     </div>
-    <div class="sis-cta">
-      <a class="btn pri" href="https://wa.me/573236279618?text=Hola%20Jes%C3%BAs%2C%20quiero%20cotizar%20un%20sistema%20en%20la%20nube%20para%20mi%20empresa">Cotizar un sistema para mi empresa</a>
-      <a class="btn" href="#comercial" id="ver-com">Ver el comercial</a>
-      <span class="lema">Los mejores siempre escogen a los mejores.</span>
-    </div>
+    <div class="prox"><p><b>Próximamente, Botello Empresas:</b> un solo sistema para muchas empresas, cada una con su marca, sus colores y sus datos separados.</p></div>
   </div>
 </section>
 
-<section id="demo">
+<section id="finanzas-venezuela" class="alt">
   <div class="wrap">
-    <div class="head">
-      <span class="eyebrow">Míralo en acción</span>
-      <h2>Un recorrido de 2 minutos por Nexo Gestión.</h2>
-      <p>Del punto de venta a la factura con número de control, los libros fiscales, las retenciones, el costo de producción y tus bancos de Venezuela y Colombia. Los datos del video son de ejemplo.</p>
+    <div class="head"><h2>Sistemas financieros hechos para Venezuela.</h2><p>Es nuestra especialidad: emites las facturas desde el mismo sistema con el que controlas tu empresa, y todo queda en un solo lugar.</p></div>
+    <div class="fin">
+      <div class="foto"><div class="win"><img src="/img/factura.webp" width="1400" height="875" loading="lazy" alt="Factura en pantalla con base imponible, IVA y total en dólares y bolívares, lista para imprimir o enviar por WhatsApp"></div><p class="ej">Factura con datos de ejemplo</p></div>
+      <div class="dl0">
+        <div><h3>Facturación electrónica integrada</h3><p>Emites facturas, notas de crédito y débito y órdenes de entrega, conectado a tu imprenta digital autorizada.</p></div>
+        <div><h3>Libros fiscales al día</h3><p>Compras y ventas con columnas por alícuota, IGTF de los pagos en divisas y un borrador de la planilla de IVA para tu contador.</p></div>
+        <div><h3>Retenciones de IVA e ISLR</h3><p>Comprobantes imprimibles con numeración correlativa y archivo XML de la relación de ISLR.</p></div>
+        <div><h3>Bolívares, dólares y pesos</h3><p>Cobras y pagas con tus tasas del día. Cada caja y cada banco queda en su propia moneda.</p></div>
+        <div><h3>Documentos que no se alteran</h3><p>Cada factura queda sellada y encadenada, con bitácora de eventos. Los errores se corrigen con notas de crédito o débito.</p></div>
+      </div>
     </div>
-    <video controls preload="metadata" playsinline poster="/demo-nexo-gestion.jpg" style="width:100%;max-width:960px;border-radius:16px;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.45);background:#000" aria-label="Demostración de Nexo Gestión">
-      <source src="/demo-nexo-gestion.mp4" type="video/mp4">
-      Tu navegador no puede reproducir el video. <a href="/demo-nexo-gestion.mp4">Descárgalo aquí</a>.
-    </video>
+    <p class="nota">Confirma con tu contador los requisitos fiscales vigentes antes de emitir. Los libros son un auxiliar para tu contabilidad.</p>
+    <div class="acts"><a class="btn pri" target="_blank" rel="noopener" href="https://wa.me/573236279618?text=Hola%20Jes%C3%BAs%2C%20quiero%20cotizar%20un%20sistema%20financiero%20a%20mi%20medida%20con%20facturaci%C3%B3n%20electr%C3%B3nica">Cotizar un sistema financiero</a></div>
   </div>
 </section>
 
 <section id="nexo">
   <div class="wrap">
-    <div class="head">
-      <span class="eyebrow">Nuestro primer producto</span>
-      <h2>Nexo Gestión, para que tu negocio funcione solo.</h2>
-      <p>Un programa de escritorio para Windows. Lo instalas, lo pruebas 7 días con todas las funciones y decides si lo activas.</p>
-    </div>
-    <div class="prod">
-      <div class="card">
-        <span class="tag">Windows 10 y 11</span>
-        <h3>Todo lo que necesita un negocio, en un solo lugar</h3>
-        <ul class="feat" id="feat"></ul>
-        <p class="fine">Nexo se adapta a tu tipo de negocio: comercio, servicios o restaurante, con más de 45 rubros listos para usar.</p>
-      </div>
-      <div class="card dl" id="descarga">
-        <span class="tag">Prueba gratis 7 días</span>
-        <h3>Descarga Nexo</h3>
-        <div class="ver"><span>Versión <b id="vn">más reciente</b></span><span>Para <b>Windows 10 / 11 (64 bits)</b></span></div>
-        <a class="btn blue" id="dlbtn" href="https://github.com/kairospro10/nexo-updates/releases/latest" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 5-5m-5 5-5-5M5 21h14"/></svg>Descargar para Windows
-        </a>
-        <ol class="steps">
-          <li>Descarga el instalador y ábrelo.</li>
-          <li>Sigue el asistente. Se crea el acceso directo en tu escritorio.</li>
-          <li>Abre Nexo, elige tu tipo de negocio y crea tu usuario. Tienes 7 días para probarlo todo.</li>
-        </ol>
+    <div class="head"><p class="lb" style="margin:0 0 14px">Nexo Gestión, para Windows</p><h2>Los problemas de todos los días, resueltos.</h2><p>Casi todos los negocios pierden dinero por lo mismo. Nexo es un programa que instalas en tu computador, funciona sin internet y se encarga de eso.</p></div>
+    <ul class="prob" id="problemas">
+      <li><h3>El inventario nunca cuadra</h3><p>Cada venta descuenta existencias y cada compra las suma. Te avisa antes de que algo se agote o se venza.</p></li>
+      <li><h3>Se olvida lo fiado</h3><p>Ves quién te debe, cuánto y desde cuándo, con cada abono anotado. Le envías el recordatorio por WhatsApp.</p></li>
+      <li><h3>No sabes cuánto ganas de verdad</h3><p>Nexo calcula el margen de cada producto y la utilidad real del mes, con los gastos incluidos.</p></li>
+      <li><h3>Te pagan en varias monedas</h3><p>Recibes pesos, dólares o bolívares con tu tasa del día. El cambio se calcula solo y cada caja queda en su moneda.</p></li>
+      <li><h3>La caja no cuadra al cierre</h3><p>Cada vendedor abre y cierra su caja. Nexo dice cuánto efectivo debe haber y marca la diferencia.</p></li>
+      <li><h3>Los empleados lo ven todo</h3><p>Cada persona entra con su clave. Los costos y los reportes son solo del gerente.</p></li>
+    </ul>
+    <div class="nx" id="demo">
+      <div><video controls preload="none" playsinline width="1280" height="720" poster="/demo-nexo-gestion.jpg" aria-label="Demostración de Nexo Gestión"><source src="/demo-nexo-gestion.mp4" type="video/mp4">Tu navegador no puede reproducir el video. <a href="/demo-nexo-gestion.mp4">Descárgalo aquí</a>.</video><p class="cap">Recorrido de 2 minutos: punto de venta, factura, libros fiscales, retenciones y bancos. Datos de ejemplo.</p></div>
+      <div class="des" id="descarga">
+        <h3>Pruébalo gratis 7 días</h3>
+        <p class="ver">Versión <b id="vn">más reciente</b><br>Windows 10 y 11 (64 bits)</p>
+        <a class="btn pri" id="dlbtn" href="https://github.com/kairospro10/nexo-updates/releases/latest" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M5 21h14"/></svg>Descargar Nexo</a>
+        <ol><li>Abre el instalador y sigue el asistente.</li><li>Elige tu tipo de negocio y crea tu usuario.</li><li>Prueba todas las funciones durante 7 días.</li></ol>
         <p class="fine">Si Windows muestra «Windows protegió su PC», pulsa <b>Más información</b> y luego <b>Ejecutar de todas formas</b>. Es un aviso normal en programas nuevos.</p>
       </div>
+    </div>
+    <div class="mas">
+      <details><summary>Todo lo que incluye Nexo</summary><ul class="feat" id="feat"></ul></details>
+      <details id="rubros"><summary>Más de 45 rubros listos para usar</summary><ul class="rub" id="chips"></ul></details>
     </div>
   </div>
 </section>
 
-<section class="alt" id="rubros">
+<section id="nexo-personal" class="alt">
   <div class="wrap">
-    <div class="head">
-      <span class="eyebrow">Hecho para tu tipo de negocio</span>
-      <h2>Más de 45 rubros, cada uno con su catálogo de ejemplo.</h2>
-      <p>Al abrir Nexo eliges tu rubro y el programa se acomoda: lo que ves, el lenguaje y los productos de muestra.</p>
+    <div class="head"><p class="lb" style="margin:0 0 14px">Nexo Personal, para Windows</p><h2>Tus finanzas personales, en orden.</h2><p>Para que sepas en qué gastas, cuánto te queda y cómo avanzas hacia tus metas. Tus datos se guardan solo en tu computador.</p></div>
+    <div class="nx" style="margin-top:0">
+      <div><img class="im" src="/nexo-personal.webp" width="1280" height="800" loading="lazy" alt="Pantalla de inicio de Nexo Personal con saldo, ingresos, gastos, cuentas y gráfica de seis meses"><p class="cap">Pantalla de inicio de Nexo Personal, con datos de ejemplo.</p></div>
+      <div class="des" id="descarga-personal">
+        <h3>Pruébalo gratis 7 días</h3>
+        <p class="ver">Versión <b id="vn2">más reciente</b><br>Windows 10 y 11 (64 bits)</p>
+        <a class="btn pri" id="dlbtn2" href="https://github.com/kairospro10/nexo-personal-updates/releases/latest" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M5 21h14"/></svg>Descargar Nexo Personal</a>
+        <ol><li>Abre el instalador y sigue el asistente.</li><li>Crea tu primera cuenta.</li><li>Anota tus gastos y mira a dónde se va el dinero.</li></ol>
+        <p class="fine">Si Windows muestra un aviso, pulsa <b>Más información</b> y luego <b>Ejecutar de todas formas</b>.</p>
+      </div>
     </div>
-    <div class="eng">
-      <div style="--c:#F0D27A"><b>Comercio</b><p>Compra y venta con inventario, código de barras, compras y proveedores.</p></div>
-      <div style="--c:#2DD4BF"><b>Servicios</b><p>Órdenes de trabajo, repuestos, anticipos, estados y entrega al cliente.</p></div>
-      <div style="--c:#FB7185"><b>Restaurantes y bares</b><p>Mesas, cocina, cuentas por mesa, propina y menú por categorías.</p></div>
+    <div class="por">
+      <div><b>Topes que avisan</b><p>Pones un límite por categoría. La barra se pone naranja al 80% y roja cuando te pasas.</p></div>
+      <div><b>Pagos y deudas al día</b><p>Registras arriendo, internet y suscripciones una vez y la app te recuerda.</p></div>
+      <div><b>Metas que se cumplen</b><p>Le pones nombre y fecha a tu meta y te dice cuánto aportar cada mes.</p></div>
     </div>
-    <div class="chips" id="chips"></div>
+    <div class="mas"><details><summary>Todo lo que incluye Nexo Personal</summary><ul class="feat" id="feat2"></ul></details></div>
   </div>
 </section>
 
-<section id="nexo-personal">
+<section id="a-medida">
   <div class="wrap">
-    <div class="head">
-      <span class="tag2">Nuevo</span>
-      <h2 style="margin-top:18px">Nexo Personal: tus finanzas personales, en orden.</h2>
-      <p>Un programa de escritorio para Windows, hecho para que sepas en qué gastas, cuánto te queda y cómo avanzas hacia tus metas. <b>Tus datos se guardan solo en tu computador</b>: nada se sube a internet.</p>
-    </div>
-    <figure class="shot"><img src="nexo-personal.webp" width="1280" height="800" loading="lazy" alt="Pantalla de inicio de Nexo Personal con saldo, ingresos, gastos, cuentas y gráfica de seis meses"><figcaption>Pantalla de inicio de Nexo Personal, con datos de ejemplo.</figcaption></figure>
-    <div class="pairs" style="margin-top:34px">
-      <div class="pair"><div class="p"><small>El problema</small><h3>No sé en qué se me va la plata</h3></div><div class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></div><div class="s"><small>Con Nexo Personal</small><p>Anotas cada ingreso y gasto con su categoría. Al final del mes ves una gráfica clara de a dónde se fue cada peso.</p></div></div>
-      <div class="pair"><div class="p"><small>El problema</small><h3>Gasto de más sin darme cuenta</h3></div><div class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></div><div class="s"><small>Con Nexo Personal</small><p>Pones un tope mensual por categoría (comida, ocio, transporte…). La barra se pone naranja al 80% y roja cuando te pasas.</p></div></div>
-      <div class="pair"><div class="p"><small>El problema</small><h3>Se me olvidan los pagos y las deudas</h3></div><div class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></div><div class="s"><small>Con Nexo Personal</small><p>Registras arriendo, internet y suscripciones una vez y la app te recuerda. También llevas lo que debes y lo que te deben, con cada abono.</p></div></div>
-      <div class="pair"><div class="p"><small>El problema</small><h3>Quiero ahorrar y nunca lo logro</h3></div><div class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></div><div class="s"><small>Con Nexo Personal</small><p>Creas una meta con nombre y fecha (una moto, un viaje, un fondo de emergencia) y la app te dice cuánto aportar por mes para lograrla.</p></div></div>
-      </div>
-    <div class="prod" style="margin-top:34px">
-      <div class="card">
-        <span class="tag">Qué incluye</span>
-        <h3>Todo para ordenar tu plata</h3>
-        <ul class="feat">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>Cuentas en pesos, dólares y bolívares, con tus bancos y billeteras</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>Ingresos, gastos y transferencias por categoría</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>Presupuestos con alertas al 80% y al 100%</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>Metas de ahorro con cuánto aportar por mes</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>Deudas: lo que debes y lo que te deben</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>Pagos fijos con recordatorio</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>Reportes con gráficas y exportación a CSV</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>PIN opcional y respaldo de tus datos</li>
-          </ul>
-        <p class="fine">Maneja varias monedas en la misma sesión: cada cuenta lleva la suya y los totales se juntan con tu tasa del día.</p>
-      </div>
-      <div class="card dl" id="descarga-personal">
-        <span class="tag">Prueba gratis 7 días</span>
-        <h3>Descarga Nexo Personal</h3>
-        <div class="ver"><span>Versión <b id="vn2">más reciente</b></span><span>Para <b>Windows 10 / 11 (64 bits)</b></span></div>
-        <a class="btn blue" id="dlbtn2" href="https://github.com/kairospro10/nexo-personal-updates/releases/latest" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 5-5m-5 5-5-5M5 21h14"/></svg>Descargar para Windows
-        </a>
-        <ol class="steps">
-          <li>Descarga el instalador y ábrelo.</li>
-          <li>Sigue el asistente. Se crea el acceso directo en tu escritorio.</li>
-          <li>Abre Nexo Personal, crea tu primera cuenta y empieza a anotar. Tienes 7 días para probarlo todo.</li>
-        </ol>
-        <p class="fine">Si Windows muestra «Windows protegió su PC», pulsa <b>Más información</b> y luego <b>Ejecutar de todas formas</b>. Es un aviso normal en programas nuevos.</p>
-      </div>
-    </div>
+    <div class="head"><h2>¿Ningún programa hace lo que tú necesitas? Lo creamos.</h2><p>Un sistema financiero, un control de inventario, una herramienta para tu equipo, una página web o una aplicación pensada solo para ti.</p></div>
+    <ol class="pas">
+      <li><h3>Asesoría</h3><p>Nos cuentas cómo trabajas y qué te hace perder tiempo o dinero.</p></li>
+      <li><h3>Cotización</h3><p>Recibes la propuesta con el alcance y el precio claros.</p></li>
+      <li><h3>Desarrollo</h3><p>Te mostramos cómo se verá y lo ajustamos contigo.</p></li>
+      <li><h3>Entrega y soporte</h3><p>Lo instalamos, te enseñamos a usarlo y te acompañamos después.</p></li>
+    </ol>
+    <div class="acts"><a class="btn pri" target="_blank" rel="noopener" href="https://wa.me/573236279618?text=Hola%20Jes%C3%BAs%2C%20quiero%20una%20asesor%C3%ADa%20y%20cotizaci%C3%B3n%20de%20una%20aplicaci%C3%B3n%20a%20mi%20medida">Contar mi idea por WhatsApp</a></div>
   </div>
 </section>
+
+<section class="quote" aria-label="Frase del día"><div class="wrap"><blockquote id="qt">Las cuentas claras hacen empresas fuertes.</blockquote><p>La frase del <span id="qd">día</span></p></div></section>
 
 <section id="quienes-somos">
   <div class="wrap">
-    <div class="about">
-      <div>
-        <span class="eyebrow">Quiénes somos</span>
-        <h2 style="margin-top:14px">Somos Botello Company.</h2>
-        <p class="lead">Somos los creadores de <b>Nexo Gestión</b>, <b>Nexo Personal</b> y <b>Nexopan</b>, y desarrollamos sistemas personalizados para todo tipo de clientes, también en la nube. Nos especializamos en finanzas en Venezuela: sistemas con el control completo de la empresa y la facturación electrónica integrada.</p>
-        <p class="lead">Además te ayudamos con tus equipos: arreglo, optimización y soporte. Cualquier problema con tu computador o con la forma de llevar tu negocio, lo resolvemos.</p>
-        <ul class="ticks" style="margin-top:22px">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>Sistemas a la medida</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>Finanzas y facturación electrónica</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>Creadores de Nexo Gestión</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>Arreglo y optimización de equipos</li>
-        </ul>
-      </div>
-      <div class="ceo">
-        <img class="av" src="/ceo-linkerth.jpg" width="76" height="76" alt="Linkerth Bladimir Botello Bonilla, CEO y fundador" loading="lazy">
-        <small>CEO · Fundador · Joven empresario</small>
-        <h3>Linkerth Bladimir Botello Bonilla</h3>
-        <p class="role">Dueño y creador de Nexo Gestión · Auxiliar contable</p>
-        <p>Soy un joven empresario, creador de aplicaciones y auxiliar contable. Vivo la contabilidad y la gestión de empresas todos los días, y por eso sé exactamente qué necesita un negocio para tener sus cuentas claras. Convierto esos problemas reales en sistemas que se usan todos los días: control completo, facturación electrónica integrada y números en los que puedes confiar.</p>
-        <ul class="tags"><li>CEO y fundador</li><li>Joven empresario</li><li>Auxiliar contable</li><li>Creador de Nexo Gestión</li><li>Finanzas y facturación</li></ul>
-      </div>
+    <div class="head"><h2>Somos Botello Company.</h2><p>Creamos Nexo Gestión, Nexo Personal y Nexopan, y desarrollamos sistemas a la medida. Nuestra misión es que cada empresa tenga claridad y control sobre sus cuentas, con un equipo que responde.</p></div>
+    <div class="eq" id="socios">
+      <article class="per"><img class="av" src="/ceo-linkerth.jpg" width="92" height="92" alt="Linkerth Bladimir Botello Bonilla" loading="lazy"><h3>Linkerth Bladimir Botello Bonilla</h3><p class="rol">CEO y fundador</p><p>Joven empresario, creador de Nexo Gestión y auxiliar contable. Vivo la contabilidad y la gestión de empresas todos los días, y por eso sé qué necesita un negocio para tener sus cuentas claras. Convierto esos problemas reales en sistemas que se usan a diario.</p></article>
+      <article class="per"><img class="av" src="/jesus-vivas.jpg" width="92" height="92" alt="Jesús Gabriel Vivas Lara" loading="lazy"><h3>Jesús Gabriel Vivas Lara</h3><p class="rol">Director Comercial y socio</p><p>Joven empresario a cargo de la parte comercial y de las ventas. Fuera del trabajo soy futbolista de alto nivel.</p></article>
+      <article class="per"><div class="av" aria-hidden="true">CL</div><h3>César Leguizamón</h3><p class="rol">Vicepresidente, socio y accionista</p><p>Pruebo y reviso cada sistema antes de entregarlo, para ofrecer el mejor trabajo. Soy la mano derecha de Linkerth.</p></article>
     </div>
   </div>
 </section>
 
-<section id="socios" style="padding-top:0;scroll-margin-top:80px">
+<section id="servicios" class="alt">
   <div class="wrap">
-    <span class="eyebrow">Socios</span>
-    <h2 style="margin-top:14px">Las personas que hacen crecer Botello Company.</h2>
-    <div class="socios">
-      <div class="socio">
-        <div class="av" aria-hidden="true">CL</div>
-        <small>Vicepresidente · Socio y accionista</small>
-        <h3>César Leguizamón</h3>
-        <p class="role">Pruebas y control de calidad</p>
-        <p>Soy un joven encargado de probar y testear cada sistema para ofrecer el mejor trabajo. Soy socio, accionista y mano derecha de Linkerth Botello, CEO de Botello Company.</p>
-        <ul class="tags"><li>Pruebas de cada sistema</li><li>Calidad antes de entregar</li><li>Mano derecha del CEO</li></ul>
-      </div>
-      <div class="socio">
-        <img class="av" src="/jesus-vivas.jpg" width="96" height="96" alt="Jesús Gabriel Vivas Lara, Director Comercial" loading="lazy">
-        <small>Director Comercial · Socio</small>
-        <h3>Jesús Gabriel Vivas Lara</h3>
-        <p class="role">Dirección comercial y ventas</p>
-        <p>Soy un joven empresario y Director Comercial de Botello Company. Soy socio de Linkerth Botello, CEO de la empresa, y me encargo de la parte comercial y de las ventas. Fuera del trabajo soy futbolista de alto nivel.</p>
-        <ul class="tags"><li>Dirección comercial</li><li>Ventas</li><li>Socio del CEO</li><li>Futbolista de alto nivel</li></ul>
-      </div>
-    </div>
+    <div class="head"><h2>También cuidamos tus equipos.</h2><p>Si algo falla en tu computador o en la forma de llevar tu negocio, te ayudamos.</p></div>
+    <div class="sop"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg><h3>Arreglo y optimización</h3><p>Reparamos tu computador y lo dejamos rápido: limpieza, formateo, instalación de Windows y programas.</p></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 5 3.4 8 8 9 4.6-1 8-4 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg><h3>Asesoría y respaldo</h3><p>Te orientamos sobre qué equipos y programas necesita tu negocio y cómo proteger tu información.</p></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4 2.6-2.6Z"/></svg><h3>Instalación de Nexo</h3><p>Te lo dejamos instalado y configurado con tus productos, tus usuarios y tus monedas.</p></div></div>
+    <div class="acts"><a class="btn" href="/mantenimiento-computadores/">Ver soporte informático</a></div>
   </div>
 </section>
 
-<section id="valores">
-  <div class="wrap">
-    <div class="head">
-      <span class="eyebrow">Lo que nos mueve</span>
-      <h2>Ayudamos a que tu empresa tenga el control de sus finanzas.</h2>
-      <p>Nuestra misión es que cada empresa tenga claridad y control sobre sus cuentas, con sistemas hechos a su medida y un equipo que responde.</p>
-    </div>
-    <div class="svc s4">
-      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9Z"/></svg><h3>Pasión por la excelencia</h3><p>Cada sistema y cada servicio se hacen con el mayor cuidado en los detalles.</p></div>
-      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1"/></svg><h3>Cuentas claras</h3><p>Información precisa y ordenada para que tomes decisiones con seguridad.</p></div>
-      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4Z"/></svg><h3>Trato directo</h3><p>Hablas con las personas que construyen tu solución, sin intermediarios.</p></div>
-      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4 2.6-2.6Z"/></svg><h3>A tu medida</h3><p>Diseñamos el sistema para tu forma de trabajar, no al revés.</p></div>
-    </div>
+<section id="preguntas">
+  <div class="wrap preg">
+    <div class="head"><h2>Lo que más nos preguntan.</h2><p>¿Te queda otra duda? <a href="#atencion">Escríbenos</a> y te respondemos.</p></div>
+    <div class="mas" style="margin:0"><details><summary>¿Hacen sistemas a la medida?</summary><p>Sí. Desarrollamos sistemas personalizados para todo tipo de clientes, con especialidad en finanzas en Venezuela. Nos cuentas cómo trabajas por WhatsApp y te proponemos una solución.</p></details><details><summary>¿Puedo ver mi empresa desde otro país?</summary><p>Sí. Nuestros sistemas en la nube funcionan en la computadora, la tablet y el teléfono. Desde cualquier lugar ves las ventas, las metas y el dinero de toda tu empresa, y cada persona de tu equipo entra con su propia clave.</p></details><details><summary>¿Tienen sistemas para empresas con varias sedes?</summary><p>Sí. Nexopan, por ejemplo, muestra todas las sedes en un mapa, cada una con su caja, su inventario y su numeración de facturas, y separa lo de Colombia y lo de Venezuela.</p></details><details><summary>¿Se pueden emitir facturas electrónicas desde el sistema?</summary><p>Sí. Nuestros sistemas financieros traen la facturación integrada: emites facturas, notas de crédito y débito desde el mismo sistema, conectado a tu imprenta digital autorizada, que asigna el número de control. Confirma con tu contador los requisitos vigentes.</p></details><details><summary>¿Trabajan con empresas de Venezuela y Colombia?</summary><p>Sí. Atendemos clientes de Venezuela y de Colombia, y nuestros sistemas manejan bolívares, dólares y pesos.</p></details><details><summary>¿Necesito internet para usar Nexo?</summary><p>No. Nexo funciona sin conexión. Solo necesitas internet para descargarlo y para recibir actualizaciones cuando salgan.</p></details><details><summary>¿Dónde quedan guardados mis datos?</summary><p>En tu propio computador. No se suben a ningún servidor. Por eso Nexo te deja descargar un respaldo con un clic, para que lo guardes en una USB o en tu nube.</p></details><details><summary>¿Qué pasa cuando terminan los 7 días de prueba?</summary><p>Necesitas activar una licencia para seguir vendiendo. Tus datos no se pierden y siempre puedes descargar tu respaldo.</p></details><details><summary>¿Cómo compro la licencia?</summary><p>Escríbenos por WhatsApp. Hay planes mensual, trimestral, semestral, anual y vitalicio. Te enviamos un código para tu instalación y lo activas en Configuración.</p></details><details><summary>¿Puedo usarlo en más de un computador?</summary><p>Cada licencia es para una instalación. Si necesitas varios equipos, escríbenos y lo organizamos.</p></details><details><summary>Olvidé mi contraseña, ¿qué hago?</summary><p>Desde la pantalla de inicio de sesión pides la recuperación. Te damos un código y creas una contraseña nueva sin perder nada.</p></details></div>
   </div>
 </section>
 
-<section class="alt" id="a-medida">
+<section id="atencion" class="alt">
+  <span id="contacto"></span>
   <div class="wrap">
-    <div class="head">
-      <span class="eyebrow">Desarrollo a la medida</span>
-      <h2>Podemos crear tu aplicación a tu medida.</h2>
-      <p>Desarrollamos sistemas personalizados para todo tipo de cliente. ¿Tu negocio hace algo que ningún programa del mercado cubre? Lo diseñamos contigo y lo construimos: un sistema financiero con facturación electrónica, un control de inventario, una herramienta para tu equipo, una página web o una aplicación pensada solo para ti.</p>
-    </div>
-    <div class="svc s4">
-      <div><b class="n">1</b><h3>Asesoría</h3><p>Nos cuentas cómo trabajas y qué te hace perder tiempo o plata. Te orientamos sobre la mejor solución para tu empresa.</p></div>
-      <div><b class="n">2</b><h3>Cotización</h3><p>Nuestro Director Comercial te prepara la propuesta con el alcance y el precio claros, para que decidas con tranquilidad.</p></div>
-      <div><b class="n">3</b><h3>Diseñamos y construimos</h3><p>Te mostramos cómo se verá y vamos ajustando contigo hasta que sea justo lo que necesitas.</p></div>
-      <div><b class="n">4</b><h3>Entrega y acompañamiento</h3><p>Lo instalamos, te enseñamos a usarlo y te acompañamos después de la entrega.</p></div>
-    </div>
-    <div style="margin-top:30px"><a class="btn pri" href="https://wa.me/573236279618?text=Hola%20Jes%C3%BAs%2C%20quiero%20una%20asesor%C3%ADa%20y%20cotizaci%C3%B3n%20de%20una%20aplicaci%C3%B3n%20a%20mi%20medida">Cotizar mi aplicación</a></div>
-  </div>
-</section>
-
-<section id="servicios">
-  <div class="wrap">
-    <div class="head">
-      <span class="eyebrow">Además de Nexo</span>
-      <h2>Soporte informático para tu negocio.</h2>
-      <p>Detrás de Botello Company hay un técnico que entiende de computadores y de negocios. Si algo falla, te ayudamos.</p>
-    </div>
-    <div class="svc">
-      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg><h3>Arreglo y optimización</h3><p>Reparamos tu computador y lo dejamos rápido: limpieza, formateo, instalación de Windows y programas.</p></div>
-      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 5 3.4 8 8 9 4.6-1 8-4 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg><h3>Asesoría y respaldo</h3><p>Te orientamos sobre qué equipos y programas necesita tu negocio y cómo proteger tu información.</p></div>
-      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4 2.6-2.6Z"/></svg><h3>Instalación de Nexo</h3><p>Te lo dejamos instalado y configurado con tus productos, tus usuarios y tus monedas.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="alt" id="preguntas">
-  <div class="wrap">
-    <div class="head"><span class="eyebrow">Preguntas frecuentes</span><h2>Lo que más nos preguntan.</h2></div>
-    <div class="faq">
-      <details><summary>¿Hacen sistemas a la medida?</summary><p>Sí. Desarrollamos sistemas personalizados para todo tipo de clientes, con especialidad en finanzas en Venezuela. Nos cuentas cómo trabajas por WhatsApp y te proponemos una solución.</p></details>
-      <details><summary>¿Puedo ver mi empresa desde otro país?</summary><p>Sí. Nuestros sistemas en la nube funcionan en la computadora, la tablet y el teléfono. Desde cualquier lugar ves las ventas, las metas y el dinero de toda tu empresa, y cada persona de tu equipo entra con su propia clave.</p></details>
-      <details><summary>¿Tienen sistemas para empresas con varias sedes?</summary><p>Sí. Nexopan, por ejemplo, muestra todas las sedes en un mapa, cada una con su caja, su inventario y su numeración de facturas, y separa lo de Colombia y lo de Venezuela.</p></details>
-      <details><summary>¿Se pueden emitir facturas electrónicas desde el sistema?</summary><p>Sí. Nuestros sistemas financieros traen la facturación integrada: emites facturas, notas de crédito y débito desde el mismo sistema, conectado a tu imprenta digital autorizada, que asigna el número de control. Confirma con tu contador los requisitos vigentes.</p></details>
-      <details><summary>¿Trabajan con empresas de Venezuela y Colombia?</summary><p>Sí. Atendemos clientes de Venezuela y de Colombia, y nuestros sistemas manejan bolívares, dólares y pesos.</p></details>
-      <details><summary>¿Necesito internet para usar Nexo?</summary><p>No. Nexo funciona sin conexión. Solo necesitas internet para descargarlo y para recibir actualizaciones cuando salgan.</p></details>
-      <details><summary>¿Dónde quedan guardados mis datos?</summary><p>En tu propio computador. No se suben a ningún servidor. Por eso Nexo te deja descargar un respaldo con un clic, para que lo guardes en una USB o en tu nube.</p></details>
-      <details><summary>¿Qué pasa cuando terminan los 7 días de prueba?</summary><p>Necesitas activar una licencia para seguir vendiendo. Tus datos no se pierden y siempre puedes descargar tu respaldo.</p></details>
-      <details><summary>¿Cómo compro la licencia?</summary><p>Escríbenos por WhatsApp. Hay planes mensual, trimestral, semestral, anual y vitalicio. Te enviamos un código para tu instalación y lo activas en Configuración.</p></details>
-      <details><summary>¿Puedo usarlo en más de un computador?</summary><p>Cada licencia es para una instalación. Si necesitas varios equipos, escríbenos y lo organizamos.</p></details>
-      <details><summary>Olvidé mi contraseña, ¿qué hago?</summary><p>Desde la pantalla de inicio de sesión pides la recuperación. Te damos un código y creas una contraseña nueva sin perder nada.</p></details>
-    </div>
-  </div>
-</section>
-
-<section id="atencion" class="at">
-  <div class="wrap">
-    <div class="head at-head">
-      <span class="eyebrow">Atención personalizada</span>
-      <h2>Habla directo con quien toma las decisiones.</h2>
-      <p>Sin intermediarios ni formularios eternos: escribe por WhatsApp y te atendemos personalmente. Si un asesor está ocupado, te responde el siguiente.</p>
-    </div>
-    <div class="at-grid">
-      <article class="at-card feat">
-        <span class="at-badge">Asesoría y cotizaciones</span>
-        <div class="at-top">
-          <img class="at-av" src="/jesus-vivas.jpg" width="120" height="120" alt="Jesús Gabriel Vivas Lara, Director Comercial" loading="lazy">
-          <div><small>Director Comercial · Socio</small><h3>Jesús Gabriel Vivas Lara</h3></div>
-        </div>
-        <p>Cuéntale qué necesita tu empresa. Él evalúa tu caso, lo coordina con la dirección técnica y te entrega una propuesta clara, con alcance y precio.</p>
-        <ul class="at-list"><li>Asesoría inicial sin compromiso</li><li>Propuesta y cotización a tu medida</li><li>Seguimiento hasta la entrega</li></ul>
-        <a class="at-btn" href="https://wa.me/573236279618?text=Hola%20Jes%C3%BAs%2C%20quiero%20una%20asesor%C3%ADa%20y%20cotizaci%C3%B3n" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12 0C5.4 0 .1 5.3.1 11.9c0 2.1.6 4.2 1.6 6L0 24l6.3-1.7a11.9 11.9 0 0 0 5.7 1.5c6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.200-3.4-8.400zM12 21.800a9.900 9.900 0 0 1-5-1.400l-.4-.2-3.700 1 1-3.600-.2-.4a9.900 9.900 0 0 1-1.500-5.300C2.200 6.500 6.600 2.100 12 2.100c2.600 0 5.100 1 6.900 2.900a9.700 9.700 0 0 1 2.900 6.900c0 5.400-4.400 9.900-9.800 9.900zm5.400-7.400c-.3-.1-1.700-.9-2-1-.3-.1-.5-.1-.7.100l-.9 1.100c-.2.200-.3.200-.6.100-1.700-.8-2.800-1.500-3.900-3.400-.3-.5.300-.5.800-1.500.1-.2 0-.4 0-.5l-.9-2.100c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.100-.8.400-.3.300-1 1-1 2.500s1.100 2.900 1.200 3.100c.2.200 2.100 3.200 5.100 4.500 1.900.8 2.600.9 3.600.7.600-.1 1.700-.7 2-1.400.2-.7.200-1.300.2-1.400-.1-.2-.3-.2-.6-.4z"/></svg><span>Escribir a Jesús</span></a>
-        <div class="at-num">WhatsApp · +57 323 627 9618</div>
-      </article>
-      <article class="at-card">
-        <span class="at-badge alt">Dirección técnica</span>
-        <div class="at-top">
-          <img class="at-av" src="/ceo-linkerth.jpg" width="120" height="120" alt="Linkerth Bladimir Botello Bonilla, CEO y fundador" loading="lazy">
-          <div><small>CEO · Fundador</small><h3>Linkerth Botello</h3></div>
-        </div>
-        <p>Habla con quien crea los sistemas: dudas sobre Nexo, facturación electrónica, contabilidad o tu proyecto a la medida.</p>
-        <ul class="at-list"><li>Soporte técnico directo</li><li>Sistemas financieros y facturación</li><li>Desarrollo personalizado</li></ul>
-        <a class="at-btn" href="https://wa.me/573192839826?text=Hola%20Linkerth%2C%20quiero%20una%20asesor%C3%ADa" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12 0C5.4 0 .1 5.3.1 11.9c0 2.1.6 4.2 1.6 6L0 24l6.3-1.7a11.9 11.9 0 0 0 5.7 1.5c6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.200-3.4-8.400zM12 21.800a9.900 9.900 0 0 1-5-1.400l-.4-.2-3.700 1 1-3.600-.2-.4a9.900 9.900 0 0 1-1.500-5.300C2.200 6.500 6.600 2.100 12 2.100c2.600 0 5.100 1 6.900 2.900a9.700 9.700 0 0 1 2.900 6.900c0 5.400-4.400 9.900-9.800 9.900zm5.400-7.400c-.3-.1-1.700-.9-2-1-.3-.1-.5-.1-.7.100l-.9 1.100c-.2.200-.3.200-.6.100-1.700-.8-2.800-1.500-3.900-3.400-.3-.5.300-.5.800-1.500.1-.2 0-.4 0-.5l-.9-2.100c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.100-.8.400-.3.300-1 1-1 2.500s1.100 2.900 1.200 3.100c.2.200 2.100 3.200 5.100 4.500 1.900.8 2.600.9 3.600.7.600-.1 1.700-.7 2-1.400.2-.7.200-1.300.2-1.400-.1-.2-.3-.2-.6-.4z"/></svg><span>Escribir a Linkerth</span></a>
-        <div class="at-num">WhatsApp · +57 319 283 9826</div>
-      </article>
-    </div>
-    <div class="at-steps" aria-label="Cómo trabajamos">
-      <div><b>1</b><span>Asesoría</span></div><i></i><div><b>2</b><span>Cotización</span></div><i></i><div><b>3</b><span>Desarrollo</span></div><i></i><div><b>4</b><span>Entrega y soporte</span></div>
-    </div>
-  </div>
-</section>
-
-<section id="contacto">
-  <div class="wrap">
-    <div class="contact">
-      <div>
-        <span class="eyebrow">Hablemos</span>
-        <h2 style="margin-top:14px">¿Quieres ver Nexo funcionando en tu negocio?</h2>
-        <p style="margin-top:14px;color:var(--muted)">Cuéntanos a qué te dedicas y te mostramos cómo se vería con tus productos.</p>
-      </div>
-      <div class="acts">
-        <a class="btn wa" href="https://wa.me/573192839826?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Nexo%20Gesti%C3%B3n">Escribir por WhatsApp</a>
-        <a class="btn" href="#nexo">Descargar la prueba gratis</a>
-        <p class="small">WhatsApp +57 319 283 9826</p>
-      </div>
+    <div class="head"><h2>Habla directo con quien toma las decisiones.</h2><p>Escribe por WhatsApp y te atendemos personalmente, sin intermediarios ni formularios.</p></div>
+    <div class="con">
+      <article class="tar"><div class="top"><img src="/jesus-vivas.jpg" width="104" height="104" alt="" loading="lazy"><div><h3>Jesús Vivas</h3><p>Asesoría y cotizaciones</p></div></div><p>Cuéntale qué necesita tu empresa. Evalúa tu caso, lo coordina con la dirección técnica y te entrega una propuesta con alcance y precio. La asesoría inicial es sin compromiso.</p><a class="btn wa" target="_blank" rel="noopener" href="https://wa.me/573236279618?text=Hola%20Jes%C3%BAs%2C%20quiero%20una%20asesor%C3%ADa%20y%20cotizaci%C3%B3n"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12 0C5.4 0 .1 5.3.1 11.9c0 2.1.6 4.2 1.6 6L0 24l6.3-1.7a11.9 11.9 0 0 0 5.7 1.5c6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.200-3.4-8.400zM12 21.800a9.900 9.900 0 0 1-5-1.400l-.4-.2-3.700 1 1-3.600-.2-.4a9.900 9.900 0 0 1-1.500-5.300C2.200 6.500 6.600 2.100 12 2.100c2.600 0 5.100 1 6.900 2.900a9.700 9.700 0 0 1 2.900 6.900c0 5.400-4.400 9.900-9.800 9.900zm5.400-7.400c-.3-.1-1.700-.9-2-1-.3-.1-.5-.1-.7.100l-.9 1.100c-.2.200-.3.200-.6.100-1.700-.8-2.800-1.500-3.900-3.400-.3-.5.300-.5.800-1.500.1-.2 0-.4 0-.5l-.9-2.100c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.100-.8.400-.3.300-1 1-1 2.500s1.100 2.900 1.200 3.100c.2.200 2.100 3.200 5.100 4.500 1.900.8 2.600.9 3.600.7.600-.1 1.700-.7 2-1.400.2-.7.200-1.300.2-1.400-.1-.2-.3-.2-.6-.4z"/></svg>Escribir a Jesús</a><p class="num">+57 323 627 9618</p></article>
+      <article class="tar"><div class="top"><img src="/ceo-linkerth.jpg" width="104" height="104" alt="" loading="lazy"><div><h3>Linkerth Botello</h3><p>Dirección técnica y soporte</p></div></div><p>Habla con quien crea los sistemas: dudas sobre Nexo, licencias, facturación electrónica, contabilidad o tu proyecto a la medida.</p><a class="btn wa" target="_blank" rel="noopener" href="https://wa.me/573192839826?text=Hola%20Linkerth%2C%20quiero%20una%20asesor%C3%ADa"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12 0C5.4 0 .1 5.3.1 11.9c0 2.1.6 4.2 1.6 6L0 24l6.3-1.7a11.9 11.9 0 0 0 5.7 1.5c6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.200-3.4-8.400zM12 21.800a9.900 9.900 0 0 1-5-1.400l-.4-.2-3.700 1 1-3.600-.2-.4a9.900 9.900 0 0 1-1.500-5.300C2.200 6.500 6.600 2.100 12 2.100c2.600 0 5.100 1 6.900 2.900a9.700 9.700 0 0 1 2.900 6.900c0 5.400-4.400 9.900-9.800 9.900zm5.400-7.400c-.3-.1-1.700-.9-2-1-.3-.1-.5-.1-.7.100l-.9 1.100c-.2.200-.3.200-.6.100-1.700-.8-2.800-1.500-3.900-3.400-.3-.5.300-.5.800-1.500.1-.2 0-.4 0-.5l-.9-2.100c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.100-.8.400-.3.300-1 1-1 2.500s1.100 2.900 1.200 3.100c.2.200 2.100 3.200 5.100 4.500 1.900.8 2.600.9 3.600.7.600-.1 1.700-.7 2-1.400.2-.7.200-1.300.2-1.400-.1-.2-.3-.2-.6-.4z"/></svg>Escribir a Linkerth</a><p class="num">+57 319 283 9826</p></article>
     </div>
   </div>
 </section>
 </main>
 
 <footer>
-  <div class="wrap row">
-    <span><b style="color:var(--text)">Botello Company</b> · Pasión por la excelencia</span>
-    <span><a href="/software-para-negocios/">Software para negocios</a> · <a href="/finanzas-personales/">Finanzas personales</a> · <a href="/mantenimiento-computadores/">Soporte informático</a></span>
-    <span>WhatsApp <a href="https://wa.me/573236279618">+57 323 627 9618</a> · <a href="https://wa.me/573192839826">+57 319 283 9826</a></span>
-    <span>© <span id="yr">2026</span> Botello Company, C.A. Todos los derechos reservados.</span>
+  <div class="wrap">
+    <div class="pie">
+      <div><a class="brand" href="#inicio"><svg width="42" height="42" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="emg3" gradientUnits="userSpaceOnUse" x1="8" y1="6" x2="56" y2="58"><stop offset="0" stop-color="#FFF3B8"/><stop offset=".28" stop-color="#E5BF52"/><stop offset=".52" stop-color="#B98B1E"/><stop offset=".76" stop-color="#F4DB82"/><stop offset="1" stop-color="#A67C0A"/></linearGradient><radialGradient id="emb3" cx=".5" cy=".4" r=".75"><stop offset="0" stop-color="#1D1809"/><stop offset="1" stop-color="#040404"/></radialGradient></defs><circle cx="32" cy="32" r="31" fill="url(#emb3)"/><circle cx="32" cy="32" r="30.2" fill="none" stroke="url(#emg3)" stroke-width="1.6"/><g fill="url(#emg3)"><ellipse cx="23.79" cy="56.05" rx="3.9" ry="1.6" transform="rotate(-95.0 23.79 56.05)"/><ellipse cx="17.56" cy="52.67" rx="3.9" ry="1.6" transform="rotate(-78.0 17.56 52.67)"/><ellipse cx="12.58" cy="47.61" rx="3.9" ry="1.6" transform="rotate(-61.0 12.58 47.61)"/><ellipse cx="9.31" cy="41.31" rx="3.9" ry="1.6" transform="rotate(-44.0 9.31 41.31)"/><ellipse cx="8.01" cy="34.34" rx="3.9" ry="1.6" transform="rotate(-27.0 8.01 34.34)"/><ellipse cx="8.82" cy="27.29" rx="3.9" ry="1.6" transform="rotate(-10.0 8.82 27.29)"/><ellipse cx="11.65" cy="20.78" rx="3.9" ry="1.6" transform="rotate(7.0 11.65 20.78)"/><ellipse cx="16.25" cy="15.39" rx="3.9" ry="1.6" transform="rotate(24.0 16.25 15.39)"/><ellipse cx="22.24" cy="11.57" rx="3.9" ry="1.6" transform="rotate(41.0 22.24 11.57)"/><ellipse cx="40.21" cy="56.05" rx="3.9" ry="1.6" transform="rotate(95.0 40.21 56.05)"/><ellipse cx="46.44" cy="52.67" rx="3.9" ry="1.6" transform="rotate(78.0 46.44 52.67)"/><ellipse cx="51.42" cy="47.61" rx="3.9" ry="1.6" transform="rotate(61.0 51.42 47.61)"/><ellipse cx="54.69" cy="41.31" rx="3.9" ry="1.6" transform="rotate(44.0 54.69 41.31)"/><ellipse cx="55.99" cy="34.34" rx="3.9" ry="1.6" transform="rotate(27.0 55.99 34.34)"/><ellipse cx="55.18" cy="27.29" rx="3.9" ry="1.6" transform="rotate(10.0 55.18 27.29)"/><ellipse cx="52.35" cy="20.78" rx="3.9" ry="1.6" transform="rotate(-7.0 52.35 20.78)"/><ellipse cx="47.75" cy="15.39" rx="3.9" ry="1.6" transform="rotate(-24.0 47.75 15.39)"/><ellipse cx="41.76" cy="11.57" rx="3.9" ry="1.6" transform="rotate(-41.0 41.76 11.57)"/></g><path fill="url(#emg3)" d="M16.88 38.13Q16.88 38.11 16.9 38.08Q16.91 38.05 16.96 38.05Q17.15 38.05 17.44 38.03Q17.73 38.01 18.06 37.95Q18.38 37.9 18.71 37.8Q19.04 37.7 19.3 37.55Q19.56 37.4 19.73 37.19Q19.89 36.98 19.89 36.69V26.43Q19.89 25.92 19.74 25.63Q19.59 25.35 19.34 25.21Q19.08 25.07 18.74 25.03Q18.4 25 18.01 25H17.44Q17.39 25 17.38 24.97Q17.36 24.94 17.36 24.92V24.52Q17.36 24.5 17.38 24.47Q17.39 24.44 17.44 24.44Q17.45 24.44 17.55 24.43Q17.64 24.43 17.88 24.43Q18.12 24.43 18.53 24.42Q18.94 24.42 19.6 24.42Q19.74 24.42 20.09 24.41Q20.43 24.4 20.88 24.39Q21.32 24.38 21.82 24.36Q22.32 24.35 22.76 24.34Q23.21 24.33 23.56 24.32Q23.91 24.31 24.07 24.31Q24.58 24.31 25.2 24.34Q25.83 24.38 26.46 24.5Q27.1 24.62 27.7 24.84Q28.3 25.07 28.77 25.44Q29.23 25.82 29.51 26.37Q29.79 26.92 29.79 27.69Q29.79 28.15 29.65 28.53Q29.5 28.91 29.28 29.21Q29.05 29.5 28.79 29.72Q28.53 29.93 28.31 30.08Q28.08 30.22 27.92 30.29Q27.75 30.36 27.73 30.37Q28.3 30.69 28.82 31.07Q29.33 31.45 29.72 31.93Q30.11 32.4 30.34 32.97Q30.56 33.55 30.56 34.24Q30.56 35.05 30.34 35.67Q30.12 36.29 29.76 36.75Q29.4 37.21 28.94 37.52Q28.47 37.84 27.98 38.04Q27.49 38.25 27 38.36Q26.52 38.48 26.12 38.53Q25.72 38.58 25.44 38.59Q25.17 38.6 25.09 38.6H16.96Q16.91 38.6 16.9 38.57Q16.88 38.54 16.88 38.52ZM22.8 35.94Q22.8 36.33 23 36.64Q23.2 36.96 23.51 37.18Q23.82 37.41 24.2 37.53Q24.59 37.66 24.97 37.66Q25.61 37.66 26.1 37.42Q26.59 37.18 26.91 36.75Q27.23 36.32 27.4 35.72Q27.56 35.13 27.56 34.42Q27.56 33.57 27.3 32.92Q27.04 32.28 26.57 31.85Q26.1 31.42 25.45 31.21Q24.8 30.99 24.02 30.99H22.93Q22.83 30.99 22.81 31.03Q22.8 31.06 22.8 31.1ZM24.57 30.07Q25.05 30.07 25.46 29.9Q25.88 29.72 26.18 29.41Q26.49 29.1 26.66 28.68Q26.84 28.25 26.84 27.75Q26.84 26.99 26.65 26.49Q26.47 26 26.11 25.71Q25.75 25.42 25.21 25.3Q24.68 25.19 23.98 25.19Q23.83 25.19 23.62 25.21Q23.42 25.23 23.23 25.28Q23.04 25.34 22.91 25.44Q22.78 25.54 22.78 25.7V29.88Q22.78 29.91 22.81 29.99Q22.84 30.07 23.01 30.07ZM32.37 31.63Q32.37 30.51 32.65 29.52Q32.93 28.52 33.44 27.68Q33.95 26.84 34.67 26.17Q35.39 25.5 36.26 25.03Q37.14 24.57 38.14 24.32Q39.14 24.07 40.23 24.07Q41.15 24.07 42.01 24.23Q42.87 24.4 43.78 24.62Q43.93 24.66 44.09 24.72Q44.26 24.78 44.4 24.83Q44.55 24.89 44.67 24.93Q44.79 24.97 44.85 24.97Q44.87 24.97 44.98 24.93Q45.1 24.89 45.15 24.89H45.61Q45.73 24.89 45.73 25.06V28.32Q45.73 28.38 45.68 28.4Q45.64 28.42 45.49 28.42Q45.46 28.42 45.33 28.42Q45.21 28.41 45.18 28.36Q45.16 28.33 45.1 28.24Q45.05 28.15 44.98 28.05Q44.92 27.96 44.86 27.87Q44.81 27.79 44.8 27.76Q44.42 27.01 43.97 26.49Q43.52 25.98 42.97 25.66Q42.43 25.34 41.78 25.19Q41.14 25.05 40.39 25.05Q39.44 25.05 38.71 25.27Q37.97 25.49 37.42 25.89Q36.87 26.29 36.49 26.85Q36.12 27.41 35.88 28.07Q35.65 28.74 35.54 29.5Q35.44 30.25 35.44 31.05Q35.44 31.9 35.56 32.74Q35.68 33.58 35.95 34.33Q36.22 35.09 36.64 35.73Q37.07 36.38 37.67 36.85Q38.27 37.33 39.07 37.6Q39.87 37.87 40.88 37.87Q41.73 37.87 42.47 37.61Q43.21 37.36 43.82 36.92Q44.43 36.49 44.9 35.92Q45.38 35.36 45.72 34.74Q45.74 34.69 45.76 34.68Q45.79 34.68 45.84 34.68H46.35Q46.38 34.68 46.41 34.7Q46.45 34.73 46.45 34.81Q46.45 34.84 46.4 34.96Q46.36 35.09 46.31 35.18L44.93 38.22Q44.91 38.25 44.87 38.27Q44.83 38.29 44.8 38.29Q44.56 38.29 44.46 38.25Q44.37 38.21 44.27 38.21Q43.97 38.21 43.47 38.31Q42.98 38.42 42.4 38.54Q41.82 38.66 41.24 38.77Q40.65 38.87 40.19 38.87Q39.14 38.87 38.15 38.64Q37.16 38.41 36.29 37.97Q35.42 37.54 34.7 36.9Q33.98 36.27 33.46 35.47Q32.94 34.67 32.65 33.7Q32.37 32.73 32.37 31.63Z"/></svg><span>Botello<em>Company</em></span></a><p>Pasión por la excelencia</p></div>
+      <div><b>Sistemas</b><a href="#sistemas">Por rubro</a><a href="#finanzas-venezuela">Finanzas en Venezuela</a><a href="#a-medida">A la medida</a></div>
+      <div><b>Programas</b><a href="/software-para-negocios/">Nexo Gestión</a><a href="/finanzas-personales/">Nexo Personal</a><a href="/mantenimiento-computadores/">Soporte informático</a></div>
+      <div><b>WhatsApp</b><a href="https://wa.me/573236279618">+57 323 627 9618</a><a href="https://wa.me/573192839826">+57 319 283 9826</a></div>
+    </div>
+    <p class="leg">© <span id="yr">2026</span> Botello Company, C.A. Todos los derechos reservados.</p>
   </div>
 </footer>
 
+<a class="wa-float off" href="https://wa.me/573192839826?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20sus%20sistemas" aria-label="Escribir por WhatsApp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .5l-.4.6-.3.3c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.8.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2Z"/></svg></a>
 <script>
 (function(){
   var CHK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>';
-  var ARW='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>';
-  var pairs=[
-   ["El inventario nunca cuadra","Cada venta descuenta el stock y cada compra lo suma. Te avisa antes de que algo se agote, y también cuando un producto está por vencer."],
-   ["Fiado que se olvida y no se cobra","Cada cliente tiene su cuenta con abonos y saldo. Ves quién te debe, cuánto y desde cuándo, y le envías el recordatorio por WhatsApp."],
-   ["No sabes cuánto ganas de verdad","Pones lo que te costó y lo que cobras. Nexo calcula el margen de cada producto y la utilidad real del mes, con gastos incluidos."],
-   ["Cobras en pesos, dólares, bolívares y otras monedas","Recibes el pago en la moneda que traiga el cliente, con tu tasa del día. Si tu negocio vende en otro país, agregas esa moneda y listo. El cambio se calcula solo y cada caja queda en su moneda."],
-   ["La caja no cuadra al cierre","Cada vendedor abre y cierra su caja. Nexo dice cuánto efectivo debe haber y marca la diferencia si falta o sobra."],
-   ["Los empleados lo ven todo","Cada persona entra con su documento y su clave. El vendedor solo ve ventas, compras, clientes y su cierre de caja; los costos y reportes son del gerente."]];
-  document.getElementById("pairs").innerHTML=pairs.map(function(p){return '<div class="pair"><div class="p"><small>El problema</small><h3>'+p[0]+'</h3></div><div class="arrow" aria-hidden="true">'+ARW+'</div><div class="s"><small>Con Nexo</small><p>'+p[1]+'</p></div></div>'}).join("");
   var feats=["Punto de venta rápido con lector de código de barras","Compras con varios productos, costo, precio y margen","Multimoneda: pesos, dólares, bolívares y cualquier otra moneda, con tasas que tú controlas","Cuentas por cobrar y por pagar con abonos","Caja diaria, bancos, traslados y gastos","Etiquetas con código de barras para imprimir","Usuarios por documento con roles de gerente y vendedor","Libros fiscales de compras y ventas con formato SENIAT, IGTF y borrador de planilla de IVA","Facturas, notas de crédito y débito con el número de control de tu imprenta digital","Retenciones de IVA e ISLR con comprobantes y XML","Inventario a costo promedio y costos de producción con recetas","Reportes, respaldo de datos y tickets para imprimir"];
   document.getElementById("feat").innerHTML=feats.map(function(f){return '<li>'+CHK+f+'</li>'}).join("");
+  document.getElementById("feat2").innerHTML=["Cuentas en pesos, dólares y bolívares, con tus bancos y billeteras", "Ingresos, gastos y transferencias por categoría", "Presupuestos con alertas al 80% y al 100%", "Metas de ahorro con cuánto aportar por mes", "Deudas: lo que debes y lo que te deben", "Pagos fijos con recordatorio", "Reportes con gráficas y exportación a CSV", "PIN opcional y respaldo de tus datos"].map(function(f){return '<li>'+CHK+f+'</li>'}).join("");
   var c=["Tienda / Minimercado","Víveres / Abasto","Fruver / Plaza de mercado","Carnicería / Pollería","Ferretería","Depósito de materiales","Droguería / Farmacia","Papelería / Librería","Ropa / Boutique","Zapatería","Licorera / Estanco","Repuestos / Autopartes","Tecnología / Celulares","Panadería / Pastelería","Cosméticos / Perfumería","Veterinaria / Agropecuaria","Joyería / Relojería","Juguetería / Regalos","Muebles / Hogar","Floristería / Detalles","Distribuidora / Mayorista","Soporte técnico","Taller mecánico","Taller de motos","Barbería / Peluquería","Salón de belleza / Spa","Lavadero de autos","Odontología","Consultorio médico","Clínica veterinaria","Lavandería / Tintorería","Estudio fotográfico","Contabilidad / Asesoría","Gimnasio","Construcción / Mantenimiento","Academia / Clases","Alquiler de equipos","Transporte / Mudanzas","Cibercafé","Cerrajería","Restaurante","Comidas rápidas","Cafetería / Heladería","Bar / Discoteca","Asadero","Pizzería","Juguería"];
-  document.getElementById("chips").innerHTML=c.map(function(n){return '<span>'+n+'</span>'}).join("");
+  document.getElementById("chips").innerHTML=c.map(function(n){return '<li>'+n+'</li>'}).join("");
   /* Comercial de Botello Company: el video se carga solo cuando lo tocan */
   var cv=document.getElementById("cm-v");
-  if(cv)cv.querySelector(".yt-p").addEventListener("click",function(){
+  if(cv)cv.querySelector("button").addEventListener("click",function(){
     var v=document.createElement("video");v.controls=true;v.autoplay=true;v.playsInline=true;v.preload="auto";v.poster="/comercial-botello-company.jpg";v.setAttribute("aria-label","Comercial de Botello Company");v.src=cv.getAttribute("data-mp4");
     cv.innerHTML="";cv.appendChild(v);v.focus();var p=v.play();if(p&&p.catch)p.catch(function(){});
   });
+
+  /* menú del teléfono */
+  var mb=document.querySelector(".mt"),mn=document.getElementById("menu");
+  function cierra(){mn.classList.remove("on");mb.setAttribute("aria-expanded","false");document.body.style.overflow=""}
+  mb.addEventListener("click",function(){var a=mn.classList.toggle("on");mb.setAttribute("aria-expanded",a);document.body.style.overflow=a?"hidden":""});
+  mn.addEventListener("click",function(e){if(e.target.closest("a"))cierra()});
+  document.addEventListener("keydown",function(e){if(e.key==="Escape"&&mn.classList.contains("on")){cierra();mb.focus()}});
+  matchMedia("(min-width:981px)").addEventListener("change",cierra);
+  /* vitrina por rubro */
+  var tb=[].slice.call(document.querySelectorAll("[role=tab]"));
+  function ver(i,f){tb.forEach(function(t,k){var s=k===i;t.setAttribute("aria-selected",s);t.tabIndex=s?0:-1;document.getElementById(t.getAttribute("aria-controls")).hidden=!s});
+    var t=tb[i],c=t.parentNode;c.scrollTo({left:t.offsetLeft-c.offsetLeft-(c.clientWidth-t.offsetWidth)/2,behavior:"smooth"});if(f)t.focus({preventScroll:true})}
+  tb.forEach(function(t,i){t.addEventListener("click",function(){ver(i)});t.addEventListener("keydown",function(e){var n=tb.length,k={ArrowRight:(i+1)%n,ArrowLeft:(i+n-1)%n,Home:0,End:n-1}[e.key];if(k!==undefined){e.preventDefault();ver(k,true)}})});
+  /* el sistema de la portada se mueve solo cuando se ve */
+  var hv=document.getElementById("hv"),red=matchMedia("(prefers-reduced-motion:reduce)").matches,sv=navigator.connection&&navigator.connection.saveData;
+  var wf=document.querySelector(".wa-float");
+  if("IntersectionObserver" in window){
+    if(!red&&!sv)new IntersectionObserver(function(e){if(e[0].isIntersecting){var p=hv.play();if(p&&p.catch)p.catch(function(){})}else hv.pause()},{threshold:.2}).observe(hv);
+    var vis={};[document.querySelector(".hero"),document.getElementById("atencion")].forEach(function(x,i){new IntersectionObserver(function(e){vis[i]=e[0].isIntersecting;wf.classList.toggle("off",!!(vis[0]||vis[1]))}).observe(x)});
+  }
   document.getElementById("yr").textContent=new Date().getFullYear();
   var Q=["Lo que no se registra no se controla, y lo que no se controla no crece.", "Una factura bien hecha es la mejor carta de presentación de tu negocio.", "Las cuentas claras no solo mantienen la amistad: mantienen vivo tu negocio.", "Tu contabilidad cuenta la historia de tu empresa. Asegúrate de que sea una buena historia.", "Vender es el comienzo; cobrar y registrar bien es lo que te hace crecer.", "Un negocio sin números es un barco sin brújula.", "La disciplina de hoy en tus cuentas es la tranquilidad de tu mañana.", "No trabajes para tu negocio sin saber cuánto ganas: haz que tu negocio trabaje para ti.", "Cada centavo bien registrado es una decisión mejor tomada.", "Los grandes negocios empiezan con pequeñas cuentas bien llevadas.", "Orden en las cuentas, paz en la mente, impulso en las ventas.", "Facturar a tiempo es respetar tu propio trabajo.", "El control no te quita libertad: te la da.", "Emprender es decidir cada día, y los buenos números hacen mejores decisiones.", "Tu inventario es dinero esperando ser vendido: cuídalo y cuéntalo.", "Lo importante no es cuánto vendes, sino cuánto te queda.", "Un buen sistema trabaja mientras tú descansas.", "La constancia en lo pequeño construye empresas grandes.", "No esperes a que el negocio crezca para ordenarlo: ordénalo para que crezca.", "Quien conoce sus números nunca navega a ciegas.", "Soñar con una empresa grande es el primer paso; llevarla en orden es el segundo.", "Un error en la factura cuesta más que el tiempo de hacerla bien.", "Cada día es una nueva oportunidad de cerrar mejor que ayer.", "La excelencia se nota en los detalles que nadie te pidió revisar.", "Tu reputación se construye con cada cliente bien atendido.", "Ordena tus finanzas hoy: tu yo del próximo año te lo va a agradecer.", "La tecnología no reemplaza tu esfuerzo: lo multiplica.", "Automatiza lo repetitivo y dedica tu energía a lo que hace crecer tu empresa.", "Cobrar es parte de vender: no regales tu trabajo por falta de seguimiento.", "El flujo de caja es el pulso de tu empresa: tómalo todos los días.", "Menos papeles, más tiempo para tus clientes.", "Un contador al día es el mejor aliado de un emprendedor tranquilo.", "Tus decisiones valen lo que valen los datos en los que se apoyan.", "Los números no mienten: bien llevados, te dicen exactamente dónde mejorar.", "Crecer no es vender más; es ganar más sabiendo por qué.", "Empieza ordenado y llegarás lejos; empieza improvisando y llegarás cansado.", "La confianza del cliente se gana con transparencia en cada documento.", "Trabaja con pasión, registra con precisión.", "Los hábitos pequeños, aplicados todos los días, hacen empresas sólidas.", "Cierra la caja cada día y duerme tranquilo cada noche.", "Ser joven y emprender no es una desventaja: es tiempo a tu favor.", "El éxito empresarial se parece más a un hábito que a un golpe de suerte.", "Una empresa ordenada atrae clientes, socios y oportunidades.", "Paga a tiempo, cobra a tiempo y tu empresa respira.", "Lleva tu negocio como si mañana fuera a crecer el doble.", "Cuando las cuentas están claras, las decisiones son más valientes.", "Un buen equipo, buenos números y constancia: la fórmula de toda empresa que dura.", "Vender sin control es regalar esfuerzo; controlar sin vender es soñar. Haz las dos cosas.", "Cada factura emitida es un compromiso cumplido.", "Hoy es un buen día para dejar de improvisar y empezar a planificar.", "El orden financiero es la base sobre la que se construyen los sueños grandes.", "El talento abre la puerta; la disciplina te mantiene adentro.", "Lo que haces con constancia hoy decide dónde estará tu empresa el próximo año.", "En los negocios, la claridad es una ventaja que no se compra: se construye.", "Las empresas fuertes se construyen con ventas, orden y paciencia.", "Cuida tus márgenes: son el pulso de tu ganancia real.", "No temas a los números: aprende su idioma y te hablarán de oportunidades.", "Cada problema que resuelves en tu negocio lo hace más difícil de superar.", "Que tu pasión sea grande y tus registros, impecables.", "La mejor inversión es aprender a manejar bien tu propio dinero.", "Tu negocio no necesita suerte, necesita sistema.", "La claridad financiera de hoy es la libertad de mañana.", "Un negocio organizado se puede escalar, heredar y soñar en grande.", "Aprende, ordena, factura, crece. Y vuelve a empezar.", "Quien mide su avance, avanza con certeza.", "Haz de cada cierre de mes una celebración de lo logrado y un plan de lo que viene.", "Los emprendedores no esperan el momento perfecto: crean un sistema que funcione en cualquier momento.", "Detrás de cada empresa sólida hay alguien que se tomó en serio sus cuentas.", "Hoy puedes dar un paso más hacia el negocio que imaginas.", "Un cliente satisfecho vuelve; un negocio ordenado puede atenderlo cada vez mejor.", "La puntualidad en tus cuentas habla de la seriedad de tu marca.", "Sin información no hay estrategia; sin registro no hay información.", "Una empresa que factura bien, vende con confianza.", "No hay atajo mejor que el trabajo bien hecho y bien registrado.", "Cada meta financiera empieza con un número claro y un plan para alcanzarlo."];
   var dd=new Date(),dn=Math.floor(Date.UTC(dd.getFullYear(),dd.getMonth(),dd.getDate())/864e5);
@@ -787,6 +494,5 @@ nav a{white-space:nowrap}nav{gap:16px}@media(max-width:1340px){nav{gap:13px}nav 
   }catch(e){}
 })();
 </script>
-<a class="wa-float" href="https://wa.me/573192839826?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20sus%20sistemas" aria-label="Escribir por WhatsApp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .5l-.4.6-.3.3c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.8.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2Z"/></svg></a>
 </body>
 </html>
